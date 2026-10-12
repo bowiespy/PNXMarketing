@@ -1,0 +1,118 @@
+<svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第四環節《不停前進·蛻變》六格分鏡示意圖</title>
+<desc>第一段副歌 44 到 70.5 秒：雲開神光、抬頭迎光、背對背號召人群、光鳥磨翅起飛、藍金光球誕生、光球升空寫光字。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第四環節《不停前進·蛻變》· 六格分鏡 ★</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">放晴的那一刻，兩束光第一次合在一起</text>
+
+<!-- 格1 ★44–46.5s 雲裂、神光劈下灑滿街道 -->
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#050b14"><path d="M0 0 h420 v44 q-60 22 -130 14 q-70 -10 -150 4 q-80 14 -140 -6 Z"/></g>
+<path d="M150 58 L120 236 L300 236 L270 58 Z" fill="url(#spark)" opacity="0.85"/>
+<path d="M210 56 L196 236 L224 236 Z" fill="#FFF4D6" opacity="0.9"/>
+<g fill="#1b3a57"><rect x="6" y="170" width="40" height="66"/><rect x="50" y="150" width="26" height="86"/><rect x="346" y="150" width="26" height="86"/><rect x="376" y="172" width="40" height="64"/></g>
+<g fill="#0a2540"><path d="M150 224 q60 -16 120 0 v12 h-120 Z"/></g>
+<path d="M150 232 q60 -22 120 0" fill="none" stroke="#FFC15E" stroke-width="2" opacity="0.6"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">鏡頭從街面升起仰望 · 神光劈下、灑滿整條街</text>
+</g>
+<text x="40" y="360" fill="#00AEEF" font-size="16" font-weight="700">① ★44–46.5s　烏雲裂開、第一道神光劈下</text>
+
+<!-- 格2 46.5–47.5s 兩人抬頭迎光、嘴角揚起 -->
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="#08111d"/>
+<circle cx="210" cy="40" r="60" fill="url(#amber)"/>
+<g fill="none" stroke="#FFC15E" stroke-width="2" opacity="0.4"><path d="M210 56 L150 150"/><path d="M210 56 L270 150"/></g>
+<g transform="translate(150,150)">
+<circle cx="0" cy="0" r="34" fill="#2b4258"/>
+<path d="M-34 -2 a34 34 0 0 1 68 0" fill="none" stroke="#FFE0A0" stroke-width="6" opacity="0.8"/>
+<circle cx="-12" cy="-4" r="3" fill="#cfe0ee"/><circle cx="12" cy="-4" r="3" fill="#cfe0ee"/>
+<path d="M-12 12 q12 10 24 0" fill="none" stroke="#FFE0A0" stroke-width="3"/>
+</g>
+<g transform="translate(270,150)">
+<circle cx="0" cy="0" r="34" fill="#2b4258"/>
+<path d="M-34 -2 a34 34 0 0 1 68 0" fill="none" stroke="#E9A23B" stroke-width="6" opacity="0.85"/>
+<circle cx="-12" cy="-4" r="3" fill="#cfe0ee"/><circle cx="12" cy="-4" r="3" fill="#cfe0ee"/>
+<path d="M-12 12 q12 10 24 0" fill="none" stroke="#E9A23B" stroke-width="3"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">近特寫 · 兩人抬頭迎光、嘴角慢慢揚起</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 46.5–47.5s　兩個主角抬頭迎光、嘴角揚起</text>
+
+<!-- 格3 47.5–51s 背對背號召、人群圍攏（環繞） -->
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<ellipse cx="210" cy="160" rx="150" ry="44" fill="none" stroke="#1b3a57" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M70 150 a150 44 0 0 1 280 0" fill="none" stroke="#00AEEF" stroke-width="2" opacity="0.6" marker-end=""/>
+<path d="M338 138 l16 8 l-16 8" fill="none" stroke="#00AEEF" stroke-width="2" opacity="0.7"/>
+<circle cx="210" cy="118" r="40" fill="url(#spark)" opacity="0.5"/>
+<g transform="translate(198,108)"><rect x="-7" y="0" width="14" height="34" rx="6" fill="#0a3a66"/><circle cx="0" cy="-8" r="7" fill="#0070E0"/><path d="M-7 6 l-20 -8 M7 6 l4 -2" stroke="#00AEEF" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(222,108)"><rect x="-7" y="0" width="14" height="34" rx="6" fill="#6b4a14"/><circle cx="0" cy="-8" r="7" fill="#E9A23B"/><path d="M7 6 l20 -8 M-7 6 l-4 -2" stroke="#E9A23B" stroke-width="3" stroke-linecap="round"/></g>
+<g fill="#091723"><circle cx="60" cy="150" r="10"/><rect x="52" y="158" width="16" height="24" rx="4"/><circle cx="120" cy="186" r="10"/><rect x="112" y="194" width="16" height="24" rx="4"/><circle cx="300" cy="186" r="10"/><rect x="292" y="194" width="16" height="24" rx="4"/><circle cx="360" cy="150" r="10"/><rect x="352" y="158" width="16" height="24" rx="4"/><circle cx="210" cy="200" r="10"/><rect x="202" y="208" width="16" height="22" rx="4"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">繞一圈（一鏡到底）· 背對背號召、人群四面圍攏</text>
+</g>
+<text x="40" y="648" fill="#00AEEF" font-size="16" font-weight="700">③ 47.5–51s　背對背號召、人群圍攏（環繞）</text>
+
+<!-- 格4 54–55.5s 光鳥再次磨翅起飛（片名母題） -->
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g transform="translate(210,120) rotate(-12)">
+<g stroke="#FFF4D6" stroke-width="2" opacity="0.5"><path d="M30 30 l90 30"/><path d="M30 50 l90 28"/><path d="M34 70 l80 22"/></g>
+<ellipse cx="0" cy="0" rx="9" ry="20" fill="url(#spark)"/>
+<path d="M-4 -4 q-60 36 -92 78 q54 -16 84 -40 Z" fill="#0070E0"/>
+<path d="M4 -4 q60 36 92 78 q-54 -16 -84 -40 Z" fill="#0070E0"/>
+<circle cx="0" cy="-18" r="5" fill="#FFF4D6"/>
+</g>
+<g fill="#091723" opacity="0.8"><circle cx="120" cy="210" r="8"/><circle cx="160" cy="216" r="8"/><circle cx="210" cy="212" r="8"/><circle cx="258" cy="216" r="8"/><circle cx="300" cy="210" r="8"/></g>
+<g fill="none" stroke="#FFE0A0" stroke-width="1.5" opacity="0.5"><path d="M210 150 L150 206"/><path d="M210 150 L270 206"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">微仰跟拍 · 磨→振→拔，光鳥再次起飛</text>
+</g>
+<text x="500" y="648" fill="#00AEEF" font-size="16" font-weight="700">④ 54–55.5s　光鳥再次磨翅起飛（片名母題）</text>
+
+<!-- 格5 ★61–63s 藍火×暖光融成藍金光球（關鍵色誕生） -->
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="#08111d"/>
+<circle cx="210" cy="118" r="70" fill="url(#amber)" opacity="0.55"/>
+<circle cx="210" cy="118" r="62" fill="url(#spark)" opacity="0.85"/>
+<circle cx="210" cy="118" r="22" fill="#FFF4D6"/>
+<g fill="none" stroke-width="3" opacity="0.7"><path d="M110 118 q40 -30 80 0" stroke="#0070E0"/><path d="M310 118 q-40 30 -80 0" stroke="#E9A23B"/></g>
+<g fill="#FFE0A0"><circle cx="150" cy="80" r="2.5"/><circle cx="270" cy="156" r="2.5"/><circle cx="280" cy="78" r="2"/><circle cx="138" cy="158" r="2"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">推近 · 兩束光纏繞融合，藍金關鍵色誕生</text>
+</g>
+<text x="40" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑤ ★61–63s　藍火×暖光融成一顆藍金光球</text>
+
+<!-- 格6 68–70.5s 光球升上夜空、寫出光字 thousands→millions -->
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#FFE0A0" opacity="0.7"><circle cx="60" cy="40" r="1.6"/><circle cx="120" cy="70" r="1.4"/><circle cx="350" cy="50" r="1.6"/><circle cx="300" cy="30" r="1.3"/><circle cx="380" cy="96" r="1.4"/></g>
+<circle cx="210" cy="60" r="14" fill="url(#spark)"/><circle cx="210" cy="60" r="5" fill="#FFF4D6"/>
+<path d="M210 130 q-4 -36 0 -64" fill="none" stroke="#FFE0A0" stroke-width="2" opacity="0.6"/>
+<text x="210" y="124" fill="#FFF4D6" font-size="15" font-weight="700" text-anchor="middle">thousands→millions</text>
+<g fill="#FFE0A0" opacity="0.55"><circle cx="150" cy="118" r="1.4"/><circle cx="262" cy="120" r="1.4"/><circle cx="180" cy="132" r="1.2"/><circle cx="240" cy="134" r="1.2"/></g>
+<g fill="#0a1a2b"><rect x="30" y="176" width="20" height="60"/><rect x="56" y="160" width="16" height="76"/><rect x="150" y="184" width="22" height="52"/><rect x="300" y="170" width="18" height="66"/><rect x="324" y="186" width="26" height="50"/><rect x="356" y="160" width="16" height="76"/></g>
+<g fill="#FFC15E" opacity="0.8"><rect x="34" y="186" width="4" height="5"/><rect x="60" y="174" width="4" height="5"/><rect x="328" y="198" width="4" height="5"/><rect x="360" y="176" width="4" height="5"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">往上帶 · 光球升空寫出光字（北極星種子，接第五段）</text>
+</g>
+<text x="500" y="936" fill="#00AEEF" font-size="16" font-weight="700">⑥ 68–70.5s　光球升空寫出光字 thousands→millions</text>
+
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">情緒走向（一鏡接一鏡順順流下去，不要一格一格斷開）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="15">陰雨 → 雲裂光劈 → 抬頭迎光 → 號召聚攏 → 從沒幾人到坐滿 → 光鳥磨翅起飛 → 全場起立 → 兩光合成藍金 → 升空寫字、化成最亮的一點</text>
+</svg>

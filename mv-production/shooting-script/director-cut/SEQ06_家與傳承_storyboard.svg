@@ -1,0 +1,144 @@
+<svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第六環節《家·傳承》六格分鏡示意圖</title>
+<desc>106 到 117 秒：新居開燈團聚、孩子撲懷、阿俊別暖光、阿凱遞藍火、年輕人被點亮、燈火接力擴散往上拉。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第六環節《家·傳承》· 六格分鏡</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">事業的成果落回家裡，把光一個傳一個</text>
+
+<!-- 格1：新居開燈、暖光漫開、一家人團聚 -->
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 客廳暖光從窗灑入 -->
+<circle cx="300" cy="100" r="120" fill="url(#amber)" opacity="0.9"/>
+<!-- 窗框 -->
+<g fill="none" stroke="#E9A23B" stroke-width="3" opacity="0.6"><rect x="250" y="36" width="110" height="120"/><path d="M305 36 v120 M250 96 h110"/></g>
+<!-- 牆上開關＋父親的手 -->
+<rect x="40" y="92" width="12" height="20" rx="2" fill="#FFF4D6"/>
+<path d="M70 110 q-26 4 -28 18" stroke="#566370" stroke-width="6" fill="none" stroke-linecap="round"/>
+<!-- 一家人靠攏剪影 -->
+<g fill="#040a12">
+<path d="M120 200 q0 -52 22 -52 q22 0 22 52 z"/><circle cx="142" cy="138" r="13"/>
+<path d="M168 200 q0 -44 18 -44 q18 0 18 44 z"/><circle cx="186" cy="146" r="11"/>
+<path d="M206 200 q0 -28 12 -28 q12 0 12 28 z"/><circle cx="218" cy="166" r="8"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭推近暖窗 · 燈一亮、一家人靠攏</text>
+</g>
+<text x="40" y="360" fill="#00AEEF" font-size="16" font-weight="700">① 106–108s　新居開燈、暖光漫開、一家人團聚</text>
+
+<!-- 格2：孩子撲進父母懷裡 -->
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<circle cx="210" cy="118" r="118" fill="url(#amber)" opacity="0.75"/>
+<!-- 父母張臂 -->
+<g fill="#06121f">
+<path d="M120 210 q0 -64 26 -64 q26 0 26 64 z"/><circle cx="146" cy="132" r="16"/>
+<path d="M260 210 q0 -64 26 -64 q26 0 26 64 z"/><circle cx="286" cy="132" r="16"/>
+</g>
+<!-- 張開的手臂 -->
+<g stroke="#06121f" stroke-width="9" stroke-linecap="round" fill="none"><path d="M170 162 q24 -2 38 14"/><path d="M262 162 q-24 -2 -38 14"/></g>
+<!-- 孩子撲進中間、頭髮飄 -->
+<g transform="translate(216,176)">
+<path d="M-14 34 q0 -34 14 -34 q14 0 14 34 z" fill="#0a1a2b"/><circle cx="0" cy="-12" r="11" fill="#0a1a2b"/>
+<g stroke="#FFF4D6" stroke-width="2" opacity="0.5"><path d="M-8 -18 l-14 -6"/><path d="M8 -18 l14 -6"/></g>
+</g>
+<circle cx="216" cy="160" r="22" fill="url(#amber)" opacity="0.9"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">慢動作定格放大 · 把幸福推到最滿</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 108–109.5s　孩子撲進父母懷裡</text>
+
+<!-- 格3：★阿俊蹲下，把暖光別在新人胸口 -->
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="#0e1622"/>
+<circle cx="210" cy="120" r="80" fill="url(#amber)" opacity="0.55"/>
+<!-- 阿俊蹲身（左） -->
+<g fill="#1b2f44">
+<path d="M70 210 q-4 -46 26 -50 q24 -3 28 24 q4 26 -8 26 z"/><circle cx="96" cy="120" r="16"/>
+</g>
+<!-- 新人（右、站立年輕身形） -->
+<g fill="#243a52"><path d="M300 210 q0 -60 24 -60 q24 0 24 60 z"/><circle cx="324" cy="132" r="15"/></g>
+<!-- 一束暖光別到新人胸口 -->
+<g stroke="#E9A23B" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.85"><path d="M124 138 q90 -8 178 26"/></g>
+<circle cx="320" cy="160" r="20" fill="url(#amber)"/><circle cx="320" cy="160" r="7" fill="#FFF4D6"/>
+<!-- 新人胸口一滴淚 -->
+<path d="M312 150 q-2 8 0 12 q4 -2 2 -12" fill="#9fd4ff" opacity="0.7"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">近特寫、極輕推近 · 別光那刻卡點 ★</text>
+</g>
+<text x="40" y="648" fill="#E9A23B" font-size="16" font-weight="700">③ ★109.5–112s　阿俊把暖光別在新人胸口</text>
+
+<!-- 格4：★阿凱把藍火遞給年輕接班人 -->
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<circle cx="210" cy="120" r="80" fill="url(#spark)" opacity="0.55"/>
+<!-- 阿凱（左、托藍火） -->
+<g fill="#0a1a2b"><path d="M80 210 q0 -58 24 -58 q24 0 24 58 z"/><circle cx="104" cy="134" r="15"/></g>
+<g stroke="#0a1a2b" stroke-width="9" stroke-linecap="round" fill="none"><path d="M124 150 q34 -6 62 6"/></g>
+<!-- 年輕接班人（右、雙手承接） -->
+<g fill="#12283f"><path d="M300 210 q0 -60 24 -60 q24 0 24 60 z"/><circle cx="324" cy="130" r="15"/></g>
+<g stroke="#12283f" stroke-width="9" stroke-linecap="round" fill="none"><path d="M300 152 q-30 -6 -56 4"/></g>
+<!-- 一簇藍火被遞出 -->
+<g transform="translate(212,150)">
+<path d="M0 14 q-14 -10 -8 -26 q4 10 10 8 q-6 -14 4 -22 q-2 14 8 18 q10 6 6 22 q-2 8 -10 12 z" fill="#00AEEF"/>
+<path d="M0 10 q-7 -6 -4 -15 q3 6 6 4 q-3 -8 3 -12 q0 8 6 10 q5 4 2 12 z" fill="#FFF4D6"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">近特寫、極輕推近 · 交火那刻卡點 ★</text>
+</g>
+<text x="500" y="648" fill="#E9A23B" font-size="16" font-weight="700">④ ★113.5–115.5s　阿凱把藍火遞給接班人</text>
+
+<!-- 格5：年輕人被點亮、挺直腰桿 -->
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<circle cx="210" cy="116" r="70" fill="url(#spark)" opacity="0.6"/>
+<!-- 挺直站立的年輕人 -->
+<g fill="#0a1a2b">
+<path d="M186 210 l0 -70 q0 -10 24 -10 q24 0 24 10 l0 70 z"/><circle cx="210" cy="118" r="17"/>
+</g>
+<!-- 胸口穩定燃燒的藍火 -->
+<g transform="translate(210,150)">
+<path d="M0 16 q-15 -11 -9 -28 q5 11 11 9 q-7 -15 4 -24 q-2 15 9 19 q11 7 6 24 q-3 9 -11 13 z" fill="#00AEEF"/>
+<path d="M0 11 q-8 -6 -5 -16 q3 7 6 4 q-4 -8 3 -13 q-1 8 6 11 q6 4 3 13 z" fill="#FFF4D6"/>
+</g>
+<!-- 微推箭頭示意 -->
+<g stroke="#00AEEF" stroke-width="2" opacity="0.5" fill="none"><path d="M40 120 l16 0 M40 120 l-6 -5 M40 120 l-6 5" transform="translate(-6,0)"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">微推 · 被點亮、挺直腰桿、目光向前</text>
+</g>
+<text x="40" y="936" fill="#00AEEF" font-size="16" font-weight="700">⑤ 115.5–116.5s　年輕人被點亮、挺直腰桿</text>
+
+<!-- 格6：一傳二二傳四，燈火接力擴散、鏡頭往上拉 -->
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 城市底 -->
+<g fill="#040a12"><rect x="0" y="180" width="40" height="56"/><rect x="44" y="160" width="26" height="76"/><rect x="74" y="190" width="30" height="46"/><rect x="300" y="170" width="34" height="66"/><rect x="338" y="150" width="24" height="86"/><rect x="366" y="186" width="54" height="50"/></g>
+<!-- 燈火接力：1→2→4 幾何擴散 -->
+<g stroke="#00AEEF" stroke-width="2" opacity="0.55" fill="none">
+<path d="M210 200 L150 150 M210 200 L270 150 M150 150 L110 110 M150 150 L188 110 M270 150 L232 110 M270 150 L312 110"/>
+</g>
+<circle cx="210" cy="200" r="11" fill="url(#amber)"/>
+<g><circle cx="150" cy="150" r="8" fill="url(#amber)"/><circle cx="270" cy="150" r="8" fill="url(#amber)"/></g>
+<g><circle cx="110" cy="110" r="6" fill="url(#spark)"/><circle cx="188" cy="110" r="6" fill="url(#spark)"/><circle cx="232" cy="110" r="6" fill="url(#spark)"/><circle cx="312" cy="110" r="6" fill="url(#spark)"/></g>
+<!-- 往上拉箭頭 -->
+<g stroke="#FFF4D6" stroke-width="3" opacity="0.7" fill="none"><path d="M210 70 l0 -34 M210 36 l-9 12 M210 36 l9 12"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">往上拉、吸氣衝向燈海 · 接第七段</text>
+</g>
+<text x="500" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑥ 116.5–117s　燈火一傳二、二傳四、往上拉</text>
+
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">情緒走向（一口氣輕輕呼到底，不要切斷）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="15">成果落回家 → 一家團聚、孩子撲懷 → 阿俊別暖光、新人破涕為笑 → 阿凱遞藍火、年輕人被點亮 → 燈火接力擴散、上拉蓄力衝向燈海</text>
+</svg>

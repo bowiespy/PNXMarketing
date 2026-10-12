@@ -48,6 +48,9 @@ mv-production/
 ## 目前進度（更新於本次 session）
 - [x] 00–09 製作文件 + 提案 HTML 完成
 - [x] 製作級拍攝腳本：標準 + 全片鏡頭母表 + **SEQ01–SEQ08 全部逐幀完成**（89 顆鏡頭、3,672 幀）
+- [x] **導演講戲稿（白話版）`shooting-script/director-cut/`：SEQ01–08 全段完成**。用戶要的「白話、不要術語、段段連貫像看一場戲」版：白話正文順順流（每小節結尾有「接下去」連接句、段與段接點咬合）＋ 每小節摺疊 `<details>` 放精確 CG 數據（幀區間/鏡頭運動/一景多機剪點/燈光/色HEX/特效/音樂卡點）。SEQ01 另有 `SEQ01_火種_storyboard.svg` 六格分鏡圖。
+- [x] **六格分鏡 SVG：SEQ01–08 全段完成**（`director-cut/SEQ0X_*_storyboard.svg`，統一 960×1080 版型、品牌色、★標卡點）。
+- [x] **HTML 檢視器 `director-cut/index.html`**：把八段白話稿＋八張分鏡圖串成一頁（側邊目錄、深色電影感、技術細節摺疊）。用 `python3 director-cut/_build_viewer.py` 重建（需 `pip install --user markdown`）。改 .md 或 .svg 後重跑即可。
 - [ ] 可選：把 shooting-script 生成 HTML 檢視器（比 pitch/ 更細）；把 pitch HTML 升級到 shooting-script 深度
 - [ ] 待用戶提供：四老闆官方多角度照+授權、leader 真名/形象、Logo 向量檔、歌曲逐字 timecode
 

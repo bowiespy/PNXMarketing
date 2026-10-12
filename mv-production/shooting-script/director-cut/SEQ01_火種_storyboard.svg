@@ -1,0 +1,95 @@
+<svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第一環節《火種》六格分鏡示意圖</title>
+<desc>開場 0 到 16 秒：火苗呼吸、四老闆護光、四手捧光、化成光鳥、磨翅振翅、飛過夜城點亮一扇窗。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第一環節《火種》· 六格分鏡</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">開場 0–16 秒 ｜ 一束光的誕生，飛向第一個相信它的人 ｜ 順順一鏡接一鏡</text>
+
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="#000"/>
+<circle cx="210" cy="118" r="13" fill="url(#spark)"/><circle cx="210" cy="118" r="5" fill="#FFF4D6"/>
+<g fill="#7088a0"><circle cx="150" cy="80" r="2"/><circle cx="280" cy="150" r="2"/><circle cx="170" cy="170" r="1.6"/><circle cx="260" cy="70" r="1.6"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭極近、固定 · 火苗一明一暗像呼吸</text>
+</g>
+<text x="40" y="360" fill="#00AEEF" font-size="16" font-weight="700">① 0–4s　漆黑裡，火苗在呼吸</text>
+
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<circle cx="210" cy="150" r="26" fill="url(#spark)"/><circle cx="210" cy="150" r="8" fill="#FFF4D6"/>
+<g fill="#050b14">
+<path d="M70 236 q10 -90 30 -90 q20 0 30 90 z"/><path d="M150 236 q12 -116 34 -116 q22 0 34 116 z"/>
+<path d="M238 236 q12 -116 34 -116 q22 0 34 116 z"/><path d="M330 236 q10 -86 30 -86 q20 0 30 86 z"/>
+</g>
+<path d="M250 150 l-30 -2 M310 150 l30 -2" stroke="#1b3a57" stroke-width="3"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭往後退 → 露出四人剪影 · 一景三機</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 4–7s　四位老闆剪影圍著護光</text>
+
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="#08111d"/>
+<circle cx="210" cy="120" r="30" fill="url(#spark)"/><circle cx="210" cy="120" r="11" fill="#FFF4D6"/>
+<g fill="none" stroke="#E9A23B" stroke-width="9" stroke-linecap="round" opacity="0.85">
+<path d="M28 36 l120 56"/><path d="M392 36 l-120 56"/><path d="M40 210 l120 -52"/><path d="M380 210 l-120 -52"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">俯角特寫 · 手放開 → 火苗自己長大</text>
+</g>
+<text x="40" y="648" fill="#00AEEF" font-size="16" font-weight="700">③ 7–10.5s　四隻手，把光交出去</text>
+
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#040a12"><rect x="0" y="196" width="40" height="40"/><rect x="48" y="176" width="30" height="60"/><rect x="86" y="200" width="26" height="36"/><rect x="320" y="184" width="28" height="52"/><rect x="356" y="170" width="22" height="66"/><rect x="384" y="200" width="36" height="36"/></g>
+<g transform="translate(210,118)">
+<ellipse cx="0" cy="0" rx="11" ry="22" fill="url(#spark)"/>
+<path d="M-6 -6 q-46 -22 -78 -2 q40 6 70 18 Z" fill="#00AEEF" opacity="0.8"/>
+<path d="M6 -6 q46 -22 78 -2 q-40 6 -70 18 Z" fill="#00AEEF" opacity="0.8"/>
+<circle cx="0" cy="-20" r="5" fill="#FFF4D6"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭後拉上移 · 光長出翅膀、城市浮現</text>
+</g>
+<text x="500" y="648" fill="#00AEEF" font-size="16" font-weight="700">④ 10.5–13s　火苗長成一隻光鳥</text>
+
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g transform="translate(150,150) rotate(-12)">
+<g stroke="#FFF4D6" stroke-width="2" opacity="0.5"><path d="M40 30 l90 30"/><path d="M40 50 l90 28"/><path d="M44 70 l80 22"/></g>
+<ellipse cx="0" cy="0" rx="9" ry="20" fill="url(#spark)"/>
+<path d="M-4 -4 q-60 36 -92 78 q54 -16 84 -40 Z" fill="#0070E0"/>
+<path d="M4 -4 q60 36 92 78 q-54 -16 -84 -40 Z" fill="#0070E0"/>
+<circle cx="0" cy="-18" r="5" fill="#FFF4D6"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">微仰跟拍+傾斜 · 磨→振→拔，卡重拍</text>
+</g>
+<text x="40" y="936" fill="#00AEEF" font-size="16" font-weight="700">⑤ 13–14.5s　磨翅、用力一振、衝高</text>
+
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#040a12"><rect x="0" y="150" width="40" height="86"/><rect x="44" y="120" width="26" height="116"/><rect x="74" y="160" width="30" height="76"/><rect x="150" y="140" width="24" height="96"/><rect x="300" y="150" width="34" height="86"/><rect x="338" y="110" width="24" height="126"/><rect x="366" y="150" width="54" height="86"/></g>
+<g fill="#0a1a2b"><rect x="120" y="80" width="14" height="156"/><rect x="138" y="80" width="14" height="156"/></g>
+<path d="M70 40 q120 30 230 120" fill="none" stroke="#00AEEF" stroke-width="3" opacity="0.7"/>
+<g transform="translate(96,54) rotate(35)"><ellipse rx="6" ry="13" fill="url(#spark)"/><path d="M-3 -2 q-30 16 -48 38 q28 -8 44 -20Z" fill="#0070E0"/><path d="M3 -2 q30 16 48 38 q-28 -8 -44 -20Z" fill="#0070E0"/></g>
+<circle cx="332" cy="182" r="30" fill="url(#amber)"/><rect x="324" y="174" width="16" height="18" fill="#FFF4D6"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">航拍俯衝 · 點亮一扇暖窗 → 接第二段</text>
+</g>
+<text x="500" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑥ 14.5–16s　飛過夜城，點亮一扇窗</text>
+
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">情緒走向（一口氣呼到底，不要切斷）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="15">漆黑 → 微光 → 四人守護 → 光長成鳥 → 磨翅飛起 → 點亮一扇窗（飛到相信它的人身邊）</text>
+</svg>

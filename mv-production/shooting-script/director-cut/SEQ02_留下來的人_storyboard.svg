@@ -1,0 +1,137 @@
+<svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第二環節《留下來的人》六格分鏡示意圖</title>
+<desc>主歌 16 到 30 秒：從窗裡接出阿凱練話術、阿俊蹲下陪新人、遞咖啡、全屋六十七人微光骨牌、兩人對望一笑、一聲雷硬切。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第二環節《留下來的人》· 六格分鏡</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">深夜辦公室，一群人決定相信、留下來 ｜ 16–30 秒 ｜ 一鏡接一鏡順順流下去</text>
+
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="#08111d"/>
+<g fill="#1c2b3d"><rect x="14" y="18" width="200" height="150" rx="4"/></g>
+<g stroke="#566370" stroke-width="2" opacity="0.7"><path d="M30 44 h168"/><path d="M30 66 h140"/><path d="M30 88 h168"/><path d="M30 110 h120"/><path d="M30 132 h150"/></g>
+<g fill="#566370"><rect x="262" y="78" width="44" height="110"/></g>
+<path d="M284 60 a16 16 0 1 1 -0.1 0 Z" fill="#3a4658"/>
+<path d="M262 188 q22 -54 44 0 Z" fill="#3a4658"/>
+<line x1="252" y1="96" x2="216" y2="80" stroke="#566370" stroke-width="4" stroke-linecap="round"/>
+<circle cx="278" cy="120" r="9" fill="url(#spark)"/><circle cx="278" cy="120" r="3" fill="#FFF4D6"/>
+<circle cx="392" cy="44" r="7" fill="url(#amber)"/>
+<circle cx="356" cy="178" r="14" fill="#1a2a3c"/><circle cx="356" cy="178" r="6" fill="url(#amber)" opacity="0.6"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭穿窗進室、極輕推近 · 阿凱對白板默念話術</text>
+</g>
+<text x="40" y="360" fill="#00AEEF" font-size="16" font-weight="700">① 16–18s　從窗裡接出，阿凱白板前死練</text>
+
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="#0a1622"/>
+<g fill="#566370"><rect x="120" y="150" width="34" height="40" rx="3"/></g>
+<path d="M120 150 q17 -70 34 0 Z" fill="#3a4658"/>
+<circle cx="137" cy="128" r="14" fill="#3a4658"/>
+<g fill="#2a3645"><rect x="226" y="120" width="120" height="70" rx="4"/></g>
+<g fill="#1a2533"><rect x="240" y="134" width="92" height="6"/><rect x="240" y="150" width="70" height="6"/></g>
+<path d="M196 196 q26 -70 52 0 Z" fill="#0A2540"/>
+<circle cx="222" cy="120" r="18" fill="#13212f"/>
+<path d="M222 138 q14 6 30 22" stroke="#13212f" stroke-width="14" fill="none" stroke-linecap="round"/>
+<line x1="200" y1="160" x2="232" y2="156" stroke="#13212f" stroke-width="9" stroke-linecap="round"/>
+<circle cx="222" cy="98" r="22" fill="url(#amber)" opacity="0.85"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">過肩、輕手持微推 · 阿俊蹲到同高、手搭肩</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 20.5–22.5s　阿俊蹲下陪快撐不住的新人</text>
+
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="#0a1622"/>
+<path d="M70 150 q-16 6 -30 18 q30 -4 44 -2 Z" fill="#566370"/>
+<path d="M360 168 q14 8 26 20 q-28 -6 -42 -4 Z" fill="#3a4658"/>
+<g transform="translate(210,118)">
+<path d="M-46 -2 q-18 -10 -36 -6 q14 -6 30 -10 q10 6 6 16 Z" fill="#566370"/>
+<rect x="-30" y="-22" width="60" height="44" rx="10" fill="#1a2a3c"/>
+<rect x="-22" y="-30" width="44" height="20" rx="8" fill="#2a3645"/>
+<circle cx="0" cy="-2" r="34" fill="url(#amber)"/>
+<rect x="-13" y="-16" width="26" height="32" rx="6" fill="#FFF4D6"/>
+<g stroke="#FFF4D6" stroke-width="3" opacity="0.7"><path d="M-13 -28 q13 -12 26 0"/></g>
+<path d="M40 -2 q18 -10 36 -6 q-14 -6 -30 -10 q-10 6 -6 16 Z" fill="#3a4658"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">小特寫、靜止微俯 · 咖啡重量從一手交到另一手</text>
+</g>
+<text x="40" y="648" fill="#00AEEF" font-size="16" font-weight="700">③ 22.5–23.5s　遞上一杯咖啡（招牌動作）</text>
+
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#040a12">
+<rect x="0" y="60" width="44" height="140"/><rect x="50" y="40" width="30" height="160"/><rect x="86" y="74" width="26" height="126"/>
+<rect x="340" y="56" width="30" height="144"/><rect x="376" y="36" width="44" height="164"/>
+</g>
+<g fill="#0a1a2b"><rect x="150" y="100" width="120" height="100" rx="3"/><rect x="290" y="120" width="44" height="80"/></g>
+<g fill="#1a2a3c">
+<rect x="36" y="150" width="22" height="50" rx="4"/><rect x="96" y="140" width="22" height="60" rx="4"/>
+<rect x="170" y="138" width="22" height="62" rx="4"/><rect x="230" y="146" width="22" height="54" rx="4"/>
+<rect x="300" y="142" width="22" height="58" rx="4"/><rect x="360" y="152" width="22" height="48" rx="4"/>
+</g>
+<g><circle cx="47" cy="146" r="6" fill="url(#amber)"/><circle cx="107" cy="136" r="7" fill="url(#spark)"/>
+<circle cx="181" cy="134" r="8" fill="url(#amber)"/><circle cx="241" cy="142" r="6" fill="url(#spark)"/>
+<circle cx="311" cy="138" r="7" fill="url(#amber)"/><circle cx="371" cy="148" r="5" fill="url(#spark)"/></g>
+<path d="M40 142 l60 -6 l74 -2 l60 8 l60 -4 l50 10" fill="none" stroke="#FFF4D6" stroke-width="1.6" opacity="0.45" stroke-dasharray="4 5"/>
+<circle cx="404" cy="48" r="6" fill="url(#amber)" opacity="0.7"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">緩緩橫移、左滑到右 · 微光像骨牌一盞盞亮起</text>
+</g>
+<text x="500" y="648" fill="#00AEEF" font-size="16" font-weight="700">④ 25–27s　整屋67人深夜苦幹、微光骨牌</text>
+
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="#0a1622"/>
+<g fill="#0a1a2b"><rect x="170" y="40" width="14" height="160"/><rect x="236" y="40" width="14" height="160"/></g>
+<g transform="translate(96,116)">
+<rect x="-26" y="-22" width="52" height="48" rx="10" fill="#13212f"/>
+<rect x="-18" y="-32" width="36" height="20" rx="8" fill="#1a2a3c"/>
+<circle cx="0" cy="0" r="22" fill="url(#spark)"/>
+<path d="M-10 -4 q10 14 20 0" fill="none" stroke="#FFF4D6" stroke-width="2.4"/>
+<path d="M14 -8 l22 -8" stroke="#0070E0" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g transform="translate(324,116)">
+<rect x="-26" y="-22" width="52" height="48" rx="10" fill="#162638"/>
+<rect x="-18" y="-32" width="36" height="20" rx="8" fill="#1f2f40"/>
+<circle cx="0" cy="0" r="22" fill="url(#amber)"/>
+<path d="M-11 -4 q11 16 22 0" fill="none" stroke="#FFF4D6" stroke-width="2.4"/>
+<path d="M-14 -8 l-22 -8" stroke="#E9A23B" stroke-width="3" stroke-linecap="round"/>
+</g>
+<path d="M122 110 q88 -22 176 0" fill="none" stroke="#FFF4D6" stroke-width="1.4" opacity="0.4" stroke-dasharray="3 5"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">正反打、平視不動 · 阿凱看右、阿俊看左會心一笑</text>
+</g>
+<text x="40" y="936" fill="#00AEEF" font-size="16" font-weight="700">⑤ 27–29s　隔著人群，兩人對望一笑</text>
+
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#040a12"><rect x="0" y="150" width="40" height="86"/><rect x="40" y="124" width="26" height="112"/><rect x="350" y="140" width="28" height="96"/><rect x="382" y="120" width="38" height="116"/></g>
+<g transform="translate(120,150)">
+<rect x="-22" y="-18" width="44" height="40" rx="9" fill="#13212f"/>
+<circle cx="0" cy="-2" r="18" fill="url(#spark)"/>
+</g>
+<g transform="translate(300,150)">
+<rect x="-22" y="-18" width="44" height="40" rx="9" fill="#162638"/>
+<circle cx="0" cy="-2" r="18" fill="url(#amber)"/>
+</g>
+<g fill="#0a1a2b" opacity="0.8"><rect x="180" y="170" width="20" height="66"/><rect x="210" y="160" width="20" height="76"/><rect x="240" y="174" width="20" height="62"/></g>
+<rect x="0" y="0" width="420" height="236" fill="#dfe9ff" opacity="0.16"/>
+<path d="M250 0 l-44 70 l30 6 l-50 80" fill="none" stroke="#FFF4D6" stroke-width="5" opacity="0.85"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">微推→閃電過曝 · 一聲炸雷硬切，暖切冷接第三段</text>
+</g>
+<text x="500" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑥ 29–30s　相視一笑 → 一聲雷硬切</text>
+
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">情緒走向（一鏡接一鏡，不要切斷）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="15">窗外暖光進室 → 阿凱死練話術 → 阿俊蹲下陪新人、遞咖啡 → 新人決定留下 → 67人微光骨牌亮起 → 兩人對望一笑 →「咔」一聲雷，硬切冷雨</text>
+</svg>

@@ -1,0 +1,151 @@
+<svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第三環節《沒人看好》六格分鏡示意圖</title>
+<desc>主歌後半 30 到 44 秒：灰雨逆人潮、三扇門關上、阿凱咬牙藍火轉穩、阿俊讓傘、Marcus 點醒、握拳張掌雙色集氣。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第三環節《沒人看好》· 六格分鏡</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">灰雨、被拒、被點醒，用學習回應質疑 ｜ 30–44 秒 ｜ 一口悶氣憋到底，最後一次釋放</text>
+
+<!-- 格1：30–32s 灰雨逆人潮 -->
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#566370" opacity="0.5"><rect x="20" y="80" width="120" height="120"/><rect x="160" y="50" width="90" height="150"/><rect x="300" y="90" width="110" height="110"/></g>
+<g stroke="#566370" stroke-width="1.2" opacity="0.45"><path d="M40 0 l-18 200"/><path d="M120 0 l-18 200"/><path d="M210 0 l-18 200"/><path d="M300 0 l-18 200"/><path d="M380 0 l-18 200"/></g>
+<g fill="#10161C"><path d="M70 120 a26 14 0 0 1 52 0 z"/><path d="M150 110 a30 16 0 0 1 60 0 z"/><path d="M260 124 a24 13 0 0 1 48 0 z"/><path d="M330 112 a28 15 0 0 1 56 0 z"/></g>
+<g fill="#10161C"><rect x="92" y="120" width="6" height="70"/><rect x="176" y="110" width="7" height="80"/><rect x="280" y="124" width="6" height="66"/><rect x="354" y="112" width="7" height="78"/></g>
+<!-- 兩主角逆行背影 -->
+<path d="M196 134 q12 -10 24 0 l3 56 -30 0 z" fill="#0A2540"/><circle cx="208" cy="124" r="11" fill="#0A2540"/><circle cx="208" cy="150" r="9" fill="url(#spark)"/>
+<path d="M226 138 q11 -9 22 0 l3 52 -28 0 z" fill="#0A2540"/><circle cx="237" cy="129" r="10" fill="#0A2540"/><circle cx="237" cy="153" r="8" fill="url(#amber)"/>
+<path d="M180 150 l-26 -10 M150 150 l-30 -8" stroke="#566370" stroke-width="3" opacity="0.6"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭逆向往後退 · 兩人逆著黑傘人潮硬擠</text>
+</g>
+<text x="40" y="360" fill="#00AEEF" font-size="16" font-weight="700">① 30–32s　灰雨裡逆著黑傘人潮走、被推擠</text>
+
+<!-- 格2：32–35s 三扇門→翻筆記 -->
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="#08111d"/>
+<!-- 三扇門 -->
+<g>
+<rect x="24" y="44" width="78" height="130" fill="#1b2733" stroke="#566370" stroke-width="2"/>
+<rect x="56" y="44" width="46" height="130" fill="#0d1620"/><rect x="98" y="100" width="6" height="14" fill="#E9A23B" opacity="0.7"/>
+<rect x="140" y="44" width="78" height="130" fill="#1b2733" stroke="#566370" stroke-width="2"/>
+<rect x="172" y="44" width="46" height="130" fill="#0d1620"/><rect x="214" y="100" width="5" height="14" fill="#E9A23B" opacity="0.6"/>
+<rect x="256" y="44" width="78" height="130" fill="#1b2733" stroke="#566370" stroke-width="2"/>
+<rect x="288" y="44" width="46" height="130" fill="#0d1620"/><rect x="330" y="100" width="4" height="14" fill="#E9A23B" opacity="0.5"/>
+</g>
+<!-- 翻開的筆記特寫 -->
+<g transform="translate(348,120)">
+<path d="M0 20 l40 -6 0 56 -40 6 z" fill="#e8ecef"/><path d="M40 14 l40 6 0 56 -40 6 z" fill="#cfd6dc"/>
+<g stroke="#7f93a6" stroke-width="1.4"><path d="M8 32 l26 -4"/><path d="M8 44 l26 -4"/><path d="M8 56 l26 -4"/><path d="M48 30 l26 4"/><path d="M48 42 l26 4"/></g>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">三顆快切卡鼓點 → 接特寫 · 被拒就翻本子</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 32–35s　三扇門一扇接一扇關上 → 翻筆記</text>
+
+<!-- 格3：35–36.5s 阿凱咬牙、藍火轉穩 -->
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="#0a1622"/>
+<g stroke="#33414F" stroke-width="1" opacity="0.5"><path d="M50 0 l-14 236"/><path d="M150 0 l-14 236"/><path d="M250 0 l-14 236"/><path d="M350 0 l-14 236"/></g>
+<!-- 臉部特寫剪影 -->
+<path d="M150 40 q60 -16 110 16 q26 60 -6 150 q-50 30 -100 0 q-28 -90 -4 -166 z" fill="#13202e"/>
+<path d="M185 110 q22 -10 40 0" stroke="#0d1620" stroke-width="3" fill="none"/>
+<path d="M232 112 q14 -8 26 0" stroke="#0d1620" stroke-width="3" fill="none"/>
+<circle cx="205" cy="118" r="3" fill="#00AEEF"/><circle cx="244" cy="118" r="3" fill="#00AEEF"/>
+<path d="M198 168 q22 8 44 0" stroke="#0d1620" stroke-width="3" fill="none"/>
+<!-- 胸口藍火轉穩 -->
+<circle cx="210" cy="220" r="30" fill="url(#spark)"/><path d="M210 200 q-10 14 0 24 q10 -10 0 -24" fill="#FFF4D6"/>
+<g fill="#9fb3c6"><circle cx="180" cy="62" r="1.4"/><circle cx="262" cy="74" r="1.4"/><circle cx="220" cy="50" r="1.2"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">鏡頭微推近 · 咬牙篤定、藍火由閃轉穩</text>
+</g>
+<text x="40" y="648" fill="#E9A23B" font-size="16" font-weight="700">③ 35–36.5s　阿凱特寫、咬牙、胸口藍火轉穩 ★</text>
+
+<!-- 格4：36.5–38.5s 阿俊讓傘 -->
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g stroke="#566370" stroke-width="1.2" opacity="0.4"><path d="M30 0 l-14 200"/><path d="M120 0 l-14 200"/><path d="M300 0 l-14 200"/><path d="M390 0 l-14 200"/></g>
+<!-- 暖暈護住兩人 -->
+<ellipse cx="210" cy="140" rx="120" ry="86" fill="url(#amber)" opacity="0.55"/>
+<!-- 傘 -->
+<path d="M120 90 a90 40 0 0 1 180 0 z" fill="#10161C"/><rect x="208" y="90" width="4" height="84" fill="#10161C"/>
+<!-- 阿俊 -->
+<path d="M150 130 q12 -12 26 0 l4 60 -34 0 z" fill="#0A2540"/><circle cx="163" cy="120" r="12" fill="#0A2540"/><circle cx="163" cy="150" r="9" fill="url(#amber)"/>
+<!-- 夥伴 -->
+<path d="M248 138 q11 -10 22 0 l3 52 -28 0 z" fill="#2a3744"/><circle cx="259" cy="128" r="11" fill="#2a3744"/>
+<rect x="270" y="150" width="18" height="22" rx="3" fill="#1b2733"/>
+<!-- 阿俊手搭夥伴背 -->
+<path d="M188 150 q26 -6 48 4" stroke="#0A2540" stroke-width="6" fill="none" stroke-linecap="round"/>
+<!-- 金色雨絲 -->
+<g stroke="#FFF4D6" stroke-width="1.4" opacity="0.7"><path d="M130 60 l-8 50"/><path d="M300 64 l-8 50"/><path d="M210 50 l-6 36"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">輕手持微推 · 把傘讓給夥伴、暖暈護兩人</text>
+</g>
+<text x="500" y="648" fill="#00AEEF" font-size="16" font-weight="700">④ 36.5–38.5s　阿俊雨中把傘讓給想走的夥伴</text>
+
+<!-- 格5：39.5–41.5s Marcus 培訓台點醒 -->
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 背後螢幕 -->
+<rect x="120" y="20" width="180" height="96" rx="4" fill="#0A2540" stroke="#0070E0" stroke-width="2"/>
+<text x="210" y="74" fill="#FFF4D6" font-size="15" font-weight="700" text-anchor="middle">Good to Great</text>
+<!-- 投影光柱 -->
+<path d="M170 116 l-50 100 200 0 -50 -100 z" fill="#00AEEF" opacity="0.12"/>
+<!-- 講台 -->
+<rect x="178" y="160" width="64" height="56" fill="#0d1620"/>
+<!-- Marcus 略仰 -->
+<path d="M186 120 q24 -14 48 0 l6 44 -60 0 z" fill="#0A2540"/><circle cx="210" cy="110" r="14" fill="#13202e"/>
+<!-- 握拳手勢 -->
+<path d="M234 138 q22 -6 30 8" stroke="#0A2540" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="266" cy="148" r="7" fill="#0A2540"/>
+<!-- 麥克風 -->
+<rect x="188" y="132" width="3" height="20" fill="#566370"/><circle cx="189" cy="130" r="4" fill="#566370"/>
+<!-- 台下虛化人頭 -->
+<g fill="#06101C" opacity="0.85"><circle cx="50" cy="210" r="16"/><circle cx="100" cy="220" r="16"/><circle cx="330" cy="218" r="16"/><circle cx="380" cy="208" r="16"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">略仰、靜止 · 一句話收在握拳上、點醒台下</text>
+</g>
+<text x="40" y="936" fill="#00AEEF" font-size="16" font-weight="700">⑤ 39.5–41.5s　Marcus 培訓台講出一句話點醒（老闆穿插）</text>
+
+<!-- 格6：42.5–44s 握拳張掌雙色集氣 -->
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="#06101C"/>
+<!-- 左半藍火握拳 -->
+<g transform="translate(118,118)">
+<circle r="58" fill="url(#spark)"/>
+<path d="M-34 16 q-6 -28 14 -36 q10 -4 22 -2 q14 2 18 14 q4 22 -4 34 q-26 8 -50 -10 z" fill="#0A2540"/>
+<g stroke="#FFF4D6" stroke-width="3" opacity="0.85"><path d="M-18 -6 l-10 -4"/><path d="M-14 4 l-12 0"/><path d="M-10 14 l-12 4"/></g>
+<rect x="-40" y="14" width="26" height="20" rx="3" fill="#0070E0"/>
+</g>
+<!-- 右半暖光張掌 -->
+<g transform="translate(300,118)">
+<circle r="62" fill="url(#amber)"/>
+<g fill="#0A2540">
+<path d="M6 12 q-2 -24 4 -40 q8 -2 8 6 l-2 30 z"/>
+<path d="M16 8 q0 -28 8 -40 q8 0 6 8 l-6 32 z"/>
+<path d="M28 10 q4 -26 12 -34 q8 2 4 10 l-12 28 z"/>
+<path d="M0 16 q-12 -16 -10 -30 q8 -4 12 4 l4 26 z"/>
+<path d="M-8 24 q-10 8 -2 26 q22 14 44 4 q12 -10 8 -28 z"/>
+</g>
+</g>
+<!-- 中縫憋住半拍 -->
+<rect x="206" y="20" width="8" height="160" fill="#FFF4D6" opacity="0.12"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">定鏡蓄力 · 藍金集氣、憋半拍 → 炸進副歌</text>
+</g>
+<text x="500" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑥ 42.5–44s　握拳＋張掌、藍金雙色集氣、憋半拍 ★</text>
+
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">情緒走向（一口悶氣憋到底，最後一次釋放）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="15">灰雨逆人潮 → 三扇門關上 → 咬牙藍火轉穩 → 雨中讓傘 → 一句話點醒 → 雙色集氣憋住半拍（爆發前的吸氣）</text>
+</svg>

@@ -1,0 +1,167 @@
+<svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第五環節《建立》六格分鏡示意圖</title>
+<desc>主歌 2，75 到 106 秒：炫錶炫車硬切交屋、培訓塔升起、握手成交圍成圈、掌心暖光化大樹、藍塔暖樹合體成燈塔、燈塔光束掃過全城與年輕的臉。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第五環節《建立》· 六格分鏡</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">從拚命的人，變成帶人的人；建系統、立文化</text>
+
+<!-- 格1：炫錶炫車（冷）硬切 交屋給家庭（暖） -->
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="#000"/>
+<!-- 左半：冷藍紫炫耀者+名車 -->
+<rect x="0" y="0" width="210" height="236" fill="#2b2f44"/>
+<rect x="14" y="150" width="172" height="50" rx="14" fill="#171a2b"/>
+<ellipse cx="48" cy="200" rx="18" ry="18" fill="#0c0e18"/><ellipse cx="158" cy="200" rx="18" ry="18" fill="#0c0e18"/>
+<path d="M70 200 q40 -64 70 0 z" fill="#3a3f5c"/>
+<g fill="#566370"><path d="M104 100 q14 -34 28 0 v44 h-28 z"/><circle cx="118" cy="86" r="13"/></g>
+<rect x="128" y="118" width="16" height="9" fill="#9aa6c0"/>
+<!-- 硬切分隔線 -->
+<rect x="208" y="0" width="4" height="236" fill="#FFF4D6"/>
+<!-- 右半：暖陽客廳交屋 -->
+<rect x="212" y="0" width="208" height="236" fill="#e9b96a"/>
+<rect x="300" y="22" width="100" height="120" fill="#f6d79a"/>
+<g fill="#caa258"><rect x="346" y="22" width="4" height="120"/><rect x="300" y="80" width="100" height="4"/></g>
+<rect x="232" y="186" width="34" height="22" fill="#b07d3a"/><rect x="270" y="190" width="26" height="18" fill="#b07d3a"/>
+<g fill="#7a5226"><path d="M250 200 q14 -40 28 0 v8 h-28 z"/><circle cx="264" cy="160" r="13"/></g>
+<g fill="#9a6a30"><path d="M312 206 q12 -34 24 0 v2 h-24 z"/><circle cx="324" cy="172" r="11"/><path d="M348 206 q12 -34 24 0 v2 h-24 z"/><circle cx="360" cy="172" r="11"/></g>
+<g stroke="#fff4d6" stroke-width="3"><path d="M286 168 l18 4"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">硬切（一刀翻過來）· 冷而空 → 暖而實</text>
+</g>
+<text x="40" y="360" fill="#00AEEF" font-size="16" font-weight="700">① 75–77.5s　炫錶炫車（冷）硬切 交屋給家庭（暖）｜對比硬切</text>
+
+<!-- 格2：阿凱手一揮、藍積木搭成培訓塔 -->
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="#08111d"/>
+<!-- 白板 -->
+<rect x="48" y="36" width="150" height="120" rx="4" fill="#0f1d2c" stroke="#1b3a57" stroke-width="2"/>
+<!-- 阿凱身形 + 揮手 -->
+<g fill="#13243a"><path d="M150 196 q16 -56 34 0 z"/><circle cx="167" cy="128" r="14"/></g>
+<path d="M178 124 l36 -40" stroke="#0070E0" stroke-width="5" stroke-linecap="round"/>
+<circle cx="167" cy="146" r="6" fill="url(#spark)"/>
+<!-- 培訓塔：藍積木一塊塊嵌合往上 -->
+<g fill="#0070E0">
+<rect x="250" y="172" width="120" height="26" rx="3"/>
+<rect x="258" y="142" width="104" height="26" rx="3"/>
+<rect x="266" y="112" width="88" height="26" rx="3"/>
+<rect x="274" y="82" width="72" height="26" rx="3"/>
+</g>
+<g fill="#00AEEF" opacity="0.9"><rect x="282" y="54" width="56" height="24" rx="3"/></g>
+<!-- 飛來嵌合的積木 -->
+<rect x="356" y="40" width="40" height="18" rx="3" fill="#00AEEF" opacity="0.6"/>
+<g stroke="#FFF4D6" stroke-width="2" opacity="0.55"><path d="M310 144 h0"/><path d="M310 114 h0"/></g>
+<rect x="304" y="50" width="12" height="148" fill="#FFF4D6" opacity="0.08"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭微推＋微升 · 跟著塔一塊塊往上長</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 79–82s　阿凱手一揮、藍色積木搭成培訓塔｜跟著塔往上</text>
+
+<!-- 格3：握手成交→阿俊讓全隊手搭手圍成圈 -->
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 握手成交（左上小插） -->
+<g transform="translate(70,70)">
+<path d="M-34 0 l30 8 l30 -8" fill="none" stroke="#E9A23B" stroke-width="8" stroke-linecap="round"/>
+<circle cx="-4" cy="4" r="14" fill="url(#amber)"/>
+</g>
+<!-- 圍成圈：手搭手接觸鏈 + 掌心暖光匯中心 -->
+<g transform="translate(250,118)">
+<g fill="none" stroke="#7fa8cc" stroke-width="3" opacity="0.7">
+<circle cx="0" cy="0" r="78"/>
+</g>
+<g fill="#0a1a2b">
+<circle cx="0" cy="-78" r="13"/><circle cx="68" cy="-38" r="13"/><circle cx="68" cy="38" r="13"/>
+<circle cx="0" cy="78" r="13"/><circle cx="-68" cy="38" r="13"/><circle cx="-68" cy="-38" r="13"/>
+</g>
+<g stroke="#E9A23B" stroke-width="3" opacity="0.85">
+<path d="M0 -60 l0 40"/><path d="M52 -30 l-34 22"/><path d="M52 30 l-34 -16"/>
+<path d="M0 60 l0 -40"/><path d="M-52 30 l34 -16"/><path d="M-52 -30 l34 22"/>
+</g>
+<circle cx="0" cy="0" r="20" fill="url(#amber)"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭拉開＋環繞 · 由成交（果）帶到全隊（因）</text>
+</g>
+<text x="40" y="648" fill="#00AEEF" font-size="16" font-weight="700">③ 86–89s　握手成交→阿俊讓全隊手搭手圍成圈｜拉開看全隊</text>
+
+<!-- 格4：眾人掌心暖光匯成一棵發光大樹 -->
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 圍圈的人（俯角小點） -->
+<g fill="#0a1a2b"><circle cx="120" cy="196" r="9"/><circle cx="170" cy="206" r="9"/><circle cx="250" cy="206" r="9"/><circle cx="300" cy="196" r="9"/></g>
+<!-- 發光大樹：暖色 -->
+<rect x="202" y="120" width="16" height="80" rx="4" fill="#8a5a24"/>
+<circle cx="210" cy="96" r="56" fill="url(#amber)"/>
+<g fill="#E9A23B" opacity="0.9">
+<circle cx="176" cy="110" r="20"/><circle cx="244" cy="110" r="20"/><circle cx="210" cy="70" r="24"/>
+</g>
+<circle cx="210" cy="96" r="10" fill="#FFF4D6"/>
+<!-- 掌心暖光往樹幹底匯流 -->
+<g stroke="#E9A23B" stroke-width="3" opacity="0.75"><path d="M120 196 q60 -8 90 -40"/><path d="M300 196 q-60 -8 -90 -40"/></g>
+<!-- 葉光飄落 -->
+<g fill="#FFF4D6"><circle cx="150" cy="140" r="2.4"/><circle cx="266" cy="150" r="2.4"/><circle cx="200" cy="160" r="2"/><circle cx="240" cy="130" r="1.8"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭往上帶 · 從圓心長出一棵發光大樹</text>
+</g>
+<text x="500" y="648" fill="#00AEEF" font-size="16" font-weight="700">④ 89–91s　眾人掌心暖光匯成一棵發光大樹｜往上帶</text>
+
+<!-- 格5：藍塔與暖樹合體成一座燈塔 -->
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 城市底景 -->
+<g fill="#040a12"><rect x="0" y="178" width="40" height="58"/><rect x="44" y="162" width="26" height="74"/><rect x="350" y="170" width="30" height="66"/><rect x="384" y="150" width="36" height="86"/></g>
+<!-- 藍塔骨架 -->
+<g fill="#0070E0">
+<rect x="186" y="170" width="48" height="30"/>
+<rect x="192" y="138" width="36" height="32"/>
+<rect x="196" y="108" width="28" height="30"/>
+</g>
+<!-- 暖樹冠包外 -->
+<g fill="#E9A23B" opacity="0.85"><circle cx="184" cy="120" r="26"/><circle cx="236" cy="120" r="26"/><circle cx="210" cy="98" r="28"/></g>
+<!-- 燈塔頂燈醞釀 -->
+<circle cx="210" cy="74" r="22" fill="url(#amber)"/>
+<rect x="202" y="66" width="16" height="16" fill="#FFF4D6"/>
+<!-- 藍金交織光暈 -->
+<circle cx="210" cy="120" r="30" fill="url(#spark)" opacity="0.5"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">大遠景＋微仰 · 藍塔暖樹交纏合體成燈塔</text>
+</g>
+<text x="40" y="936" fill="#00AEEF" font-size="16" font-weight="700">⑤ 94.5–98.5s　藍塔與暖樹一起長高、合體成一座燈塔｜大遠景</text>
+
+<!-- 格6：燈塔光束掃過城市、掃過一張張年輕的臉（接第六段） -->
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 夜城天際線 -->
+<g fill="#040a12"><rect x="0" y="160" width="40" height="76"/><rect x="44" y="120" width="26" height="116"/><rect x="74" y="150" width="30" height="86"/><rect x="300" y="150" width="34" height="86"/><rect x="338" y="116" width="24" height="120"/><rect x="366" y="150" width="54" height="86"/></g>
+<!-- 燈塔（左側） -->
+<rect x="98" y="96" width="26" height="140" fill="#0a1a2b"/>
+<circle cx="111" cy="86" r="16" fill="url(#amber)"/>
+<!-- 旋掃光束 -->
+<path d="M111 86 L360 40 L380 150 Z" fill="#00AEEF" opacity="0.22"/>
+<path d="M111 86 L360 40 L370 95 Z" fill="#FFF4D6" opacity="0.18"/>
+<!-- 被點亮的窗 -->
+<g fill="#FFF4D6"><rect x="52" y="150" width="8" height="10"/><rect x="346" y="146" width="8" height="10"/><rect x="376" y="170" width="8" height="10"/></g>
+<!-- 年輕的臉被光掃亮（下緣仰望群像） -->
+<g fill="#9a6a30"><circle cx="180" cy="206" r="13"/><circle cx="224" cy="212" r="13"/><circle cx="268" cy="206" r="13"/></g>
+<g fill="#FFF4D6"><circle cx="180" cy="204" r="3"/><circle cx="224" cy="210" r="3"/><circle cx="268" cy="204" r="3"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">光束橫掃＋緩升 · 掃城、掃過年輕的臉 → 接第六段</text>
+</g>
+<text x="500" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑥ 98.5–106s　燈塔光束掃過城市、掃過一張張年輕的臉（接第六段）｜光束橫掃</text>
+
+<!-- footer：情緒走向 -->
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">這一段的情緒走向（一鏡接一鏡，不要斷開）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="14.5">炫耀（冷而空）→ 交屋給家庭（暖而實）→ 阿凱建藍塔 → 帶隊成交 → 阿俊圍圈成大樹 → 日夜教育 → 塔樹合體燈塔 → 光束掃城、掃過年輕的臉 → 柔下來準備傳承</text>
+</svg>

@@ -1,0 +1,3415 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PropNex《Sharpen the Wing》MV · 導演講戲稿（白話版）</title>
+<style>
+  :root {
+    --navy:#0A2540; --bg:#0b1622; --bg2:#0e1d2d; --card:#0f2032;
+    --blue:#0070E0; --sky:#00AEEF; --amber:#E9A23B; --gold:#FFF4D6;
+    --ink:#e6eef6; --mut:#8aa0b4; --line:#1b2f44;
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,"Segoe UI",Roboto,"PingFang TC","Microsoft JhengHei",sans-serif;
+    line-height:1.85; font-size:16.5px; }
+  a { color:var(--sky); text-decoration:none; }
+  .wrap { display:flex; max-width:1280px; margin:0 auto; }
+
+  /* 側邊目錄 */
+  nav.toc { position:sticky; top:0; align-self:flex-start; height:100vh; overflow:auto;
+    width:210px; flex:0 0 210px; padding:22px 14px; border-right:1px solid var(--line);
+    background:linear-gradient(180deg,#0b1622,#0a1320); }
+  nav.toc .brand { font-weight:800; color:var(--gold); font-size:15px; letter-spacing:.5px; }
+  nav.toc .brand small { display:block; color:var(--mut); font-weight:500; font-size:11.5px; margin-top:4px; line-height:1.5;}
+  nav.toc a { display:flex; align-items:baseline; gap:8px; padding:9px 10px; margin-top:6px;
+    border-radius:8px; color:var(--ink); border:1px solid transparent; }
+  nav.toc a:hover { background:#11253a; border-color:var(--line); }
+  nav.toc a b { color:var(--sky); font-size:13px; width:18px; }
+  nav.toc a span { flex:1; font-size:13.5px; }
+  nav.toc a em { color:var(--mut); font-style:normal; font-size:11px; }
+
+  main { flex:1; min-width:0; padding:34px 40px 120px; }
+  header.hero { border-bottom:1px solid var(--line); padding-bottom:22px; margin-bottom:30px; }
+  header.hero h1 { margin:0 0 8px; font-size:27px; color:var(--gold); }
+  header.hero p { margin:0; color:var(--mut); font-size:14.5px; }
+  header.hero .arc { margin-top:14px; color:#bcd0e2; font-size:14px; }
+
+  section.seq { padding-top:18px; margin-bottom:46px; border-top:1px dashed var(--line); }
+  .seq-tag { display:inline-block; background:#11253a; color:var(--sky); font-size:12.5px;
+    padding:4px 12px; border-radius:99px; border:1px solid var(--line); margin-bottom:16px; }
+  .board { background:#0d1b2a; border:1px solid var(--line); border-radius:12px; padding:10px;
+    margin-bottom:24px; box-shadow:0 6px 24px rgba(0,0,0,.3); }
+  .board svg { display:block; width:100%; height:auto; border-radius:6px; }
+  .board--todo { color:var(--mut); text-align:center; padding:40px; font-size:14px; }
+
+  article.script { max-width:820px; }
+  article.script h1 { font-size:23px; color:var(--gold); margin:.2em 0 .5em; }
+  article.script h2 { font-size:18px; color:var(--sky); margin:1.7em 0 .5em;
+    padding-bottom:6px; border-bottom:1px solid var(--line); }
+  article.script blockquote { margin:1em 0; padding:12px 16px; background:#10202f;
+    border-left:3px solid var(--amber); border-radius:0 8px 8px 0; color:#cfe0ee; font-size:15px; }
+  article.script blockquote p { margin:.3em 0; }
+  article.script strong { color:#fff; }
+  article.script hr { border:none; border-top:1px dashed var(--line); margin:1.8em 0; }
+  article.script table { border-collapse:collapse; width:100%; margin:1em 0; font-size:14px; }
+  article.script th, article.script td { border:1px solid var(--line); padding:7px 10px; text-align:left; }
+  article.script th { background:#11253a; color:var(--sky); }
+  article.script tr:nth-child(even) td { background:#0e1d2d; }
+
+  details { margin:.6em 0 1.2em; background:#0c1928; border:1px solid var(--line);
+    border-radius:8px; padding:0 14px; }
+  details[open] { padding-bottom:10px; }
+  summary { cursor:pointer; padding:11px 4px; color:var(--amber); font-size:13.5px;
+    font-weight:600; list-style:none; user-select:none; }
+  summary::-webkit-details-marker { display:none; }
+  summary:hover { color:var(--gold); }
+  details ul { margin:.3em 0 .6em; padding-left:20px; }
+  details li { font-size:13.5px; color:#b9ccdd; margin:.25em 0; }
+  details code { background:#14283c; padding:1px 6px; border-radius:4px; font-size:12.5px; color:#ffd9a0; }
+
+  @media (max-width:820px) {
+    nav.toc { display:none; }
+    main { padding:20px 16px 80px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="toc">
+    <div class="brand">Sharpen the Wing<small>PropNex 主題曲 MV · 導演講戲稿（白話版）</small></div>
+    <a href="#seq01"><b>01</b><span>火種</span><em>0–16s</em></a>
+<a href="#seq02"><b>02</b><span>留下來的人</span><em>16–30s</em></a>
+<a href="#seq03"><b>03</b><span>沒人看好</span><em>30–44s</em></a>
+<a href="#seq04"><b>04</b><span>不停前進·蛻變</span><em>44–75s</em></a>
+<a href="#seq05"><b>05</b><span>建立</span><em>75–106s</em></a>
+<a href="#seq06"><b>06</b><span>家·傳承</span><em>106–117s</em></a>
+<a href="#seq07"><b>07</b><span>遍佈全馬·燈海</span><em>117–145s</em></a>
+<a href="#seq08"><b>08</b><span>願景·北極星</span><em>145–153s</em></a>
+  </nav>
+  <main>
+    <header class="hero">
+      <h1>《Sharpen the Wing》動畫 MV · 導演講戲稿</h1>
+      <p>白話版 ｜ 2:33 ｜ 8 環節 ｜ 一鏡接一鏡，順順一場戲 ｜ 技術細節摺在每段「▸」裡，給做動畫的人</p>
+      <div class="arc">色彩走向：灰冷質疑 → 藍色精進 → 藍金交融 → 暖金家園　·　兩個爆點：0:44 雲開神光、1:57 穿雲燈海</div>
+    </header>
+    
+<section id="seq01" class="seq">
+  <div class="seq-tag">第 1 環節 · 開場 · 0–16s</div>
+  <div class="board"><svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第一環節《火種》六格分鏡示意圖</title>
+<desc>開場 0 到 16 秒：火苗呼吸、四老闆護光、四手捧光、化成光鳥、磨翅振翅、飛過夜城點亮一扇窗。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第一環節《火種》· 六格分鏡</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">開場 0–16 秒 ｜ 一束光的誕生，飛向第一個相信它的人 ｜ 順順一鏡接一鏡</text>
+
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="#000"/>
+<circle cx="210" cy="118" r="13" fill="url(#spark)"/><circle cx="210" cy="118" r="5" fill="#FFF4D6"/>
+<g fill="#7088a0"><circle cx="150" cy="80" r="2"/><circle cx="280" cy="150" r="2"/><circle cx="170" cy="170" r="1.6"/><circle cx="260" cy="70" r="1.6"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭極近、固定 · 火苗一明一暗像呼吸</text>
+</g>
+<text x="40" y="360" fill="#00AEEF" font-size="16" font-weight="700">① 0–4s　漆黑裡，火苗在呼吸</text>
+
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<circle cx="210" cy="150" r="26" fill="url(#spark)"/><circle cx="210" cy="150" r="8" fill="#FFF4D6"/>
+<g fill="#050b14">
+<path d="M70 236 q10 -90 30 -90 q20 0 30 90 z"/><path d="M150 236 q12 -116 34 -116 q22 0 34 116 z"/>
+<path d="M238 236 q12 -116 34 -116 q22 0 34 116 z"/><path d="M330 236 q10 -86 30 -86 q20 0 30 86 z"/>
+</g>
+<path d="M250 150 l-30 -2 M310 150 l30 -2" stroke="#1b3a57" stroke-width="3"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭往後退 → 露出四人剪影 · 一景三機</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 4–7s　四位老闆剪影圍著護光</text>
+
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="#08111d"/>
+<circle cx="210" cy="120" r="30" fill="url(#spark)"/><circle cx="210" cy="120" r="11" fill="#FFF4D6"/>
+<g fill="none" stroke="#E9A23B" stroke-width="9" stroke-linecap="round" opacity="0.85">
+<path d="M28 36 l120 56"/><path d="M392 36 l-120 56"/><path d="M40 210 l120 -52"/><path d="M380 210 l-120 -52"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">俯角特寫 · 手放開 → 火苗自己長大</text>
+</g>
+<text x="40" y="648" fill="#00AEEF" font-size="16" font-weight="700">③ 7–10.5s　四隻手，把光交出去</text>
+
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#040a12"><rect x="0" y="196" width="40" height="40"/><rect x="48" y="176" width="30" height="60"/><rect x="86" y="200" width="26" height="36"/><rect x="320" y="184" width="28" height="52"/><rect x="356" y="170" width="22" height="66"/><rect x="384" y="200" width="36" height="36"/></g>
+<g transform="translate(210,118)">
+<ellipse cx="0" cy="0" rx="11" ry="22" fill="url(#spark)"/>
+<path d="M-6 -6 q-46 -22 -78 -2 q40 6 70 18 Z" fill="#00AEEF" opacity="0.8"/>
+<path d="M6 -6 q46 -22 78 -2 q-40 6 -70 18 Z" fill="#00AEEF" opacity="0.8"/>
+<circle cx="0" cy="-20" r="5" fill="#FFF4D6"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭後拉上移 · 光長出翅膀、城市浮現</text>
+</g>
+<text x="500" y="648" fill="#00AEEF" font-size="16" font-weight="700">④ 10.5–13s　火苗長成一隻光鳥</text>
+
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g transform="translate(150,150) rotate(-12)">
+<g stroke="#FFF4D6" stroke-width="2" opacity="0.5"><path d="M40 30 l90 30"/><path d="M40 50 l90 28"/><path d="M44 70 l80 22"/></g>
+<ellipse cx="0" cy="0" rx="9" ry="20" fill="url(#spark)"/>
+<path d="M-4 -4 q-60 36 -92 78 q54 -16 84 -40 Z" fill="#0070E0"/>
+<path d="M4 -4 q60 36 92 78 q-54 -16 -84 -40 Z" fill="#0070E0"/>
+<circle cx="0" cy="-18" r="5" fill="#FFF4D6"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">微仰跟拍+傾斜 · 磨→振→拔，卡重拍</text>
+</g>
+<text x="40" y="936" fill="#00AEEF" font-size="16" font-weight="700">⑤ 13–14.5s　磨翅、用力一振、衝高</text>
+
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#040a12"><rect x="0" y="150" width="40" height="86"/><rect x="44" y="120" width="26" height="116"/><rect x="74" y="160" width="30" height="76"/><rect x="150" y="140" width="24" height="96"/><rect x="300" y="150" width="34" height="86"/><rect x="338" y="110" width="24" height="126"/><rect x="366" y="150" width="54" height="86"/></g>
+<g fill="#0a1a2b"><rect x="120" y="80" width="14" height="156"/><rect x="138" y="80" width="14" height="156"/></g>
+<path d="M70 40 q120 30 230 120" fill="none" stroke="#00AEEF" stroke-width="3" opacity="0.7"/>
+<g transform="translate(96,54) rotate(35)"><ellipse rx="6" ry="13" fill="url(#spark)"/><path d="M-3 -2 q-30 16 -48 38 q28 -8 44 -20Z" fill="#0070E0"/><path d="M3 -2 q30 16 48 38 q-28 -8 -44 -20Z" fill="#0070E0"/></g>
+<circle cx="332" cy="182" r="30" fill="url(#amber)"/><rect x="324" y="174" width="16" height="18" fill="#FFF4D6"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">航拍俯衝 · 點亮一扇暖窗 → 接第二段</text>
+</g>
+<text x="500" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑥ 14.5–16s　飛過夜城，點亮一扇窗</text>
+
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">情緒走向（一口氣呼到底，不要切斷）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="15">漆黑 → 微光 → 四人守護 → 光長成鳥 → 磨翅飛起 → 點亮一扇窗（飛到相信它的人身邊）</text>
+</svg>
+</div>
+  <article class="script"><h1>第一環節《火種》— 導演講戲稿（白話版）</h1>
+<blockquote>
+<p><strong>開場 ｜ 0 秒～16 秒 ｜ 配樂前奏</strong>
+這一段是整支片的開頭，要用「一束光」立下全片的靈魂。一鏡接一鏡、順順地流下去，不要一格一格斷開。
+讀法：照秒數往下看就好，像在腦中放一遍這段影片。白話正文給所有人看；每段末尾摺起來的「CG 技術細節」給做動畫的人照著做。</p>
+</blockquote>
+<p><strong>這一段的情緒走向</strong>：漆黑 → 一點微光 → 四個人一起守護它 → 光長大、變成一隻光做的鳥 → 鳥磨利翅膀飛起來 → 飛過夜晚的城市，點亮一扇窗（那扇窗就是兩個主角的辦公室，接下一段）。
+<strong>一句話</strong>：一束光的誕生，和它飛向第一個相信它的人。</p>
+<hr />
+<h2>① 0～4 秒　漆黑裡，一顆火苗在呼吸</h2>
+<p>一開始是全黑。第 0 秒，配樂第一下低音「咚」一響，畫面正中央亮起一顆小小的火苗，藍中帶金，只有指甲那麼大。</p>
+<p>它會「呼吸」——亮一下、暗一下，像心跳：先亮起來，接著慢慢變暗，然後再吸一大口氣亮得更亮。一共呼吸幾次，到第 4 秒的時候吸到最亮。</p>
+<p>鏡頭就貼著這顆火苗，正面、很近、很穩，只有非常輕微的晃動（像有人屏著呼吸捧著它）。後半段鏡頭非常非常慢地再靠近一點點，靠到最亮那一刻。火苗周圍飄著幾顆小灰塵，被它的光照得忽明忽暗；除了這顆光，四周什麼都沒有。</p>
+<blockquote>
+<p><strong>接下去</strong>：火苗吸到最亮的瞬間，畫面直接切走——亮到有點刺眼的那一下切，觀眾眼睛還沒回神，我們就已經在下一個畫面了。這顆「火苗的呼吸」是全片的心跳，最後一段的北極星會用同一個呼吸節奏呼應它。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（① 0–4 秒 / f0–96）</summary>
+<ul>
+<li><strong>鏡頭</strong>：正面平視、極近特寫（約 100mm 望遠的壓縮感），景深極淺、火苗前後 3cm 就糊掉。機位固定，只疊很輕的呼吸式手晃；第 2 秒（f48）起鏡頭實體極緩往前推一點點，到 f96 最亮幀。</li>
+<li><strong>火苗呼吸曲線</strong>：亮度 0→60%(f0–10) → 降 30%(f10–28) → 升 85%(f28–48，卡鼓點) → 降 45%(f48–72) → 升 100%(f72–96)。核心直徑由 18px 起。</li>
+<li><strong>光</strong>：全場唯一光源就是火苗自己發光（核心偏冷 6500K、邊緣偏暖 3000K），不要任何補光。</li>
+<li><strong>顏色</strong>：底黑帶深藍 <code>#0A2540</code>、角落更暗 <code>#06101C</code>；火心 <code>#0070E0</code> 過渡到亮金 <code>#FFF4D6</code>。</li>
+<li><strong>特效</strong>：發光的小光球 + 內部打轉的粒子（約 2000 顆）+ 低密度體積霧 + 後期 bloom 光暈。</li>
+<li><strong>音樂卡點</strong>：f0 低頻「咚」對火苗亮起；f48 副拍對第二次吸氣。底噪＝低頻嗡鳴＋心跳聲。</li>
+<li><strong>接法</strong>：開場前 6 幀由純黑淡入；f96 火苗最亮時硬切（亮度峰切）。</li>
+<li><strong>提醒</strong>：暗場容易出現雜訊亮點（螢火蟲），算圖採樣加倍。這個呼吸節奏要存好，SEQ08 北極星要用同一條。</li>
+</ul>
+</details>
+<hr />
+<h2>② 4～7 秒　鏡頭拉開，原來有四個人圍著它</h2>
+<p>接著鏡頭開始<strong>慢慢往後退</strong>。退著退著，黑暗裡浮現出四個人的身影——他們圍成半圈，站在火苗後面，手都伸向中間這顆光，像一起捧著、護著它。</p>
+<p>這四個人是公司的四位老闆。<strong>這裡只拍他們的剪影</strong>（逆著光、看不清楚臉），因為他們是真人，正式露臉留到最後兩段。但身形站位要看得出是誰：</p>
+<ul>
+<li><strong>Marcus</strong> 站在中間偏左，最高、最穩，像定海神針。</li>
+<li><strong>Steve</strong> 在他左邊外側，重心微微往前傾，一副要行動的樣子。</li>
+<li><strong>Evon</strong> 在中間偏右，右手慢慢抬起來，手掌朝著火苗。</li>
+<li><strong>Yuki</strong> 在最右邊，身形柔一點，一綹頭髮被氣流輕輕吹起來。</li>
+</ul>
+<p>他們幾乎站著不動，但是「活的」——胸口有呼吸的起伏、衣服有微微的晃動、輪廓被火光描成一條會閃動的金邊。到第 7 秒，四個人同時把手再往火苗靠近一點點，火苗感應到，又亮了一些。</p>
+<p><strong>這個畫面我們從三個角度拍，剪的時候這樣接</strong>：先用往後退的全景，讓觀眾看清「四個人一起護著一束光」的全貌；接著切近一點，越過 Steve 的肩膀看 Marcus 和那四隻靠近的手，強調那份「鄭重」；再切回全景，看火苗被靠近後跳動一下。（另外多拍一顆越過 Yuki 肩膀、看 Evon 抬手的角度備用。）</p>
+<blockquote>
+<p><strong>接下去</strong>：四隻手靠近的這個動作不要停，直接帶進下一個近景——同一個動作、換個角度繼續，所以看起來是連的，不是跳的。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（② 4–7 秒 / f96–168）</summary>
+<ul>
+<li><strong>鏡頭運動</strong>：承上一鏡的火苗特寫，鏡頭一路<strong>往後退並輕微升高</strong>（焦段感由望遠 60mm 拉到廣角 28mm），火苗轉成輕微失焦的發光球，四人身影由模糊進到清楚。</li>
+<li><strong>四人站位</strong>（圍半圈面朝火苗）：Marcus 中間偏左、最高；Steve 左外、重心前傾；Evon 右內、右手由腰抬到胸、掌朝火苗；Yuki 右外、髮絲飄。前景左下角放一張虛化的辦公桌角增加縱深，遠景是 2018 城市夜景的虛化光點。</li>
+<li><strong>一景多機（怎麼剪）</strong>：① 主機後退全景 f96–144 → ② 越過 Steve 肩的近景看 Marcus＋四手 f144–156 → ③ 切回主機全景看火苗跳動 f156–168。另備「越過 Yuki 肩看 Evon 抬手」一顆，review 想加可插在 f120–144。</li>
+<li><strong>動作節點</strong>：f108 Marcus 重心右腳→雙腳微轉；f120 Evon 手抬到胸高；f144 四人同時把手再靠近約 2cm，火苗亮 +8%；f156 四手定位、火苗脈動一下。全程四人胸口呼吸起伏、衣服次級晃動、輪廓金邊隨火苗呼吸閃動，所有人視線都集中在中央火苗。</li>
+<li><strong>光／色</strong>：火苗逆光，四人正面只給 5% 環境光保住輪廓——是純剪影，臉是暗的。剪影色 <code>#0A2540</code>，火苗藍金描邊。</li>
+<li><strong>特效</strong>：四道逆光的光柱從火苗穿過人縫射向鏡頭（縫隙光）＋浮塵＋頭髮衣服飄動模擬。</li>
+<li><strong>音樂</strong>：f96 弦樂／鋪底音進場，無台詞。</li>
+<li><strong>提醒</strong>：四位老闆是真人，這裡用剪影逆光可以避開臉部相似度的難題，但身形站位仍要對得上本人；要先拿到授權＋多角度照片。</li>
+</ul>
+</details>
+<hr />
+<h2>③ 7～10.5 秒　特寫：四隻手，和被捧大的光</h2>
+<p>鏡頭這時候從<strong>正上方稍微斜著往下看</strong>那顆火苗。四隻手從畫面四個角斜伸進來，指尖離火苗大約一個火苗的距離，<strong>不碰到它</strong>，就那樣捧著。</p>
+<p>7～8.75 秒：四隻手指尖再靠近一點，火苗又長亮了些。火光從下往上打在手掌上，照得指尖透出一點血色的暖紅，掌紋都看得見——這種「皮膚被光照透」的溫暖質感很重要，是讓整支片有靈魂的關鍵。手定在那裡，火苗在掌心之間「噗」地跳動了一下。</p>
+<p>8.75～10.5 秒：四隻手做完最後一次靠近，接著<strong>慢慢鬆開、往畫面外抽走</strong>。失去了包覆，火苗開始自己長大——從指甲大小漲到差不多一顆乒乓球，亮到中心有點過曝發白，裡面的光在加速打轉。到第 10.5 秒，它開始「拉長」變形，下緣冒出第一根像羽毛的光絲——有東西要誕生了。</p>
+<blockquote>
+<p><strong>接下去</strong>：手退出去、火苗變形的這個過程不要切，鏡頭一路跟著、慢慢往前推，直接帶進下一段「變成鳥」。所以②③④其實是一氣呵成：拉開看見四人 → 推近看四隻手 → 手放開、光長大，全部連著。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（③ 7–10.5 秒 / f168–252）</summary>
+<ul>
+<li><strong>鏡頭</strong>：從正上方俯角約 25° 往下看（約 85mm），先固定、只有極輕呼吸；8.75 秒（f210）後鏡頭緩緩往前推，手逐漸退出畫面上緣、火苗退到焦點外仍是亮的。</li>
+<li><strong>手的位置</strong>：四隻手從畫面四角斜伸入，指尖離火苗約一個火苗直徑、不接觸。</li>
+<li><strong>時間節點</strong>：f168–186 指尖再靠近共約 1.5cm，火苗亮 +15%；f186–200 指節皮膚微皺、指尖被照出血色（皮膚透光是 Soul 級溫暖的關鍵）；f200 火苗在掌心脈動一下（配一聲輕「叮」）；f210–245 四手抽離、火苗從約 18px 漲到 34px、中心過曝、內部粒子加速；f245–252 火苗拉長變形、下緣冒第一根羽狀光絲。</li>
+<li><strong>光／色</strong>：火光由下往上打亮手掌（戲劇性底光），指縫漏光；暖膚色＋藍金火光，這一段暖色變多。火苗漲大那下全畫面短暫提亮半格。</li>
+<li><strong>特效</strong>：發光球變大＋過曝光暈；掌心反射暖光斑；霧被強光推開一圈、浮塵被吹散；羽狀光絲萌生。</li>
+<li><strong>接法</strong>：②的「四手靠近」動作不切、直接帶進這顆俯角特寫（同動作換角度）；這顆又一路連到④變鳥，中間不切（或極短 6 幀溶接強調變形）。</li>
+<li><strong>提醒</strong>：皮膚透光（耳朵、指尖透紅）要做出來，這是溫度感的命脈。</li>
+</ul>
+</details>
+<hr />
+<h2>④ 10.5～13 秒　火苗長成一隻光做的鳥</h2>
+<p>鏡頭一邊往後拉開、一邊輕輕往上飄，給這顆光長大的空間。火苗的光開始重新排列：</p>
+<ul>
+<li>先是兩側往外展開，像長出小翅膀；</li>
+<li>頂端分出一個頭的光點；</li>
+<li>大概到一半的時候，翅膀半開、尾巴的光絲流出來，成形的瞬間灑出一串小火星；</li>
+<li>第 12 秒左右，一隻完整的「光鳥」懸在半空，藍金色、會發光、輪廓在呼吸。</li>
+</ul>
+<p>牠先把翅膀往下壓（蓄力），再高高抬起來——擺好要振翅起飛的姿勢。這時候黑暗的背景開始浮現出城市的輪廓：我們要從「虛無」來到「真實的城市上空」了。</p>
+<p>這隻光鳥就是片名《Sharpen the Wing（磨利翅膀）》的化身，<strong>後面還會出現好幾次</strong>，所以牠飛的樣子、發的光，在這裡就要定下來。</p>
+<details>
+<summary>▸ 點開看 CG 技術細節（④ 10.5–13 秒 / f252–312）</summary>
+<ul>
+<li><strong>鏡頭</strong>：一路往後拉開＋輕微弧線上移（焦段感由 85mm 拉到 50mm），給鳥成形的空間。</li>
+<li><strong>成形關鍵格</strong>：f252 火苗長條狀、下緣兩根羽絲；f264 兩側展開成雛翅、頂端分出頭部光點；f276 鳥形約 70%、翅半開、尾羽流出、灑落火星；f288 完整光鳥懸停、雙翅往下壓（蓄力）；f300 雙翅抬到最高；f312 翅停在高點（交給下一鏡振翅）。</li>
+<li><strong>背景</strong>：鳥的光開始照亮殘霧，城市輪廓以剪影慢慢浮現（從虛空過渡到城市上空）。</li>
+<li><strong>特效</strong>：粒子重組成鳥形＋成形火星＋能量拖尾雛形＋體積光。</li>
+<li><strong>音樂</strong>：上升氣音收束＋一聲清亮的「鳥鳴／風鈴」音色對 f288 成形。</li>
+<li><strong>提醒</strong>：光鳥＝片名母題，後面 SEQ04、SEQ07 還會用，這裡把牠的造型、飛行語彙、光色一次定死。</li>
+</ul>
+</details>
+<hr />
+<h2>⑤ 13～14.5 秒　磨利翅膀，用力一振，衝高</h2>
+<p>鏡頭微微仰著、跟著光鳥，帶一點點傾斜增加飛翔的動感。這三拍是全片會重複的招牌動作，記住這個節奏：</p>
+<ul>
+<li><strong>磨</strong>（13 秒）：翅膀尖端的光「唰」地收緊、變得鋒利——這就是「磨利翅膀」，視覺化給你看。</li>
+<li><strong>振</strong>（13.5 秒）：用力往下一振，身體往上竄高，後面拖出一條爆開的光尾。這一下要剛好踩在配樂的一個重拍上。</li>
+<li><strong>拔</strong>（14 秒）：翅膀收到最低、身體衝到最高，後面拉出速度線；接著翅膀再展開，轉成滑翔。</li>
+</ul>
+<p>下方的城市被牠掠過的光照亮一道移動的亮帶。</p>
+<blockquote>
+<p><strong>接下去</strong>：滑翔的方向順順地帶進下一個畫面，不要切斷，讓牠「就這樣飛過去」。「磨→振→拔」這個節奏，第四段和第七段的副歌會再用一次，變成觀眾能預期的爽點。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑤ 13–14.5 秒 / f312–348）</summary>
+<ul>
+<li><strong>鏡頭</strong>：微仰跟拍，帶 2° 左右的輕微傾斜增加飛翔感，隨鳥往上帶。</li>
+<li><strong>三拍動作（招牌 DNA）</strong>：f318「磨」翅尖能量收緊成銳利刃狀；f324「振」用力下振、身體竄高、拖尾爆開（★這一下卡配樂前奏的一記重拍／鈸）；f334「拔」翅收到最低、身體最高、拉速度線；f342 翅再展開轉滑翔；f348 滑翔姿準備掠城。</li>
+<li><strong>特效</strong>：翅尖收束特效＋下振拖尾爆量＋速度線／強動態模糊；鳥光掃過城市產生一道移動高光。</li>
+<li><strong>顏色</strong>：藍金為主，下振瞬間核心更亮 <code>#FFF4D6</code>。</li>
+<li><strong>提醒</strong>：把「磨→振→拔」這條動作曲線存成資產，SEQ04.06 和 SEQ07.01 直接重用。</li>
+</ul>
+</details>
+<hr />
+<h2>⑥ 14.5～16 秒　飛過夜城，點亮一扇窗</h2>
+<p>最後鏡頭拉成大遠景，像航拍：光鳥在前景拖著光尾，由左上往右下俯衝；中景是一片公寓樓房；遠景是雙子塔的剪影、飄著薄薄的雲、城市裡有車燈在緩緩移動。整座城是冷冷的藍黑色，還沒有溫度。</p>
+<p>光鳥俯衝下去，<strong>輕輕點了一下右下角的一扇窗</strong>——那扇原本暗暗的窗，「啪」地亮起一盞暖橘色的燈。這是整座冷城裡第一個出現的暖光。點完，光鳥拉起來、飛出畫面上方，鏡頭則繼續往那扇亮起來的窗推近。</p>
+<blockquote>
+<p><strong>接下一段</strong>：鏡頭一路推進，那扇窗的暖橘色光幾乎填滿整個畫面——就在這時候，畫面接到第二段、從這扇窗的「室內」接出來（外面的夜空 → 窗裡的辦公室，同一扇窗、同一種暖光，所以接得天衣無縫）。這扇窗就是兩個主角阿凱和阿俊的辦公室，那盞燈代表「這束光，飛到了第一個願意相信它的人身邊」。窗亮起的那一下，要剛好卡在配樂前奏結束、人聲快要進來的那個換氣口。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑥ 14.5–16 秒 / f348–384）</summary>
+<ul>
+<li><strong>鏡頭</strong>：大遠景航拍，邊下降邊往前推（廣角 24mm）。三層縱深：前景＝光鳥拖尾由左上掠向右下；中景＝公寓樓群，目標窗在右下黃金點；遠景＝雙子塔剪影＋薄雲＋緩動的車燈光點。</li>
+<li><strong>時間節點</strong>：f348–366 光鳥俯衝掠過樓群、拖尾劃弧；★f366 點觸目標窗、窗「啪」亮起暖橘 <code>#E9A23B</code>（整座冷城第一個暖光）；f378–384 光鳥拉起飛出上框、鏡頭繼續推向亮窗。</li>
+<li><strong>整城色調</strong>：冷藍黑＋城市冷白點光，只有那扇窗是暖橘，對比要明顯。鄰近 2–3 扇窗給一點反光。</li>
+<li><strong>★轉場到 SEQ02</strong>：鏡頭推到窗的暖光幾乎填滿畫面 → 第二段從這扇窗的「室內」接出來（同一扇窗、同種暖光連戲，外景夜空切室內辦公室，天衣無縫）。</li>
+<li><strong>音樂卡點</strong>：★f366 窗亮，對到前奏結束、人聲快進來的換氣口；配輕「叮」。</li>
+<li><strong>提醒</strong>：這扇窗的位置和造型要跟第二段室內辦公室的窗對得起來（同一扇窗的裡和外）。</li>
+</ul>
+</details>
+<hr />
+<h2>給 CG 的六個重點提醒（白話）</h2>
+<ol>
+<li><strong>這六段是連著的一場戲，不是六個獨立畫面</strong>。盡量用「動作沒做完就帶到下一鏡」的方式接（手還在靠近就切近景、鳥還在滑翔就飛過城市），整段要像一口氣呼到底。</li>
+<li><strong>全程只有一個光源</strong>：先是火苗 → 再是光鳥 → 最後是那扇窗。畫面裡不要出現來路不明的補光，不然「光的旅程」這個故事就破了。</li>
+<li><strong>火苗的呼吸節奏要記住</strong>，最後一段北極星會用同一個節奏，前後呼應。</li>
+<li><strong>光鳥「磨→振→拔」的動作</strong>之後要重複用，這裡先做漂亮、做到位。</li>
+<li><strong>四位老闆只拍剪影</strong>（逆光看不清臉），但身形站位要對得上本人；正式露臉留到後面。要拿到他們的授權和多角度照片。</li>
+<li><strong>最後那扇窗</strong>的位置和樣子，要跟第二段室內辦公室的窗對得起來（同一扇窗的裡和外）。</li>
+</ol>
+<hr />
+<h2>這一段的時間表（一眼看完）</h2>
+<table>
+<thead>
+<tr>
+<th>秒數</th>
+<th>畫面</th>
+<th>一句話</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–4</td>
+<td>火苗在黑暗裡呼吸</td>
+<td>一束光誕生</td>
+</tr>
+<tr>
+<td>4–7</td>
+<td>鏡頭退開，四位老闆剪影圍著護光</td>
+<td>起源：四個人</td>
+</tr>
+<tr>
+<td>7–10.5</td>
+<td>特寫四隻手，手放開、光長大變形</td>
+<td>把光交出去</td>
+</tr>
+<tr>
+<td>10.5–13</td>
+<td>火苗長成一隻光鳥</td>
+<td>光有了生命</td>
+</tr>
+<tr>
+<td>13–14.5</td>
+<td>光鳥磨翅、用力一振、衝高</td>
+<td>片名母題「磨利翅膀」</td>
+</tr>
+<tr>
+<td>14.5–16</td>
+<td>飛過夜城、點亮一扇窗 → 接第二段</td>
+<td>飛到相信它的人身邊</td>
+</tr>
+</tbody>
+</table></article>
+</section>
+
+<section id="seq02" class="seq">
+  <div class="seq-tag">第 2 環節 · Verse 1a · 16–30s</div>
+  <div class="board"><svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第二環節《留下來的人》六格分鏡示意圖</title>
+<desc>主歌 16 到 30 秒：從窗裡接出阿凱練話術、阿俊蹲下陪新人、遞咖啡、全屋六十七人微光骨牌、兩人對望一笑、一聲雷硬切。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第二環節《留下來的人》· 六格分鏡</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">深夜辦公室，一群人決定相信、留下來 ｜ 16–30 秒 ｜ 一鏡接一鏡順順流下去</text>
+
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="#08111d"/>
+<g fill="#1c2b3d"><rect x="14" y="18" width="200" height="150" rx="4"/></g>
+<g stroke="#566370" stroke-width="2" opacity="0.7"><path d="M30 44 h168"/><path d="M30 66 h140"/><path d="M30 88 h168"/><path d="M30 110 h120"/><path d="M30 132 h150"/></g>
+<g fill="#566370"><rect x="262" y="78" width="44" height="110"/></g>
+<path d="M284 60 a16 16 0 1 1 -0.1 0 Z" fill="#3a4658"/>
+<path d="M262 188 q22 -54 44 0 Z" fill="#3a4658"/>
+<line x1="252" y1="96" x2="216" y2="80" stroke="#566370" stroke-width="4" stroke-linecap="round"/>
+<circle cx="278" cy="120" r="9" fill="url(#spark)"/><circle cx="278" cy="120" r="3" fill="#FFF4D6"/>
+<circle cx="392" cy="44" r="7" fill="url(#amber)"/>
+<circle cx="356" cy="178" r="14" fill="#1a2a3c"/><circle cx="356" cy="178" r="6" fill="url(#amber)" opacity="0.6"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭穿窗進室、極輕推近 · 阿凱對白板默念話術</text>
+</g>
+<text x="40" y="360" fill="#00AEEF" font-size="16" font-weight="700">① 16–18s　從窗裡接出，阿凱白板前死練</text>
+
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="#0a1622"/>
+<g fill="#566370"><rect x="120" y="150" width="34" height="40" rx="3"/></g>
+<path d="M120 150 q17 -70 34 0 Z" fill="#3a4658"/>
+<circle cx="137" cy="128" r="14" fill="#3a4658"/>
+<g fill="#2a3645"><rect x="226" y="120" width="120" height="70" rx="4"/></g>
+<g fill="#1a2533"><rect x="240" y="134" width="92" height="6"/><rect x="240" y="150" width="70" height="6"/></g>
+<path d="M196 196 q26 -70 52 0 Z" fill="#0A2540"/>
+<circle cx="222" cy="120" r="18" fill="#13212f"/>
+<path d="M222 138 q14 6 30 22" stroke="#13212f" stroke-width="14" fill="none" stroke-linecap="round"/>
+<line x1="200" y1="160" x2="232" y2="156" stroke="#13212f" stroke-width="9" stroke-linecap="round"/>
+<circle cx="222" cy="98" r="22" fill="url(#amber)" opacity="0.85"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">過肩、輕手持微推 · 阿俊蹲到同高、手搭肩</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 20.5–22.5s　阿俊蹲下陪快撐不住的新人</text>
+
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="#0a1622"/>
+<path d="M70 150 q-16 6 -30 18 q30 -4 44 -2 Z" fill="#566370"/>
+<path d="M360 168 q14 8 26 20 q-28 -6 -42 -4 Z" fill="#3a4658"/>
+<g transform="translate(210,118)">
+<path d="M-46 -2 q-18 -10 -36 -6 q14 -6 30 -10 q10 6 6 16 Z" fill="#566370"/>
+<rect x="-30" y="-22" width="60" height="44" rx="10" fill="#1a2a3c"/>
+<rect x="-22" y="-30" width="44" height="20" rx="8" fill="#2a3645"/>
+<circle cx="0" cy="-2" r="34" fill="url(#amber)"/>
+<rect x="-13" y="-16" width="26" height="32" rx="6" fill="#FFF4D6"/>
+<g stroke="#FFF4D6" stroke-width="3" opacity="0.7"><path d="M-13 -28 q13 -12 26 0"/></g>
+<path d="M40 -2 q18 -10 36 -6 q-14 -6 -30 -10 q-10 6 -6 16 Z" fill="#3a4658"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">小特寫、靜止微俯 · 咖啡重量從一手交到另一手</text>
+</g>
+<text x="40" y="648" fill="#00AEEF" font-size="16" font-weight="700">③ 22.5–23.5s　遞上一杯咖啡（招牌動作）</text>
+
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#040a12">
+<rect x="0" y="60" width="44" height="140"/><rect x="50" y="40" width="30" height="160"/><rect x="86" y="74" width="26" height="126"/>
+<rect x="340" y="56" width="30" height="144"/><rect x="376" y="36" width="44" height="164"/>
+</g>
+<g fill="#0a1a2b"><rect x="150" y="100" width="120" height="100" rx="3"/><rect x="290" y="120" width="44" height="80"/></g>
+<g fill="#1a2a3c">
+<rect x="36" y="150" width="22" height="50" rx="4"/><rect x="96" y="140" width="22" height="60" rx="4"/>
+<rect x="170" y="138" width="22" height="62" rx="4"/><rect x="230" y="146" width="22" height="54" rx="4"/>
+<rect x="300" y="142" width="22" height="58" rx="4"/><rect x="360" y="152" width="22" height="48" rx="4"/>
+</g>
+<g><circle cx="47" cy="146" r="6" fill="url(#amber)"/><circle cx="107" cy="136" r="7" fill="url(#spark)"/>
+<circle cx="181" cy="134" r="8" fill="url(#amber)"/><circle cx="241" cy="142" r="6" fill="url(#spark)"/>
+<circle cx="311" cy="138" r="7" fill="url(#amber)"/><circle cx="371" cy="148" r="5" fill="url(#spark)"/></g>
+<path d="M40 142 l60 -6 l74 -2 l60 8 l60 -4 l50 10" fill="none" stroke="#FFF4D6" stroke-width="1.6" opacity="0.45" stroke-dasharray="4 5"/>
+<circle cx="404" cy="48" r="6" fill="url(#amber)" opacity="0.7"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">緩緩橫移、左滑到右 · 微光像骨牌一盞盞亮起</text>
+</g>
+<text x="500" y="648" fill="#00AEEF" font-size="16" font-weight="700">④ 25–27s　整屋67人深夜苦幹、微光骨牌</text>
+
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="#0a1622"/>
+<g fill="#0a1a2b"><rect x="170" y="40" width="14" height="160"/><rect x="236" y="40" width="14" height="160"/></g>
+<g transform="translate(96,116)">
+<rect x="-26" y="-22" width="52" height="48" rx="10" fill="#13212f"/>
+<rect x="-18" y="-32" width="36" height="20" rx="8" fill="#1a2a3c"/>
+<circle cx="0" cy="0" r="22" fill="url(#spark)"/>
+<path d="M-10 -4 q10 14 20 0" fill="none" stroke="#FFF4D6" stroke-width="2.4"/>
+<path d="M14 -8 l22 -8" stroke="#0070E0" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g transform="translate(324,116)">
+<rect x="-26" y="-22" width="52" height="48" rx="10" fill="#162638"/>
+<rect x="-18" y="-32" width="36" height="20" rx="8" fill="#1f2f40"/>
+<circle cx="0" cy="0" r="22" fill="url(#amber)"/>
+<path d="M-11 -4 q11 16 22 0" fill="none" stroke="#FFF4D6" stroke-width="2.4"/>
+<path d="M-14 -8 l-22 -8" stroke="#E9A23B" stroke-width="3" stroke-linecap="round"/>
+</g>
+<path d="M122 110 q88 -22 176 0" fill="none" stroke="#FFF4D6" stroke-width="1.4" opacity="0.4" stroke-dasharray="3 5"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">正反打、平視不動 · 阿凱看右、阿俊看左會心一笑</text>
+</g>
+<text x="40" y="936" fill="#00AEEF" font-size="16" font-weight="700">⑤ 27–29s　隔著人群，兩人對望一笑</text>
+
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#040a12"><rect x="0" y="150" width="40" height="86"/><rect x="40" y="124" width="26" height="112"/><rect x="350" y="140" width="28" height="96"/><rect x="382" y="120" width="38" height="116"/></g>
+<g transform="translate(120,150)">
+<rect x="-22" y="-18" width="44" height="40" rx="9" fill="#13212f"/>
+<circle cx="0" cy="-2" r="18" fill="url(#spark)"/>
+</g>
+<g transform="translate(300,150)">
+<rect x="-22" y="-18" width="44" height="40" rx="9" fill="#162638"/>
+<circle cx="0" cy="-2" r="18" fill="url(#amber)"/>
+</g>
+<g fill="#0a1a2b" opacity="0.8"><rect x="180" y="170" width="20" height="66"/><rect x="210" y="160" width="20" height="76"/><rect x="240" y="174" width="20" height="62"/></g>
+<rect x="0" y="0" width="420" height="236" fill="#dfe9ff" opacity="0.16"/>
+<path d="M250 0 l-44 70 l30 6 l-50 80" fill="none" stroke="#FFF4D6" stroke-width="5" opacity="0.85"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">微推→閃電過曝 · 一聲炸雷硬切，暖切冷接第三段</text>
+</g>
+<text x="500" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑥ 29–30s　相視一笑 → 一聲雷硬切</text>
+
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">情緒走向（一鏡接一鏡，不要切斷）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="15">窗外暖光進室 → 阿凱死練話術 → 阿俊蹲下陪新人、遞咖啡 → 新人決定留下 → 67人微光骨牌亮起 → 兩人對望一笑 →「咔」一聲雷，硬切冷雨</text>
+</svg>
+</div>
+  <article class="script"><h1>第二環節《留下來的人》— 導演講戲稿（白話版）</h1>
+<blockquote>
+<p><strong>主歌 1a ｜ 16 秒～30 秒 ｜ Verse 1a（人聲第一次進來）</strong>
+上一段那隻光鳥點亮了一扇窗，這一段我們就從那扇窗的「裡面」走進去——進到兩個主角的辦公室，看他們在深夜怎麼苦幹。一鏡接一鏡、順順地流下去，不要一格一格斷開。
+讀法：照秒數往下看就好，像在腦中放一遍這段影片。白話正文給所有人看；每段末尾摺起來的「CG 技術細節」給做動畫的人照著做。
+這段歌詞在唱：<em>我們的日常沒有濾鏡 / 真實的成果才是更好的路 / 銷售本事一層層疊上去、我們學得很深 / 當全世界都睡了的時候。</em></p>
+</blockquote>
+<p><strong>這一段的情緒走向</strong>：從窗外的暖光進到室內 → 阿凱在白板前一個人死命練話術 → 翻開寫滿筆記的本子（學得很深的證據）→ 阿凱抬頭，看見房間另一頭 → 阿俊蹲下來陪一個快撐不住的新人、遞上一杯咖啡 → 新人含著淚點頭（他也決定留下來）→ 鏡頭拉開，整間屋子六十七個人深夜還在拚，每個人胸口的微光像骨牌一個接一個亮起來 → 阿凱和阿俊隔著人群相視一笑 →「咔」一聲雷，硬切到下一段。</p>
+<p><strong>一句話</strong>：在沒人看好的深夜裡，第一批願意相信、願意留下來的人。</p>
+<hr />
+<h2>2.01　16～18 秒　從窗裡接出來：阿凱一個人在白板前死練</h2>
+<p>上一段鏡頭推進那扇暖橘色的窗，光幾乎填滿整個畫面——這一段就從那道暖光的「裡面」化開，我們已經站在辦公室裡了。同一扇窗、同一種暖光，外面是夜空，裡面是辦公室，接得天衣無縫。</p>
+<p>這是一間很簡陋的小辦公室，深夜。<strong>阿凱</strong>站在畫面左前方的白板前，白板上密密麻麻寫滿了銷售流程。他一手握著筆指著板子上的步驟，嘴巴無聲地默念著話術，整個人很投入；另一手不時翻一翻桌上那疊堆得老高的筆記。桌上還有一杯咖啡、一盞暖暖的桌燈打在他臉上。</p>
+<p>這時候的阿凱還是個「菜鳥黃毛」——廉價襯衫、領帶有點歪、瀏海亂亂的，但眼神有一股不服輸的勁。他胸口有一小撮藍色的火苗（這是他的「學習之火」），現在很微弱，是全片最弱的一刻，這是他的起點。練到一個段落，他停下來、皺起眉頭想了想，那撮藍火隨著他的專注稍微亮了一下。</p>
+<p>畫面右後方的窗台上，就停著上一段那隻光鳥，現在縮成一個小小的、會輕輕呼吸發光的小光點，安靜地陪著他。背景還有三四個同事在忙，但都是糊的，我們只看清楚阿凱。</p>
+<p>鏡頭擺得比他眼睛稍微低一點點，仰著看他，很穩，只有極輕極輕地往他推近一點點。</p>
+<blockquote>
+<p><strong>接下去</strong>：阿凱翻筆記的那個動作不要停——他的手才剛翻動本子，畫面就直接切到那本筆記的特寫，同一個翻的動作換個角度繼續，看起來是連的，不是跳的。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（2.01　16–18 秒 / f384–432）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景、約 40mm、淺景深（背景同事虛化）。略低角約 5°；f384–432 極輕推軌（1.0→1.05）＋微手持。對焦鎖阿凱。</li>
+<li><strong>轉場接點</strong>：由 SEQ01.06／2.07 那扇窗的暖光做 match cut／溶接進室內（同一扇窗的裡與外，連戲必須對得上）。</li>
+<li><strong>站位</strong>：阿凱站白板左前黃金點（x≈0.38），白板寫滿銷售流程手寫貼圖；桌上筆記堆高＋咖啡；窗台在右後方，光鳥以小發光體棲停（占畫面約 5%）；背景 3–4 位同事虛化忙碌。</li>
+<li><strong>動作節點</strong>：f384–402 對白板比劃、無聲默念話術、右手握筆指流程；f402–420 左手翻桌上筆記查找、重心隨語氣前後微移；f420–432 停頓皺眉思考、胸口藍火 +10% 亮。全程微呼吸、眨眼（f396、f424）、筆在指間轉半圈；窗台光鳥微弱呼吸發光、桌燈在臉上投暖光。</li>
+<li><strong>表情</strong>：主導情緒＝專注。眉微鎖、嘴型默念、視線在白板流程間掃視。</li>
+<li><strong>光</strong>：key＝桌燈暖光 3200K 由右下；fill＝窗外冷月光 5600K 由左後；藍火為臉部補一抹冷。</li>
+<li><strong>顏色</strong>：質疑灰環境 <code>#566370</code>／<code>#3a4658</code> ＋桌燈暖 ＋藍火點 <code>#0070E0</code>；冷暖比 6:4。</li>
+<li><strong>特效</strong>：胸口藍火 emissive（弱）。</li>
+<li><strong>音樂卡點</strong>：人聲第一句 "No fancy filters on our day-to-day" 起於 f384；環境聲＝紙筆聲、遠處鍵盤、冷氣低鳴。</li>
+<li><strong>提醒</strong>：阿凱階段 1 造型（廉價襯衫、領帶歪、瀏海亂、眼神不服輸）；藍火此刻最弱（全片亮度起點，務必鎖定基準）。</li>
+</ul>
+</details>
+<hr />
+<h2>2.02　18～19 秒　筆記本特寫：他真的學得很深</h2>
+<p>接著就是那本筆記本的大特寫，鋪滿整個畫面。這是一本翻到捲了邊的舊本子，上面密密麻麻全是手寫的銷售筆記、咖啡漬、重點圈劃——一看就知道是個拚命的人才會寫出這種本子。旁邊還有筆、便利貼、咖啡杯的邊。</p>
+<p>阿凱的手指從畫面外伸進來翻了一頁，露出更多筆記；然後筆尖點向其中一行重點。紙被翻動的時候微微彈了一下，旁邊咖啡也跟著輕輕晃。這顆是歌詞「我們學得很深」的具體證據——本子上寫的字要真的是銷售、話術的內容，可以放 PropNex 培訓的關鍵詞進去。</p>
+<p>鏡頭從正上方俯著拍這本本子，不動；只有焦點從近的那行字慢慢飄到遠的那行字，像有人的眼睛正在逐行讀過去。</p>
+<blockquote>
+<p><strong>接下去</strong>：筆尖點在那行字上的動作，順勢帶回阿凱——他剛點完，畫面就切回他的中景，像是他點完字、人也跟著抬起頭來。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（2.02　18–19 秒 / f432–456）</summary>
+<ul>
+<li><strong>鏡頭</strong>：極特寫插入鏡（insert），約 100mm 微距，俯拍 60°、靜止。f432–448 焦點由近字行 rack 到遠字行。</li>
+<li><strong>畫面</strong>：翻舊卷邊筆記本滿版，密密麻麻手寫銷售筆記＋咖啡漬＋重點圈劃；旁有筆、便利貼、咖啡杯緣。</li>
+<li><strong>動作節點</strong>：f432–444 阿凱手指入框翻頁、露出更多筆記；f444–456 筆尖點向一行重點字、紙因翻動微彈、咖啡微晃。全程紙纖維／墨跡微細節、指尖壓紙產生陰影。</li>
+<li><strong>光／色</strong>：桌燈暖光俯照；藍火在紙面投一抹冷反光（從畫框外）。紙的暖白 <code>#e8d9b5</code> ＋一抹藍冷，暖比上升。</li>
+<li><strong>特效</strong>：紙張軟體（soft-body）模擬；咖啡液面晃動。</li>
+<li><strong>音樂卡點</strong>：對位 "Sales skills stacking, learning deep"；翻頁聲、筆尖點紙聲。</li>
+<li><strong>接法</strong>：match-on-action 承 2.01 的翻筆記動作；接 2.03 用點字動作 cut 回阿凱。</li>
+<li><strong>提醒</strong>：這是「learning deep」的具象證據鏡，字一定要是真的銷售／話術筆記。</li>
+</ul>
+</details>
+<hr />
+<h2>2.03　19～20.5 秒　阿凱抬頭，望向房間另一頭</h2>
+<p>切回阿凱的中景。他從筆記抬起頭來，望向房間的另一端。他先是專注的表情，接著嘴角微微揚起一絲暖意——那是一種「還有人陪我一起熬」的感覺，胸口的藍火也穩穩地定了一下。他的肩膀微微鬆了一公分，呼吸、眨眼。</p>
+<p>這個「望過去」很重要：他的視線是貼著鏡頭旁邊往右邊看的，看的方向就是房間另一頭的阿俊。這條視線是後面兩人「隔空對望、你一眼我一眼」那一組鏡頭的伏筆，方向要先在這裡埋好。</p>
+<p>鏡頭平視他，不動，只有很輕的呼吸式晃動。</p>
+<blockquote>
+<p><strong>接下去</strong>：順著他望過去的這條視線，我們就跟著切到他看的方向——房間另一角，阿俊正蹲在一個新人旁邊。等於是「阿凱的目光帶我們走到阿俊那邊」。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（2.03　19–20.5 秒 / f456–492）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景、約 50mm、平視、靜止＋微呼吸。對焦阿凱。</li>
+<li><strong>動作節點</strong>：f456–474 從筆記抬頭、望向房間另一端（阿俊方向，eyeline 為 2.08 對望鋪陳）；f474–492 嘴角微揚（「還有人陪我熬」的暖意）、胸口藍火穩定一下。全程呼吸、眨眼、肩膀放鬆約 1cm。</li>
+<li><strong>表情</strong>：由專注→一絲暖意；視線越過鏡頭右方（對畫面外的阿俊）。</li>
+<li><strong>光／色</strong>：同 2.01 燈位；質疑灰 ＋桌燈暖 ＋藍火。</li>
+<li><strong>音樂卡點</strong>："while the rest of the world is fast asleep" 起頭。</li>
+<li><strong>接法</strong>：接 2.04 轉到阿俊線（場景內順著視線切到另一角）。</li>
+<li><strong>提醒</strong>：視線方向要與 2.08／2.09 兩人對望的 eyeline 幾何嚴格一致。</li>
+</ul>
+</details>
+<hr />
+<h2>2.04　20.5～22.5 秒　阿俊蹲下來，陪一個快撐不住的新人</h2>
+<p>來到辦公室的另一角。鏡頭越過<strong>阿俊</strong>的肩膀，拍他面前那個垂著頭、坐在桌前的新人——桌上散落著一堆資料，旁邊一杯咖啡，這個新人明顯是卡關了、快撐不住。阿俊的背和肩在畫面左邊三分之一，是虛的。</p>
+<p>阿俊蹲了下來，蹲到跟新人一樣的高度（不是站著俯視，是平視陪伴），右手輕輕搭上新人的肩膀——手搭上去的時候，衣服布料有被壓下去的感覺。接著他另一隻手指了指桌上的資料，輕聲地給新人打氣。新人的肩膀，從一開始的緊繃慢慢鬆了下來。</p>
+<p>這時候阿俊也還是個樸素、有點靦腆的菜鳥，但他就是那種「先顧別人再顧自己」的人。他胸口有一團琥珀色的暖暈，現在也很微弱，是全片最弱的起點。隨著他安撫新人，這團暖暈慢慢散開，把新人的臉照亮了一階。</p>
+<p>鏡頭很輕地手持著，到後段非常輕地往兩人推近一點點。</p>
+<blockquote>
+<p><strong>接下去</strong>：阿俊安撫的話還沒說完、暖暈正籠著兩個人的時候，鏡頭就帶到他手上那杯咖啡——他正要把咖啡推給新人。動作是連的。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（2.04　20.5–22.5 秒 / f492–540）</summary>
+<ul>
+<li><strong>鏡頭</strong>：過肩鏡（OTS）、約 65mm、過阿俊肩拍新人。輕手持（±2px）；f520 起極輕推。對焦新人的臉。</li>
+<li><strong>站位</strong>：前景阿俊背肩（虛化占左 1/3），新人垂頭坐桌前（散落資料），桌上一杯咖啡；阿俊暖暈籠罩兩人。</li>
+<li><strong>動作節點</strong>：f492–510 阿俊蹲下進入新人視線高度、右手搭新人肩（接觸有壓陷）；f510–528 阿俊另手指向資料、輕聲打氣、新人肩膀由緊→鬆；f528–540 阿俊暖暈擴散、照亮新人臉一階。全程阿俊呼吸沉穩、新人手指絞動（焦慮微動）。</li>
+<li><strong>表情</strong>：阿俊＝溫定笑眼、眉微抬安撫、目光不離新人；新人＝垂眼鎖眉、唇緊。</li>
+<li><strong>光／色</strong>：key＝阿俊暖暈（琥珀 3000K）；fill＝冷環境光；新人臉由暖暈補光。環境冷灰 <code>#333e4a</code>、阿俊暖琥珀 <code>#E9A23B</code> 成畫面暖心；冷暖比以阿俊為界 5:5。</li>
+<li><strong>特效</strong>：阿俊暖暈 emissive。</li>
+<li><strong>音樂卡點</strong>：人聲尾句；阿俊低語（無具體台詞或極輕）。</li>
+<li><strong>提醒</strong>：阿俊階段 1（樸素、靦腆、先顧別人）；暖暈此刻最弱（全片亮度起點）。手搭肩需做布料壓陷與接觸陰影。</li>
+</ul>
+</details>
+<hr />
+<h2>2.05　22.5～23.5 秒　遞咖啡：一個小動作，接住一個人</h2>
+<p>特寫那杯咖啡的交接。阿俊的手把一杯溫熱的咖啡推向新人，杯口還冒著一縷熱氣。新人的手猶豫了一下，才接了過去——兩隻手交接的時候，那杯咖啡的重量從一隻手轉移到另一隻手，看得出那一下的猶豫和接受。咖啡液面輕輕晃，熱氣往上升，被暖光照亮。</p>
+<p>這個「遞咖啡」是阿俊的招牌動作——代表他「接住人」的方式。後面的段落還會再回扣這個動作，所以在這裡先立起來。</p>
+<p>鏡頭微微俯著，不動。</p>
+<blockquote>
+<p><strong>接下去</strong>：新人接過咖啡的手往回收，鏡頭順勢往上帶到新人的臉——我們要看他接過咖啡之後的表情。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（2.05　22.5–23.5 秒 / f540–564）</summary>
+<ul>
+<li><strong>鏡頭</strong>：插入特寫（insert CU）、約 85mm、靜止微俯。對焦咖啡杯交接。</li>
+<li><strong>動作節點</strong>：f540–552 阿俊的手把溫熱咖啡推向新人（杯口冒微熱氣 wisp）；f552–564 新人的手猶豫後接過（兩手交接的重量轉移）。全程咖啡液面微晃、熱氣上升被暖光照亮。</li>
+<li><strong>光／色</strong>：阿俊暖暈 ＋桌燈；暖琥珀為主。</li>
+<li><strong>特效</strong>：咖啡熱氣（體積）；液面軟體。</li>
+<li><strong>音樂卡點</strong>：杯子輕碰桌聲；溫暖音色點綴。</li>
+<li><strong>提醒</strong>：小物件大情感——遞咖啡＝阿俊招牌行為，後續 SEQ 可 callback。</li>
+</ul>
+</details>
+<hr />
+<h2>2.06　23.5～25 秒　新人含著淚抬起眼：他也決定留下來了</h2>
+<p>新人臉部的大特寫。這是這一段的情感小高點，演法要克制、要真，不要誇張。</p>
+<p>一開始他還垂著眼、抿著唇、肩膀縮著。接著他緩緩抬起眼睛，眼眶開始泛起淚光（含著、但還沒掉下來）。他對上了阿俊的目光（阿俊在畫面外），眼神鬆動了，嘴角微微顫抖。最後他吸了一口氣，輕輕點了一下頭——那個點頭的意思是「我被接住了，我留下來」。</p>
+<p>他鼻頭微微紅、睫毛輕顫、吞嚥了一下。最重要的是：在這個過程裡，他胸口也被阿俊的暖暈映出了一點點微光，剛剛亮起——這代表「這個新人也成了願意相信、願意留下來的人」。</p>
+<p>鏡頭平視他，非常輕地往他推近一點點。</p>
+<blockquote>
+<p><strong>接下去</strong>：新人這一點頭、胸口微光剛亮，鏡頭就從這張臉拉開——一路拉開到整間辦公室的大全景，讓我們看見「不只他一個，整屋子的人都在」。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（2.06　23.5–25 秒 / f564–600）</summary>
+<ul>
+<li><strong>鏡頭</strong>：特寫、約 85mm、平視微推（1.0→1.06）。對焦新人雙眼。</li>
+<li><strong>關鍵格</strong>：f564 垂眼、唇緊、肩縮；f576 緩緩抬眼、眼眶開始泛光（含淚）；f588 對上阿俊（畫面外）、眼神鬆動、嘴角微顫；f600 吸一口氣、輕點頭（被接住了）。</li>
+<li><strong>動作</strong>：主＝垂眼→抬眼→點頭的情緒轉折；微＝眼眶含光、鼻頭微紅、睫毛微顫、一次吞嚥；環境＝胸口被阿俊暖暈映出一點微光初亮。</li>
+<li><strong>表情</strong>：FACS＝AU1+AU2（眉內抬）、AU6（眼輪匝肌）、含淚未落；將笑未笑（杜鄉式）。</li>
+<li><strong>特效</strong>：眼睛濕潤反光、淚膜。</li>
+<li><strong>光／色</strong>：暖暈補光、catchlight 在眼中（阿俊暖光形狀）；暖琥珀提亮臉、背景冷。</li>
+<li><strong>音樂卡點</strong>：音樂稍留白讓情緒呼吸。</li>
+<li><strong>提醒</strong>：SEQ02 的情感小高點；微表情要克制真實，勿誇張。</li>
+</ul>
+</details>
+<hr />
+<h2>2.07　25～27 秒　拉開：整屋六十七個人，深夜還在拚</h2>
+<p>鏡頭從新人的臉一路拉開，變成整間開放式辦公室的大全景。這是深夜，但屋子裡滿是人——這就是 PropNex 最關鍵的數字「六十七個人」（這顆鏡頭大概呈現二十到二十五個作代表），他們分成好幾組：有人在打電話、有人圍著白板討論、有人在練習話術、有人剛談成擊掌。窗外的城市已經一片漆黑、家家戶戶都熄了燈睡了（呼應歌詞「全世界都睡了」），只有這間屋子還亮著。窗台上那隻光鳥還靜靜停著、發著微光。</p>
+<p>鏡頭橫著、慢慢地從左滑到右，掃過整間屋子。前景會有人進進出出，做出空間的層次感。每一組人的動作節奏都錯開一點，不要看起來像複製貼上。</p>
+<p>最關鍵的是：當鏡頭滑過每一組人的時候，他們胸口的微光像<strong>骨牌一樣，一個接一個依序亮起來</strong>——這顆鏡頭就是「六十七個人決定一起相信」的視覺註腳。</p>
+<blockquote>
+<p><strong>接下去</strong>：鏡頭滑到最後，落在阿凱身上——順勢推進到阿凱的特寫，準備帶出兩位主角隔空對望的這一組鏡頭。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（2.07　25–27 秒 / f600–648）</summary>
+<ul>
+<li><strong>鏡頭</strong>：大全景（WS）、約 28mm、T4.0（光圈收一點看清群像）。慢速橫移 dolly，左→右移過全屋，前景人物進出框做縱深。對焦中景群組。</li>
+<li><strong>站位</strong>：67 人（此鏡呈現約 20–25 人代表）分多組：打電話／白板討論／練習／擊掌；窗外城市已熄燈（world asleep）；窗台光鳥棲停發微光。</li>
+<li><strong>動作節點</strong>：f600–624 鏡頭橫移、各組錯開節奏動作（staggered 2–5f offset，避複製感）；f624–648 鏡頭移過時眾人胸口微光骨牌式依序亮起（每人 +微光、2–3f 間隔）。全程衣物／椅子／紙張隨人動、白板筆跡。</li>
+<li><strong>表情</strong>：群像各異（專注／疲憊／相視打氣）；hero 2–3 人精修、其餘不需個別精修。</li>
+<li><strong>光／色</strong>：室內冷灰日光燈 ＋各桌暖燈點 ＋胸口微光 ＋窗外冷藍 navy；冷暖比 7:3。</li>
+<li><strong>特效</strong>：胸口微光 instancing（67 點，遠景用 sprite）。</li>
+<li><strong>音樂卡點</strong>：間奏／人聲尾韻；環境群聲（電話、討論、笑）。</li>
+<li><strong>提醒</strong>：「67 人」是公司關鍵數字，此鏡是它的視覺註腳；微光骨牌＝「一群人決定相信」。</li>
+</ul>
+</details>
+<hr />
+<h2>2.08–2.09　27～29 秒　隔著人群，兩個人對望一笑</h2>
+<p>接著是一組「你看我、我看你」的對望鏡頭：先給阿凱一張臉、再給阿俊一張臉，你一來、我一回。兩人此刻還沒出現在同一個畫面裡，就靠這一來一回，把他們之間的羈絆先建立起來。</p>
+<p><strong>先看阿凱（27～28 秒）</strong>：他的臉部特寫。他抬起眼望向阿俊的方向，露出一個剛毅裡帶著暢快的會心一笑，輕輕點了個頭，胸口藍火亮了一下。他的視線是指向畫面右邊的（看著阿俊）。</p>
+<p><strong>再看阿俊（28～29 秒）</strong>：切到阿俊的臉部特寫做回應。他回望過來，露出溫暖大哥式的笑容、眼角彎起來（有魚尾紋），胸口暖暈也亮了一下，輕輕點頭回應。他的視線是指向畫面左邊的（看著阿凱）。</p>
+<p>兩顆都是平視、不動、只有很輕的呼吸。兩個人的視線方向要嚴格對上——阿凱看右、阿俊看左，像是真的在看著彼此。</p>
+<blockquote>
+<p><strong>接下去</strong>：阿俊這個點頭回應的笑還掛在臉上，鏡頭就拉開、把兩個人收進同一個畫面裡——這是他們整段第一次同框。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（2.08–2.09　27–29 秒 / f648–696）</summary>
+<ul>
+<li><strong>2.08 阿凱（f648–672）</strong>：特寫、約 85mm、靜止微呼吸。f648–672 阿凱抬眼望向阿俊方向、會心一笑、輕點頭；微＝眨眼、藍火亮一下。表情＝剛毅中的暢快笑，視線指向畫面右（對 2.09 阿俊）。光＝桌燈暖 ＋藍火；冷環境中藍火提亮臉。</li>
+<li><strong>2.09 阿俊（f672–696）</strong>：特寫、約 85mm、靜止微呼吸。f672–696 阿俊回望、溫暖一笑、眼角彎；微＝暖暈亮一下、輕點頭回應。表情＝溫暖大哥式笑、眼角魚尾紋，視線指向畫面左（對 2.08 阿凱）。光＝暖暈 ＋環境；暖琥珀提亮。</li>
+<li><strong>音樂卡點</strong>：音樂過門。</li>
+<li><strong>接法</strong>：正反打——2.08 接 2.09；2.09 接 2.10 兩人 2-shot。</li>
+<li><strong>提醒</strong>：兩人此刻尚未同框，靠正反打建立羈絆；eyeline 與 180° 線必須嚴格對位一致，2.10 才首次同框。</li>
+</ul>
+</details>
+<hr />
+<h2>2.10　29～30 秒　相視一笑，定下「留下來」——然後一聲雷切走</h2>
+<p>承著阿俊那個點頭回應，鏡頭一拉開，把兩個人一起收進同一個畫面裡（畫面中央偏腰以上、兩個人都看得清楚）。他們隔著一整屋忙碌的人群，分站兩端，這是整段第一次兩個人同時出現在畫面上。</p>
+<p>兩人相視而笑、各自輕輕點頭——這一刻「決定留下來」正式確立了。緊接著，兩人胸口的藍火和暖光同時亮到這一整段的最高點（雖然還是全片最弱的階段，但這是他們此刻的巔峰）。鏡頭很輕地往他們推近一點。</p>
+<p>就在最後兩格（29.9 秒那一下），窗外突然「咔」地一道閃電白光劈過——畫面過曝兩格，整個冷白頂光打進來。同一瞬間，一記雷聲加上鼓點砸下來，硬切到下一段。這道閃電和雷聲，就是在預告第三段的雷雨。</p>
+<blockquote>
+<p><strong>接下一段</strong>：這個雷聲＋閃電的硬切，是全片第一個情緒急轉——從「留下來的溫暖」一刀切進「沒人看好的冷」。下一段（第三環節《沒人看好》）一開場就是灰雨的街道、黑傘、逆著人潮走的主角。所以這一刀要切得狠、雷要卡得準，讓觀眾從暖窗瞬間掉進冷雨裡。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（2.10　29–30 秒 / f696–720）</summary>
+<ul>
+<li><strong>鏡頭</strong>：兩人中景 2-shot、約 50mm、微推（1.0→1.05）。兩人隔忙碌人群分立兩端入同框。對焦兩人。</li>
+<li><strong>動作節點</strong>：f696–710 兩人相視而笑、各自輕點頭（「決定留下來」確立）；f710–718 胸口藍火／暖光同時亮到本段最高；f718–720 窗外突然一道閃電白光掠過（預示 SEQ03 雷雨）、2 幀過曝。</li>
+<li><strong>表情</strong>：兩人各自的招牌笑（剛毅暢快／溫暖）。</li>
+<li><strong>特效</strong>：窗外閃電 flash；胸口光同步亮。</li>
+<li><strong>光／色</strong>：環境 ＋雙光；f718 閃電瞬間冷白頂光打入；冷環境 ＋雙人暖／藍光，f718 突插冷白。</li>
+<li><strong>音樂卡點</strong>：★f718 一記雷聲 SFX ＋鼓點，硬切 SEQ03。</li>
+<li><strong>★轉場到 SEQ03</strong>：雷聲 ＋閃電白 hard cut 到 3.01 灰雨街道（情緒由暖→冷）。</li>
+<li><strong>提醒</strong>：這是全片第一個情緒急轉（留下來的暖 → 沒人看好的冷），雷聲卡點要狠、誤差控制在 2–3 幀內。</li>
+</ul>
+</details>
+<hr />
+<h2>給 CG 的重點提醒（白話）</h2>
+<ol>
+<li><strong>這十顆鏡頭是連著的一場戲，不是十個獨立畫面</strong>。盡量用「動作沒做完就帶到下一鏡」的方式接（翻筆記沒翻完就切筆記特寫、阿凱的視線帶我們走到阿俊、新人接過咖啡就抬頭）——整段要像一口氣呼到底。</li>
+<li><strong>這一段的窗，要跟上一段（第一環節結尾）那扇被光鳥點亮的窗對得起來</strong>——同一扇窗的裡和外，是天衣無縫接上一段的關鍵。</li>
+<li><strong>阿凱的藍火、阿俊的暖光，這一段是「全片最弱」的亮度</strong>。請把這個基準鎖死，後面每一段都會在這個基準上慢慢變亮，這條成長曲線不能亂。</li>
+<li><strong>阿凱看右、阿俊看左，視線方向要嚴格對上</strong>（2.08／2.09 你一眼我一眼的對望）；兩人要到最後一顆（2.10）才第一次同框，前面靠對望建立感情，不要提早讓他們同框。</li>
+<li><strong>「六十七個人」是公司的關鍵數字</strong>，全屋深夜苦幹那顆（2.07）就是它的視覺註腳；胸口微光骨牌式依序亮起＝「一群人決定一起相信」，這個骨牌效果一定要做出來。</li>
+<li><strong>阿俊「遞咖啡／手搭肩」是招牌行為</strong>，這裡先立起來，後面段落要回扣。手搭肩要做出布料壓陷和接觸陰影，咖啡要有熱氣和液面晃動——這些小細節是溫度感的命脈。</li>
+<li><strong>最後那一聲雷＋閃電的硬切</strong>（f718）是全片第一個情緒急轉，雷聲與鼓點的卡點要狠、要準（誤差 ≤2–3 幀），直接把觀眾從暖窗甩進下一段的冷雨。</li>
+</ol>
+<hr />
+<h2>這一段的時間表（一眼看完）</h2>
+<table>
+<thead>
+<tr>
+<th>鏡頭</th>
+<th>秒數</th>
+<th>幀區間</th>
+<th>畫面</th>
+<th>一句話</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2.01</td>
+<td>16–18</td>
+<td>f384–432</td>
+<td>從窗裡接出，阿凱在白板前死練話術</td>
+<td>接上一段那扇窗</td>
+</tr>
+<tr>
+<td>2.02</td>
+<td>18–19</td>
+<td>f432–456</td>
+<td>寫滿筆記的本子特寫</td>
+<td>「學得很深」的證據</td>
+</tr>
+<tr>
+<td>2.03</td>
+<td>19–20.5</td>
+<td>f456–492</td>
+<td>阿凱抬頭望向房間另一頭</td>
+<td>埋下對望的伏筆</td>
+</tr>
+<tr>
+<td>2.04</td>
+<td>20.5–22.5</td>
+<td>f492–540</td>
+<td>阿俊蹲下陪快撐不住的新人</td>
+<td>暖男大哥接住人</td>
+</tr>
+<tr>
+<td>2.05</td>
+<td>22.5–23.5</td>
+<td>f540–564</td>
+<td>遞咖啡</td>
+<td>阿俊的招牌動作</td>
+</tr>
+<tr>
+<td>2.06</td>
+<td>23.5–25</td>
+<td>f564–600</td>
+<td>新人含淚抬眼、點頭</td>
+<td>他也決定留下來</td>
+</tr>
+<tr>
+<td>2.07</td>
+<td>25–27</td>
+<td>f600–648</td>
+<td>全屋六十七人深夜苦幹、微光骨牌</td>
+<td>一群人決定相信</td>
+</tr>
+<tr>
+<td>2.08–2.09</td>
+<td>27–29</td>
+<td>f648–696</td>
+<td>兩人隔人群、你一眼我一眼對望一笑</td>
+<td>羈絆建立</td>
+</tr>
+<tr>
+<td>2.10</td>
+<td>29–30</td>
+<td>f696–720</td>
+<td>相視一笑→一聲雷硬切</td>
+<td>暖切冷，接第三段</td>
+</tr>
+</tbody>
+</table></article>
+</section>
+
+<section id="seq03" class="seq">
+  <div class="seq-tag">第 3 環節 · Verse 1b · 30–44s</div>
+  <div class="board"><svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第三環節《沒人看好》六格分鏡示意圖</title>
+<desc>主歌後半 30 到 44 秒：灰雨逆人潮、三扇門關上、阿凱咬牙藍火轉穩、阿俊讓傘、Marcus 點醒、握拳張掌雙色集氣。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第三環節《沒人看好》· 六格分鏡</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">灰雨、被拒、被點醒，用學習回應質疑 ｜ 30–44 秒 ｜ 一口悶氣憋到底，最後一次釋放</text>
+
+<!-- 格1：30–32s 灰雨逆人潮 -->
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#566370" opacity="0.5"><rect x="20" y="80" width="120" height="120"/><rect x="160" y="50" width="90" height="150"/><rect x="300" y="90" width="110" height="110"/></g>
+<g stroke="#566370" stroke-width="1.2" opacity="0.45"><path d="M40 0 l-18 200"/><path d="M120 0 l-18 200"/><path d="M210 0 l-18 200"/><path d="M300 0 l-18 200"/><path d="M380 0 l-18 200"/></g>
+<g fill="#10161C"><path d="M70 120 a26 14 0 0 1 52 0 z"/><path d="M150 110 a30 16 0 0 1 60 0 z"/><path d="M260 124 a24 13 0 0 1 48 0 z"/><path d="M330 112 a28 15 0 0 1 56 0 z"/></g>
+<g fill="#10161C"><rect x="92" y="120" width="6" height="70"/><rect x="176" y="110" width="7" height="80"/><rect x="280" y="124" width="6" height="66"/><rect x="354" y="112" width="7" height="78"/></g>
+<!-- 兩主角逆行背影 -->
+<path d="M196 134 q12 -10 24 0 l3 56 -30 0 z" fill="#0A2540"/><circle cx="208" cy="124" r="11" fill="#0A2540"/><circle cx="208" cy="150" r="9" fill="url(#spark)"/>
+<path d="M226 138 q11 -9 22 0 l3 52 -28 0 z" fill="#0A2540"/><circle cx="237" cy="129" r="10" fill="#0A2540"/><circle cx="237" cy="153" r="8" fill="url(#amber)"/>
+<path d="M180 150 l-26 -10 M150 150 l-30 -8" stroke="#566370" stroke-width="3" opacity="0.6"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭逆向往後退 · 兩人逆著黑傘人潮硬擠</text>
+</g>
+<text x="40" y="360" fill="#00AEEF" font-size="16" font-weight="700">① 30–32s　灰雨裡逆著黑傘人潮走、被推擠</text>
+
+<!-- 格2：32–35s 三扇門→翻筆記 -->
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="#08111d"/>
+<!-- 三扇門 -->
+<g>
+<rect x="24" y="44" width="78" height="130" fill="#1b2733" stroke="#566370" stroke-width="2"/>
+<rect x="56" y="44" width="46" height="130" fill="#0d1620"/><rect x="98" y="100" width="6" height="14" fill="#E9A23B" opacity="0.7"/>
+<rect x="140" y="44" width="78" height="130" fill="#1b2733" stroke="#566370" stroke-width="2"/>
+<rect x="172" y="44" width="46" height="130" fill="#0d1620"/><rect x="214" y="100" width="5" height="14" fill="#E9A23B" opacity="0.6"/>
+<rect x="256" y="44" width="78" height="130" fill="#1b2733" stroke="#566370" stroke-width="2"/>
+<rect x="288" y="44" width="46" height="130" fill="#0d1620"/><rect x="330" y="100" width="4" height="14" fill="#E9A23B" opacity="0.5"/>
+</g>
+<!-- 翻開的筆記特寫 -->
+<g transform="translate(348,120)">
+<path d="M0 20 l40 -6 0 56 -40 6 z" fill="#e8ecef"/><path d="M40 14 l40 6 0 56 -40 6 z" fill="#cfd6dc"/>
+<g stroke="#7f93a6" stroke-width="1.4"><path d="M8 32 l26 -4"/><path d="M8 44 l26 -4"/><path d="M8 56 l26 -4"/><path d="M48 30 l26 4"/><path d="M48 42 l26 4"/></g>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">三顆快切卡鼓點 → 接特寫 · 被拒就翻本子</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 32–35s　三扇門一扇接一扇關上 → 翻筆記</text>
+
+<!-- 格3：35–36.5s 阿凱咬牙、藍火轉穩 -->
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="#0a1622"/>
+<g stroke="#33414F" stroke-width="1" opacity="0.5"><path d="M50 0 l-14 236"/><path d="M150 0 l-14 236"/><path d="M250 0 l-14 236"/><path d="M350 0 l-14 236"/></g>
+<!-- 臉部特寫剪影 -->
+<path d="M150 40 q60 -16 110 16 q26 60 -6 150 q-50 30 -100 0 q-28 -90 -4 -166 z" fill="#13202e"/>
+<path d="M185 110 q22 -10 40 0" stroke="#0d1620" stroke-width="3" fill="none"/>
+<path d="M232 112 q14 -8 26 0" stroke="#0d1620" stroke-width="3" fill="none"/>
+<circle cx="205" cy="118" r="3" fill="#00AEEF"/><circle cx="244" cy="118" r="3" fill="#00AEEF"/>
+<path d="M198 168 q22 8 44 0" stroke="#0d1620" stroke-width="3" fill="none"/>
+<!-- 胸口藍火轉穩 -->
+<circle cx="210" cy="220" r="30" fill="url(#spark)"/><path d="M210 200 q-10 14 0 24 q10 -10 0 -24" fill="#FFF4D6"/>
+<g fill="#9fb3c6"><circle cx="180" cy="62" r="1.4"/><circle cx="262" cy="74" r="1.4"/><circle cx="220" cy="50" r="1.2"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">鏡頭微推近 · 咬牙篤定、藍火由閃轉穩</text>
+</g>
+<text x="40" y="648" fill="#E9A23B" font-size="16" font-weight="700">③ 35–36.5s　阿凱特寫、咬牙、胸口藍火轉穩 ★</text>
+
+<!-- 格4：36.5–38.5s 阿俊讓傘 -->
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g stroke="#566370" stroke-width="1.2" opacity="0.4"><path d="M30 0 l-14 200"/><path d="M120 0 l-14 200"/><path d="M300 0 l-14 200"/><path d="M390 0 l-14 200"/></g>
+<!-- 暖暈護住兩人 -->
+<ellipse cx="210" cy="140" rx="120" ry="86" fill="url(#amber)" opacity="0.55"/>
+<!-- 傘 -->
+<path d="M120 90 a90 40 0 0 1 180 0 z" fill="#10161C"/><rect x="208" y="90" width="4" height="84" fill="#10161C"/>
+<!-- 阿俊 -->
+<path d="M150 130 q12 -12 26 0 l4 60 -34 0 z" fill="#0A2540"/><circle cx="163" cy="120" r="12" fill="#0A2540"/><circle cx="163" cy="150" r="9" fill="url(#amber)"/>
+<!-- 夥伴 -->
+<path d="M248 138 q11 -10 22 0 l3 52 -28 0 z" fill="#2a3744"/><circle cx="259" cy="128" r="11" fill="#2a3744"/>
+<rect x="270" y="150" width="18" height="22" rx="3" fill="#1b2733"/>
+<!-- 阿俊手搭夥伴背 -->
+<path d="M188 150 q26 -6 48 4" stroke="#0A2540" stroke-width="6" fill="none" stroke-linecap="round"/>
+<!-- 金色雨絲 -->
+<g stroke="#FFF4D6" stroke-width="1.4" opacity="0.7"><path d="M130 60 l-8 50"/><path d="M300 64 l-8 50"/><path d="M210 50 l-6 36"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">輕手持微推 · 把傘讓給夥伴、暖暈護兩人</text>
+</g>
+<text x="500" y="648" fill="#00AEEF" font-size="16" font-weight="700">④ 36.5–38.5s　阿俊雨中把傘讓給想走的夥伴</text>
+
+<!-- 格5：39.5–41.5s Marcus 培訓台點醒 -->
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 背後螢幕 -->
+<rect x="120" y="20" width="180" height="96" rx="4" fill="#0A2540" stroke="#0070E0" stroke-width="2"/>
+<text x="210" y="74" fill="#FFF4D6" font-size="15" font-weight="700" text-anchor="middle">Good to Great</text>
+<!-- 投影光柱 -->
+<path d="M170 116 l-50 100 200 0 -50 -100 z" fill="#00AEEF" opacity="0.12"/>
+<!-- 講台 -->
+<rect x="178" y="160" width="64" height="56" fill="#0d1620"/>
+<!-- Marcus 略仰 -->
+<path d="M186 120 q24 -14 48 0 l6 44 -60 0 z" fill="#0A2540"/><circle cx="210" cy="110" r="14" fill="#13202e"/>
+<!-- 握拳手勢 -->
+<path d="M234 138 q22 -6 30 8" stroke="#0A2540" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="266" cy="148" r="7" fill="#0A2540"/>
+<!-- 麥克風 -->
+<rect x="188" y="132" width="3" height="20" fill="#566370"/><circle cx="189" cy="130" r="4" fill="#566370"/>
+<!-- 台下虛化人頭 -->
+<g fill="#06101C" opacity="0.85"><circle cx="50" cy="210" r="16"/><circle cx="100" cy="220" r="16"/><circle cx="330" cy="218" r="16"/><circle cx="380" cy="208" r="16"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">略仰、靜止 · 一句話收在握拳上、點醒台下</text>
+</g>
+<text x="40" y="936" fill="#00AEEF" font-size="16" font-weight="700">⑤ 39.5–41.5s　Marcus 培訓台講出一句話點醒（老闆穿插）</text>
+
+<!-- 格6：42.5–44s 握拳張掌雙色集氣 -->
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="#06101C"/>
+<!-- 左半藍火握拳 -->
+<g transform="translate(118,118)">
+<circle r="58" fill="url(#spark)"/>
+<path d="M-34 16 q-6 -28 14 -36 q10 -4 22 -2 q14 2 18 14 q4 22 -4 34 q-26 8 -50 -10 z" fill="#0A2540"/>
+<g stroke="#FFF4D6" stroke-width="3" opacity="0.85"><path d="M-18 -6 l-10 -4"/><path d="M-14 4 l-12 0"/><path d="M-10 14 l-12 4"/></g>
+<rect x="-40" y="14" width="26" height="20" rx="3" fill="#0070E0"/>
+</g>
+<!-- 右半暖光張掌 -->
+<g transform="translate(300,118)">
+<circle r="62" fill="url(#amber)"/>
+<g fill="#0A2540">
+<path d="M6 12 q-2 -24 4 -40 q8 -2 8 6 l-2 30 z"/>
+<path d="M16 8 q0 -28 8 -40 q8 0 6 8 l-6 32 z"/>
+<path d="M28 10 q4 -26 12 -34 q8 2 4 10 l-12 28 z"/>
+<path d="M0 16 q-12 -16 -10 -30 q8 -4 12 4 l4 26 z"/>
+<path d="M-8 24 q-10 8 -2 26 q22 14 44 4 q12 -10 8 -28 z"/>
+</g>
+</g>
+<!-- 中縫憋住半拍 -->
+<rect x="206" y="20" width="8" height="160" fill="#FFF4D6" opacity="0.12"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">定鏡蓄力 · 藍金集氣、憋半拍 → 炸進副歌</text>
+</g>
+<text x="500" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑥ 42.5–44s　握拳＋張掌、藍金雙色集氣、憋半拍 ★</text>
+
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">情緒走向（一口悶氣憋到底，最後一次釋放）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="15">灰雨逆人潮 → 三扇門關上 → 咬牙藍火轉穩 → 雨中讓傘 → 一句話點醒 → 雙色集氣憋住半拍（爆發前的吸氣）</text>
+</svg>
+</div>
+  <article class="script"><h1>第三環節《沒人看好》— 導演講戲稿（白話版）</h1>
+<blockquote>
+<p><strong>主歌後半 ｜ 30 秒～44 秒 ｜ 往副歌衝刺前的最後一段</strong>
+這一段是全片的低谷：兩個主角被世界潑冷水、被一扇又一扇門關在外面，但他們不退。最後集氣，把能量逼到頂點，下一幀就炸進副歌的高潮。整段要拍得「悶、緊、然後憋住一口氣」。
+讀法：照秒數往下看就好，像在腦中放一遍這段影片。白話正文給所有人看；每段末尾摺起來的「CG 技術細節」給做動畫的人照著做。</p>
+</blockquote>
+<p><strong>這一段的情緒走向</strong>：一聲雷劈進來 → 灰雨裡逆著人潮走 → 被一扇、兩扇、三扇門連續關在外面 → 阿凱咬牙不退、低頭繼續學 → 鏡頭轉到阿俊，雨中把傘讓給想放棄的夥伴 → 夥伴被接住、決定留下 → 切到 Marcus 在培訓台講出一句話 → 阿凱聽進去、胸口藍火「轟」地漲亮 → 兩人一個握拳、一個張掌，藍光和暖光一起集氣 → 憋住半拍 → 下一幀炸進副歌。
+<strong>一句話</strong>：全世界都不看好的時候，他們選擇用學習和不離不棄回應，然後把自己逼到爆發的前一刻。</p>
+<hr />
+<h2>① 30～32 秒　一聲雷，灰雨裡逆著人潮走</h2>
+<p>上一段（第二環節）兩位主角在深夜辦公室相視一笑，被一聲炸雷切走——這一段就從那聲雷接進來。雷一響，畫面已經到了外面：一條下著灰雨的商業街，夜晚，冷冷的。</p>
+<p>鏡頭微微往下俯著，<strong>慢慢往後退</strong>，像是退著帶觀眾一起走。畫面分三層看：最前面是打在鏡頭前的雨絲、還有一片模糊的傘緣；中間是一整片撐著黑傘、朝著鏡頭走過來的人潮；最遠處是濕地上的霓虹倒影，「Project」「Sub-sales」這種業務招牌在水裡晃一下。</p>
+<p>重點在中間那兩個人：阿凱和阿俊背對著鏡頭、<strong>逆著人潮往前擠</strong>。所有人都順著一個方向走，只有他們兩個往反方向走。人潮一波一波湧向鏡頭（每個人錯開一點點腳步，看起來才像真的人群），兩個主角被擠、側著身子硬鑽過去；衣襬被風雨壓著、傘面被雨點打得濺出水花。兩人都低著頭頂著風，嘴邊呼出白氣。這時候他們身上沒有半點暖光，只有胸口那兩團靈魂火（阿凱的藍、阿俊的暖琥珀）還微微亮著——這是全片他們最孤立、最沒人理的一刻。</p>
+<blockquote>
+<p><strong>接下去</strong>：兩人正側身擠過人潮、還沒擠出去，畫面就「啪」地快切走——節奏突然收緊，直接帶進「被關門」的三連拍。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（① 30–32 秒 / f720–768）</summary>
+<ul>
+<li><strong>鏡頭</strong>：大景、廣角（約 24mm）、微俯 8°；對著主角做<strong>逆向退鏡</strong>（人潮朝鏡頭流、主角背鏡頭逆行）。對焦鎖在中景逆行的兩位主角。前景雨絲與虛化傘緣壓景。</li>
+<li><strong>三層構圖</strong>：前景＝雨絲＋虛化傘緣；中景＝黑傘人潮朝鏡頭流動＋阿凱阿俊逆向擠行（擺在黃金分割點）；遠景＝濕地霓虹倒影、project／sub-sales 招牌一閃。</li>
+<li><strong>人群</strong>：黑傘人潮用 base-mesh 複製，腳步錯開 2–5 幀 offset 才不會像複製人。</li>
+<li><strong>動作節點</strong>：f720–744 人潮整體朝鏡頭流、主角逆流而上；f744–768 主角被擠側身穿行、衣襬被風雨壓、傘面濺水花；全程兩人低頭頂風、呼吸白氣、地面積水反霓虹、雨點打地濺起。</li>
+<li><strong>光／色</strong>：冷路燈頂光（5600K）＋霓虹冷彩；主角此刻無暖光，只剩胸口微弱靈魂光。質疑灰 <code>#33414F</code>／<code>#566370</code>＋黑傘 <code>#10161C</code>＋冷霓虹；冷暖比 9:1、低彩度。</li>
+<li><strong>特效</strong>：降雨＋地面濺落＋濕反光＋傘面雨流＋呼吸白氣＋霓虹倒影。</li>
+<li><strong>音樂</strong>：f720 承上一段雷聲硬切進場；人聲唱 "Project, Sub-sales, yeah we're on the grind"；雨聲、人潮腳步、傘聲 SFX。</li>
+<li><strong>接法</strong>：SEQ02 雷聲硬切進；接 ② 三連關門時用快切（節奏明顯轉緊）。</li>
+<li><strong>提醒</strong>：主角逆流＝歌詞「leaving all the hollow status far behind」（把虛的東西甩在後面）；人潮＝隨波逐流的旁人。這顆是全片主角最孤立的一刻，暖光要壓到最低。</li>
+</ul>
+</details>
+<hr />
+<h2>② 32～35 秒　三扇門，一扇接一扇關上</h2>
+<p>這三秒是一段快切蒙太奇，把「被拒絕無數次」壓縮成三下。三顆鏡頭、三扇門，每一扇關上都剛好踩在鼓點上，乾淨、狠。</p>
+<p><strong>第一扇門（32～33 秒）</strong>：鏡頭正面對著一扇客戶的門。阿凱站在門前，舉著手上的資料、剛要開口——門「砰」地關上。關門的氣流把他的瀏海和手上的資料邊吹動了一下，他臉色一沉，從滿懷期待瞬間掉到失落。</p>
+<p><strong>第二扇門（33～34 秒）</strong>：換一個側面角度，看另一扇辦公室的門關上。畫面裡是阿凱的側臉，肩膀垮了一下，雨衣還在滴水。</p>
+<p><strong>第三扇門（34～35 秒）</strong>：這次是越過阿凱肩膀看出去，一扇電梯門緩緩合上。失落只在他臉上閃了一下——接著他不認輸，當場低下頭，把手裡的筆記本翻開、繼續寫。挫敗被他硬生生轉成了行動。</p>
+<blockquote>
+<p><strong>接下去</strong>：他「翻開筆記低頭寫」這個動作不要停，下一顆鏡頭就接著這個動作推成特寫——同一個動作換個角度繼續，看起來是連的，把「被拒」直接接成「那就更用力學」。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（② 32–35 秒 / f768–840｜三顆快切）</summary>
+<ul>
+<li><strong>整體</strong>：三顆同節奏快切，每顆都在鼓點上硬切。三連剪要狠、要乾淨。</li>
+<li><strong>3.02 關門#1</strong>（f768–792 / 中景 35mm / 正面靜止）：f768–780 阿凱舉資料、開口；f780–792 門「砰」關（剛體模擬＋風壓吹動瀏海與資料邊）、阿凱表情一沉（期待→被拒的失落）。門縫漏出的暖光被切斷成冷；冷灰＋門縫一線暖。★門關聲卡鼓點在 f780。淺景深。</li>
+<li><strong>3.03 關門#2</strong>（f792–816 / 中景側 50mm）：側角看另一扇辦公室門關上；阿凱側臉、肩一垮、雨衣滴水。★門關卡鼓點在 f804。</li>
+<li><strong>3.04 關門#3→翻筆記</strong>（f816–840 / 越肩 50mm）：f816–828 第三扇門（電梯門）關上；f828–840 阿凱低頭翻開筆記繼續記（這個動作要 match-on-action 帶進 ③）。失落一閃→咬牙重新聚焦；胸口藍火閃爍但不滅。★門關卡鼓點在 f828＋人聲 "you've got to learn"。</li>
+<li><strong>顏色</strong>：全程冷灰主調，每扇門縫留一線暖被切斷。</li>
+<li><strong>資產</strong>：kai_rig、door_A、door_B、elevator_door、documents、notebook。</li>
+<li><strong>提醒</strong>：三連剪節奏要狠、乾淨；第三顆用「翻筆記」把挫敗轉成行動，呼應歌詞 learn／burn。</li>
+</ul>
+</details>
+<hr />
+<h2>③ 35～36.5 秒　阿凱咬牙，藍火不滅</h2>
+<p>鏡頭推到阿凱臉上的特寫，很近，慢慢再往前推一點點。雨水從他瀏海滴下來，睫毛上掛著水珠，嘴邊還在呼白氣。</p>
+<p>看他的眼神走一遍：先是低頭看著筆記（剛被拒、剛翻開本子）；接著抬起眼望向前方，眼裡有了目標；然後抿緊嘴唇、下巴收緊，把情緒壓下去；最後眼神篤定下來。配合著，他胸口那團藍火從原本的閃爍、忽明忽暗，慢慢轉成穩定地燒著——這團藍火就是他的「精進之火」，被拒不退、用學習回應。整個冷灰的畫面裡，這抹藍是唯一的溫度（雖然是冷藍，但情緒上它是「熱」的）。</p>
+<blockquote>
+<p><strong>接下去</strong>：阿凱眼神篤定、藍火穩住的這一下，把情緒交棒出去——鏡頭轉到另一條線，去看阿俊在雨裡做什麼。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（③ 35–36.5 秒 / f840–876）</summary>
+<ul>
+<li><strong>鏡頭</strong>：特寫、85mm、微推（畫面比例 1.0→1.07）。對焦鎖阿凱眼睛。</li>
+<li><strong>表情關鍵格</strong>：f840 低頭看筆記；f852 抬眼望前方（目標感）；f864 抿唇、下顎收緊（眉壓 AU4＋下顎緊）；f876 眼神篤定、藍火穩住。眼神聚焦遠方目標。</li>
+<li><strong>微動作</strong>：雨水從瀏海滴落、睫毛掛水、呼吸白氣；胸口藍火由閃爍轉穩定。</li>
+<li><strong>光／色</strong>：冷雨光打底＋藍火從胸口往上補一抹冷藍；眼裡的反光點（catchlight）是藍的。冷灰中藍火是唯一暖度。</li>
+<li><strong>音樂</strong>：人聲 "every single chapter is a bridge you burn"；雨聲。</li>
+<li><strong>接法</strong>：接 ④ 轉到阿俊線。</li>
+<li><strong>提醒</strong>：阿凱的核心＝被拒不退、用學習回應。藍火＝精進之火，這裡要立住。</li>
+</ul>
+</details>
+<hr />
+<h2>④ 36.5～38.5 秒　阿俊把傘讓給想走的夥伴</h2>
+<p>鏡頭換到雨中的街角，一顆雙人近景，攝影機很輕地手持著、微微晃（像有人就在旁邊看著），後半段再極輕地往前推一點點。</p>
+<p>畫面裡是阿俊和一個拎著包、看樣子想離開的夥伴。看這顆怎麼一步一步走：夥伴轉過身要走，阿俊一個箭步上前，側著身子用傘把對方罩住——自己半邊身子就這樣淋在雨裡。接著阿俊伸手搭在夥伴背上、低頭對他說話，夥伴的腳步停住了。然後阿俊胸口那團暖琥珀的光暈漸漸擴散開來，把兩個人都護在裡面，連雨絲被這團暖光照到、都變成了金色的雨。</p>
+<p>阿俊的臉一直是堅定又溫柔的，沒有半點責備；夥伴則是動搖了、眼眶紅了。阿俊的肩頭被雨打濕，那團暖暈一呼一吸地亮著，夥伴肩上的包帶滑落了一點。</p>
+<blockquote>
+<p><strong>接下去</strong>：阿俊的話還在說、夥伴的腳步剛停住，鏡頭就切到夥伴臉上的特寫——接著看他怎麼被這句話接住。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（④ 36.5–38.5 秒 / f876–924）</summary>
+<ul>
+<li><strong>鏡頭</strong>：雙人近景、65mm；輕手持（±2px 抖動）；f900 起極輕推。場景＝雨中街角。</li>
+<li><strong>走位</strong>：阿俊與想離開的夥伴（拎包）；阿俊把傘移向對方、自己半身淋雨；暖暈在雨幕中發光。</li>
+<li><strong>動作節點</strong>：f876–894 夥伴轉身欲走、阿俊一步上前側身用傘罩住對方；f894–912 阿俊手搭夥伴背、低頭說話、夥伴腳步停住；f912–924 暖暈擴散護住兩人、雨在暈的邊緣被照亮成金色雨絲。全程阿俊肩頭被雨打濕、暖暈呼吸、夥伴包帶滑落一點。</li>
+<li><strong>表情</strong>：阿俊＝堅定溫柔、無責備；夥伴＝動搖、眼眶紅。</li>
+<li><strong>光／色</strong>：阿俊暖暈（3000K）當主光護住兩人，環境冷雨光當補光。冷雨灰中阿俊暖琥珀光＝救贖暖點；以暖暈為界、冷暖比 5:5。</li>
+<li><strong>特效</strong>：雨＋暖暈邊緣金色雨絲＋濕衣。</li>
+<li><strong>音樂</strong>：音樂稍沉；雨聲；阿俊低語（極輕）。</li>
+<li><strong>接法</strong>：接 ⑤ 夥伴特寫。</li>
+<li><strong>提醒</strong>：阿俊「不離不棄」的核心；呼應第二環節遞咖啡／搭肩的暖男行為。</li>
+</ul>
+</details>
+<hr />
+<h2>⑤ 38.5～39.5 秒　夥伴鬆動，決定留下</h2>
+<p>一顆夥伴的臉部特寫。前半段，夥伴抬起眼看著阿俊；後半段，眼眶紅了、將落未落的淚就掛在那裡，他輕輕點了一下頭，把肩上滑落的包帶重新背好——他決定留下來了。同一刻，夥伴胸口本來黯掉的微光，重新亮了起來。</p>
+<blockquote>
+<p><strong>接下去</strong>：夥伴胸口微光重新亮起的這一下，把「被點亮」的感覺帶走——鏡頭跳到另一個場景，去看是「誰」在源頭點亮這些人。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑤ 38.5–39.5 秒 / f924–948）</summary>
+<ul>
+<li><strong>鏡頭</strong>：特寫、85mm。</li>
+<li><strong>動作節點</strong>：f924–936 夥伴抬眼看阿俊；f936–948 眼眶紅、輕點頭、把包帶重新背好（決定留下）；夥伴胸口微光重新亮起。</li>
+<li><strong>表情</strong>：將落未落的淚、感動；眼裡反光點（catchlight）是暖的。</li>
+<li><strong>音樂</strong>：過門。</li>
+<li><strong>接法</strong>：接 ⑥（轉場到培訓台）。</li>
+<li><strong>提醒</strong>：與第二環節新人「被接住」同款情緒，建立阿俊線可重複的母題。</li>
+</ul>
+</details>
+<hr />
+<h2>⑥ 39.5～41.5 秒　Marcus 在培訓台，講出一句話（老闆穿插 #1）</h2>
+<p>場景一下子換到室內——一間小型培訓室，明亮的白天（像是回憶、也像是平行剪進來的）。這顆要和外面的雨街交叉著剪，冷雨和暖室一冷一暖對著切。</p>
+<p>鏡頭略微仰著拍（讓人有威信感），基本不動、只有很輕的呼吸式晃動，前景可以帶一點台下虛化的人頭。台上是 Marcus Teng——四位老闆之一，這是他在全片第一次穿插出現。他站在培訓台後面，背後是 PropNex 的螢幕和標語（Good to Great）；台下坐著學員，其中就有阿凱（虛化在人群裡）。</p>
+<p>看 Marcus 怎麼演：前半段他在講話，手勢很有力（從指向前方、收成一個握拳），西裝布料隨著動作擺、手上拿著麥克風；後半段，他把一句關鍵的話收在那個握拳上，眼神裡有種望向遠方的光，台下的學員微微往前傾、被吸住了。全程他呼吸沉穩、自然地眨眼，背後螢幕的藍光映在前排人身上。他的嘴型要做清楚，剛好對上一句口號（例如「Think Big」）。</p>
+<blockquote>
+<p><strong>接下去</strong>：Marcus 講完、那句話落定的瞬間，畫面剪回阿凱臉上——直接看那句話在阿凱身上點起了什麼。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑥ 39.5–41.5 秒 / f948–996）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景、50mm、略仰拍（威信感）、靜止＋微呼吸；可帶台下虛化人頭前景。場景＝室內小型培訓室・日（回憶／平行剪），與雨街交叉剪。</li>
+<li><strong>走位</strong>：Marcus Teng 在培訓台，背後 PropNex 螢幕／標語（Good to Great）；台下學員含阿凱（虛化）。</li>
+<li><strong>動作節點</strong>：f948–972 Marcus 講話、手勢有力（指向前方→握拳）、西裝布料隨動、麥克風在手；f972–996 關鍵話收在握拳、眼神有遠光、台下學員微微前傾。全程 Marcus 呼吸沉穩、自然眨眼；螢幕藍光映在前排。</li>
+<li><strong>表情／對嘴</strong>：Marcus＝自信、堅定、眼有遠光；嘴型清晰，可對嘴一句 hook（如 "Think Big"）。</li>
+<li><strong>光／色</strong>：舞台主光（品牌藍 spot）＋螢幕藍光補光＋背光把人和背景分開。品牌深藍 <code>#0A2540</code> 舞台＋螢幕藍；Marcus 招牌深藍。</li>
+<li><strong>特效</strong>：螢幕光、體積光柱（投影機光束含浮塵）。</li>
+<li><strong>音樂</strong>：音樂留一點氣口讓「導師感」浮上來；可疊一句 Marcus 畫外音。</li>
+<li><strong>接法</strong>：與雨街平行剪；接 ⑦ 阿凱被點亮。</li>
+<li><strong>提醒</strong>：⚠️ 真人肖像——Marcus 的角色設定圖（model sheet）需本人簽核。此為四老闆穿插 #1，建立「老闆＝點亮主角的人」這個因果。</li>
+</ul>
+</details>
+<hr />
+<h2>⑦ 41.5～42.5 秒　阿凱被點亮，藍火「轟」地漲亮</h2>
+<p>剪回阿凱的臉部特寫，鏡頭微微往前推。看他一步步亮起來：先是抬起頭在聽（聽進了 Marcus 那句話）；接著瞳孔微微一縮、身體不自覺往前傾；然後胸口那團藍火由弱「轟」地一聲漲亮，從下往上把他的下巴和臉照亮；最後他眼神被徹底點燃、嘴微微張開，一副「原來如此」的覺醒表情。</p>
+<blockquote>
+<p><strong>接下去</strong>：藍火漲到最亮的這一下，不要洩掉——直接帶進阿凱握拳的超近特寫，把這股被點燃的勁兒攥進拳頭裡。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑦ 41.5–42.5 秒 / f996–1020）</summary>
+<ul>
+<li><strong>鏡頭</strong>：特寫、85mm、微推。</li>
+<li><strong>表情關鍵格</strong>：f996 聆聽抬頭；f1004 瞳孔微縮、身體前傾；f1012 胸口藍火由弱「轟」漲亮；f1020 眼神被點燃、嘴微張。覺醒微表情＝眉抬（AU1+AU2）、上眼瞼抬（AU5）、嘴微張。</li>
+<li><strong>動作</strong>：覺醒反應；藍火漲亮從下往上照亮下巴與臉（底光）。</li>
+<li><strong>光／色</strong>：藍火由下打亮臉；眼裡反光點（catchlight）藍亮一階；臉被藍火提亮、背景壓暗。</li>
+<li><strong>特效</strong>：藍火漲亮的自發光脈衝。</li>
+<li><strong>音樂</strong>：★藍火漲亮（f1012）對一記上升音／鼓；接 ⑧。</li>
+<li><strong>提醒</strong>：因果可視化——老闆出現（⑥）→主角藍火亮（⑦）。全片每次老闆穿插都要走這個「被點亮」邏輯。</li>
+</ul>
+</details>
+<hr />
+<h2>⑧ 42.5～44 秒　握拳＋張掌，藍光暖光一起集氣，憋住半拍</h2>
+<p>最後一秒半是全段的集氣，由兩顆超近特寫的雙色蒙太奇組成，把能量逼到頂、然後憋住。</p>
+<p><strong>阿凱握拳（42.5～43.25 秒）</strong>：超近，看他的拳頭握緊，胸口的藍火被「擠」得更亮、從指縫裡溢出來；握定之後定住、蓄力，袖口的布料因為發力而緊繃。動作快，帶很強的動態模糊。</p>
+<p><strong>阿俊張掌（43.25～44 秒）</strong>：同樣超近，接到阿俊張開掌心，暖琥珀的光在他掌心裡漲大；然後暖光衝到最大、整個畫面被這團暖光一點一點吞沒——這是為了下一秒副歌那個過曝的白閃轉場先鋪好路。鼓點在這裡堆疊到頂，然後屏住呼吸、留半拍真空。</p>
+<blockquote>
+<p><strong>接下一段</strong>：就在畫面被暖光和藍火填滿、屏息的那半拍之後——下一幀（44 秒整）正是全片第一個最強卡點：過曝白閃，光接著光，直接劈進第四環節《不停前進·蛻變》的副歌——雲開、第一道神光劈穿灰色世界。這顆張掌的集氣，就是那聲爆發前的「吸氣」；故意留白半拍，製造爆發前的真空，把觀眾的心吊到最高。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑧ 42.5–44 秒 / f1020–1056｜兩顆超近集氣）</summary>
+<ul>
+<li><strong>3.10 阿凱握拳</strong>（f1020–1038 / 極特寫 ECU / 100mm / 鏡頭瞬間貼近 punch-in）：f1020–1030 握拳、藍火被擠得更亮從指縫溢出；f1030–1038 定住蓄力、袖口布料發力緊繃；強動態模糊。藍火 <code>#0070E0</code>→核心 <code>#FFF4D6</code>；背景全壓暗。★pre-chorus 鼓點堆疊第一下在 f1020；快切到 3.11。</li>
+<li><strong>3.11 阿俊張掌</strong>（f1038–1056 / 極特寫 ECU / 100mm / punch-in）：f1038–1048 張開掌心、暖光在掌心漲大；f1048–1056 暖光衝到最大、畫面被暖光漸漸吞沒（為副歌過曝轉場鋪陳）；強動態模糊。暖琥珀 <code>#E9A23B</code>→<code>#FFF4D6</code>；背景壓暗。★pre-chorus 鼓點堆疊到頂在 f1050、屏息半拍。</li>
+<li><strong>★最強卡點</strong>：f1056 ＝ 0:44 副歌落點。</li>
+<li><strong>轉場到 SEQ04</strong>：暖光＋藍火集氣 → f1056 過曝白閃 → 第四環節 4.01 雲開神光（光接光 match）。</li>
+<li><strong>資產</strong>：kai_rig（手）、blue_fire_FX、jun_rig（手）、amber_glow_FX。</li>
+<li><strong>提醒</strong>：★全片第一最強卡點就在下一幀（f1056）；這兩顆是它的「吸氣」，留白半拍製造爆發前的真空。誤差要控制在 2–3 幀以內。</li>
+</ul>
+</details>
+<hr />
+<h2>給 CG 的重點提醒（白話）</h2>
+<ol>
+<li><strong>這八個小節是連著的一場戲，不是八個獨立畫面</strong>。用「動作沒做完就帶到下一鏡」的方式接：翻筆記還沒寫完就推成特寫、阿俊話還在說就切夥伴、藍火還在漲就帶進握拳——整段要像一口悶氣憋到底、最後一次釋放。</li>
+<li><strong>這段是全片的色彩低谷</strong>：整體壓在質疑灰、冷雨光，只有兩團靈魂火（阿凱藍、阿俊暖琥珀）是溫度。暖光要省著用，留到集氣那一下才放。</li>
+<li><strong>三連關門要狠、要乾淨</strong>，每一扇都卡在鼓點上；第三扇一定要用「翻開筆記」把挫敗轉成行動，呼應歌詞 learn／burn。</li>
+<li><strong>因果鏈要立住</strong>：老闆 Marcus 出現（⑥）→ 阿凱被點亮、藍火漲亮（⑦）。全片每次老闆穿插，主角都要有這個「被點亮」的反應。</li>
+<li><strong>Marcus 是真人</strong>：角色設定圖需本人簽核，要先拿到肖像授權。這是四老闆穿插的第一次。</li>
+<li><strong>阿凱藍火、阿俊暖光的亮度，要比第二環節再亮一階</strong>（一路單調遞增、連戲不能回頭）。</li>
+<li><strong>最後的集氣與卡點是命脈</strong>：f1056（44 秒）是全片第一個幀級最強卡點，過曝白閃要精準接上第四環節的雲開神光，誤差 ≤2–3 幀。前面那半拍的屏息留白不能省，那是爆發力的來源。</li>
+</ol>
+<hr />
+<h2>這一段的時間表（一眼看完）</h2>
+<table>
+<thead>
+<tr>
+<th>秒數</th>
+<th>畫面</th>
+<th>一句話</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30–32</td>
+<td>灰雨裡逆著人潮走、被擠</td>
+<td>最孤立的一刻</td>
+</tr>
+<tr>
+<td>32–35</td>
+<td>三扇門一扇接一扇關上 → 翻開筆記</td>
+<td>被拒，但更用力學</td>
+</tr>
+<tr>
+<td>35–36.5</td>
+<td>阿凱特寫、咬牙、藍火轉穩</td>
+<td>用學習回應質疑</td>
+</tr>
+<tr>
+<td>36.5–38.5</td>
+<td>阿俊雨中把傘讓給想走的夥伴</td>
+<td>不離不棄的暖</td>
+</tr>
+<tr>
+<td>38.5–39.5</td>
+<td>夥伴紅了眼、點頭、決定留下</td>
+<td>被接住</td>
+</tr>
+<tr>
+<td>39.5–41.5</td>
+<td>Marcus 培訓台講出一句話（老闆穿插#1）</td>
+<td>引路人點燈</td>
+</tr>
+<tr>
+<td>41.5–42.5</td>
+<td>阿凱被點亮、藍火「轟」漲亮</td>
+<td>覺醒</td>
+</tr>
+<tr>
+<td>42.5–44</td>
+<td>握拳＋張掌、雙色集氣、憋半拍 → 接第四段</td>
+<td>爆發前的吸氣</td>
+</tr>
+</tbody>
+</table></article>
+</section>
+
+<section id="seq04" class="seq">
+  <div class="seq-tag">第 4 環節 · Chorus 1 ★ · 44–75s</div>
+  <div class="board"><svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第四環節《不停前進·蛻變》六格分鏡示意圖</title>
+<desc>第一段副歌 44 到 70.5 秒：雲開神光、抬頭迎光、背對背號召人群、光鳥磨翅起飛、藍金光球誕生、光球升空寫光字。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第四環節《不停前進·蛻變》· 六格分鏡 ★</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">放晴的那一刻，兩束光第一次合在一起</text>
+
+<!-- 格1 ★44–46.5s 雲裂、神光劈下灑滿街道 -->
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#050b14"><path d="M0 0 h420 v44 q-60 22 -130 14 q-70 -10 -150 4 q-80 14 -140 -6 Z"/></g>
+<path d="M150 58 L120 236 L300 236 L270 58 Z" fill="url(#spark)" opacity="0.85"/>
+<path d="M210 56 L196 236 L224 236 Z" fill="#FFF4D6" opacity="0.9"/>
+<g fill="#1b3a57"><rect x="6" y="170" width="40" height="66"/><rect x="50" y="150" width="26" height="86"/><rect x="346" y="150" width="26" height="86"/><rect x="376" y="172" width="40" height="64"/></g>
+<g fill="#0a2540"><path d="M150 224 q60 -16 120 0 v12 h-120 Z"/></g>
+<path d="M150 232 q60 -22 120 0" fill="none" stroke="#FFC15E" stroke-width="2" opacity="0.6"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">鏡頭從街面升起仰望 · 神光劈下、灑滿整條街</text>
+</g>
+<text x="40" y="360" fill="#00AEEF" font-size="16" font-weight="700">① ★44–46.5s　烏雲裂開、第一道神光劈下</text>
+
+<!-- 格2 46.5–47.5s 兩人抬頭迎光、嘴角揚起 -->
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="#08111d"/>
+<circle cx="210" cy="40" r="60" fill="url(#amber)"/>
+<g fill="none" stroke="#FFC15E" stroke-width="2" opacity="0.4"><path d="M210 56 L150 150"/><path d="M210 56 L270 150"/></g>
+<g transform="translate(150,150)">
+<circle cx="0" cy="0" r="34" fill="#2b4258"/>
+<path d="M-34 -2 a34 34 0 0 1 68 0" fill="none" stroke="#FFE0A0" stroke-width="6" opacity="0.8"/>
+<circle cx="-12" cy="-4" r="3" fill="#cfe0ee"/><circle cx="12" cy="-4" r="3" fill="#cfe0ee"/>
+<path d="M-12 12 q12 10 24 0" fill="none" stroke="#FFE0A0" stroke-width="3"/>
+</g>
+<g transform="translate(270,150)">
+<circle cx="0" cy="0" r="34" fill="#2b4258"/>
+<path d="M-34 -2 a34 34 0 0 1 68 0" fill="none" stroke="#E9A23B" stroke-width="6" opacity="0.85"/>
+<circle cx="-12" cy="-4" r="3" fill="#cfe0ee"/><circle cx="12" cy="-4" r="3" fill="#cfe0ee"/>
+<path d="M-12 12 q12 10 24 0" fill="none" stroke="#E9A23B" stroke-width="3"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">近特寫 · 兩人抬頭迎光、嘴角慢慢揚起</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 46.5–47.5s　兩個主角抬頭迎光、嘴角揚起</text>
+
+<!-- 格3 47.5–51s 背對背號召、人群圍攏（環繞） -->
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<ellipse cx="210" cy="160" rx="150" ry="44" fill="none" stroke="#1b3a57" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M70 150 a150 44 0 0 1 280 0" fill="none" stroke="#00AEEF" stroke-width="2" opacity="0.6" marker-end=""/>
+<path d="M338 138 l16 8 l-16 8" fill="none" stroke="#00AEEF" stroke-width="2" opacity="0.7"/>
+<circle cx="210" cy="118" r="40" fill="url(#spark)" opacity="0.5"/>
+<g transform="translate(198,108)"><rect x="-7" y="0" width="14" height="34" rx="6" fill="#0a3a66"/><circle cx="0" cy="-8" r="7" fill="#0070E0"/><path d="M-7 6 l-20 -8 M7 6 l4 -2" stroke="#00AEEF" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(222,108)"><rect x="-7" y="0" width="14" height="34" rx="6" fill="#6b4a14"/><circle cx="0" cy="-8" r="7" fill="#E9A23B"/><path d="M7 6 l20 -8 M-7 6 l-4 -2" stroke="#E9A23B" stroke-width="3" stroke-linecap="round"/></g>
+<g fill="#091723"><circle cx="60" cy="150" r="10"/><rect x="52" y="158" width="16" height="24" rx="4"/><circle cx="120" cy="186" r="10"/><rect x="112" y="194" width="16" height="24" rx="4"/><circle cx="300" cy="186" r="10"/><rect x="292" y="194" width="16" height="24" rx="4"/><circle cx="360" cy="150" r="10"/><rect x="352" y="158" width="16" height="24" rx="4"/><circle cx="210" cy="200" r="10"/><rect x="202" y="208" width="16" height="22" rx="4"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">繞一圈（一鏡到底）· 背對背號召、人群四面圍攏</text>
+</g>
+<text x="40" y="648" fill="#00AEEF" font-size="16" font-weight="700">③ 47.5–51s　背對背號召、人群圍攏（環繞）</text>
+
+<!-- 格4 54–55.5s 光鳥再次磨翅起飛（片名母題） -->
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g transform="translate(210,120) rotate(-12)">
+<g stroke="#FFF4D6" stroke-width="2" opacity="0.5"><path d="M30 30 l90 30"/><path d="M30 50 l90 28"/><path d="M34 70 l80 22"/></g>
+<ellipse cx="0" cy="0" rx="9" ry="20" fill="url(#spark)"/>
+<path d="M-4 -4 q-60 36 -92 78 q54 -16 84 -40 Z" fill="#0070E0"/>
+<path d="M4 -4 q60 36 92 78 q-54 -16 -84 -40 Z" fill="#0070E0"/>
+<circle cx="0" cy="-18" r="5" fill="#FFF4D6"/>
+</g>
+<g fill="#091723" opacity="0.8"><circle cx="120" cy="210" r="8"/><circle cx="160" cy="216" r="8"/><circle cx="210" cy="212" r="8"/><circle cx="258" cy="216" r="8"/><circle cx="300" cy="210" r="8"/></g>
+<g fill="none" stroke="#FFE0A0" stroke-width="1.5" opacity="0.5"><path d="M210 150 L150 206"/><path d="M210 150 L270 206"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">微仰跟拍 · 磨→振→拔，光鳥再次起飛</text>
+</g>
+<text x="500" y="648" fill="#00AEEF" font-size="16" font-weight="700">④ 54–55.5s　光鳥再次磨翅起飛（片名母題）</text>
+
+<!-- 格5 ★61–63s 藍火×暖光融成藍金光球（關鍵色誕生） -->
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="#08111d"/>
+<circle cx="210" cy="118" r="70" fill="url(#amber)" opacity="0.55"/>
+<circle cx="210" cy="118" r="62" fill="url(#spark)" opacity="0.85"/>
+<circle cx="210" cy="118" r="22" fill="#FFF4D6"/>
+<g fill="none" stroke-width="3" opacity="0.7"><path d="M110 118 q40 -30 80 0" stroke="#0070E0"/><path d="M310 118 q-40 30 -80 0" stroke="#E9A23B"/></g>
+<g fill="#FFE0A0"><circle cx="150" cy="80" r="2.5"/><circle cx="270" cy="156" r="2.5"/><circle cx="280" cy="78" r="2"/><circle cx="138" cy="158" r="2"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">推近 · 兩束光纏繞融合，藍金關鍵色誕生</text>
+</g>
+<text x="40" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑤ ★61–63s　藍火×暖光融成一顆藍金光球</text>
+
+<!-- 格6 68–70.5s 光球升上夜空、寫出光字 thousands→millions -->
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#FFE0A0" opacity="0.7"><circle cx="60" cy="40" r="1.6"/><circle cx="120" cy="70" r="1.4"/><circle cx="350" cy="50" r="1.6"/><circle cx="300" cy="30" r="1.3"/><circle cx="380" cy="96" r="1.4"/></g>
+<circle cx="210" cy="60" r="14" fill="url(#spark)"/><circle cx="210" cy="60" r="5" fill="#FFF4D6"/>
+<path d="M210 130 q-4 -36 0 -64" fill="none" stroke="#FFE0A0" stroke-width="2" opacity="0.6"/>
+<text x="210" y="124" fill="#FFF4D6" font-size="15" font-weight="700" text-anchor="middle">thousands→millions</text>
+<g fill="#FFE0A0" opacity="0.55"><circle cx="150" cy="118" r="1.4"/><circle cx="262" cy="120" r="1.4"/><circle cx="180" cy="132" r="1.2"/><circle cx="240" cy="134" r="1.2"/></g>
+<g fill="#0a1a2b"><rect x="30" y="176" width="20" height="60"/><rect x="56" y="160" width="16" height="76"/><rect x="150" y="184" width="22" height="52"/><rect x="300" y="170" width="18" height="66"/><rect x="324" y="186" width="26" height="50"/><rect x="356" y="160" width="16" height="76"/></g>
+<g fill="#FFC15E" opacity="0.8"><rect x="34" y="186" width="4" height="5"/><rect x="60" y="174" width="4" height="5"/><rect x="328" y="198" width="4" height="5"/><rect x="360" y="176" width="4" height="5"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">往上帶 · 光球升空寫出光字（北極星種子，接第五段）</text>
+</g>
+<text x="500" y="936" fill="#00AEEF" font-size="16" font-weight="700">⑥ 68–70.5s　光球升空寫出光字 thousands→millions</text>
+
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">情緒走向（一鏡接一鏡順順流下去，不要一格一格斷開）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="15">陰雨 → 雲裂光劈 → 抬頭迎光 → 號召聚攏 → 從沒幾人到坐滿 → 光鳥磨翅起飛 → 全場起立 → 兩光合成藍金 → 升空寫字、化成最亮的一點</text>
+</svg>
+</div>
+  <article class="script"><h1>第四環節《不停前進·蛻變》— 導演講戲稿（白話版）</h1>
+<blockquote>
+<p><strong>第一段副歌 ｜ 44 秒～75 秒 ｜ 全片第一個情緒爆發</strong>
+這一段是整支片第一次「大聲唱出來」的地方。前面三段一直在壓抑、在懷疑，到這裡終於放晴、終於有人響應。一鏡接一鏡、順順地流下去，不要一格一格斷開。
+讀法：照秒數往下看就好，像在腦中放一遍這段影片。白話正文給所有人看；每段末尾摺起來的「CG 技術細節」給做動畫的人照著做。</p>
+</blockquote>
+<p><strong>這一段的情緒走向</strong>：陰雨 → 雲忽然裂開、一道光劈下來 → 兩個主角抬頭迎光 → 他們號召、人群聚攏 → 分享會從沒幾個人坐到坐滿 → 光鳥再次磨翅起飛 → 一位老闆帶頭起立、全場跟著站起來 → 兩個人的光合而為一變成藍金 → 光球升上夜空、寫出一行字、變成天上最亮的一點（為最後的北極星埋下種子）。
+<strong>一句話</strong>：放晴的那一刻，兩束光第一次合在一起，照亮了一整個會場。</p>
+<hr />
+<h2>① 44～46.5 秒　雨停了，雲裂開一道光 ★</h2>
+<p>承接上一段最後那一下過曝白光——緊接著，這一段就從雨後的街道上空亮起來。</p>
+<p>第 44 秒，配樂副歌的第一個重拍「咚」一下砸下來，原本壓得很低的烏雲被一股力量硬生生撕開一道縫。第 45 秒，第一道光柱從那道縫裡直直劈下來，掃過濕答答的街面，地上的殘雨被照得蒸騰起一層金色的霧氣。到第 46.5 秒，光柱站穩了，整條街都被灑滿。</p>
+<p>鏡頭從街面慢慢往上升、抬頭仰望這道光。兩個主角站在畫面下方很小的位置，衣服和頭髮被光、還有那股往上衝的熱氣吹得揚起來。被光打到的地方，從原本死氣沉沉的灰，一下子跳成了藍金色。</p>
+<blockquote>
+<p><strong>接下去</strong>：光灑滿街道之後，鏡頭順勢往下帶到兩個主角的臉——他們正抬著頭迎著這道光，畫面就這樣自然接到下一顆的近景。這道「雲開」是全片兩個最強的爆點之一，要做到讓觀眾起雞皮疙瘩。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（① 44–46.5 秒 / f1056–1116）</summary>
+<ul>
+<li><strong>鏡頭</strong>：大遠景，24mm 廣角、T4.0，對焦在雲縫光柱。攝影機從街面升起仰望雲開（crane up）。f1056 由 SEQ03 的過曝白閃接入。</li>
+<li><strong>關鍵格</strong>：f1056 白閃→雲層裂縫初現；f1068 第一道神光柱劈下；f1090 光柱掃過地面、殘雨蒸騰；f1116 光柱穩定灑滿街道。</li>
+<li><strong>動作節點</strong>：f1056–1068 烏雲被力量裂開（雲 FX 翻湧）；f1068–1090 神光柱（god ray）強勢劈入掃過濕街；f1090–1116 殘雨蒸騰成金霧，主角（小、在畫面下方）衣髮被光與上升氣流揚起；全程被光擊中的灰街由 <code>#566370</code> 躍遷到藍金。</li>
+<li><strong>特效</strong>：雲層裂開翻湧；體積神光柱；殘雨蒸騰金霧；地面濕反光被照亮。</li>
+<li><strong>光</strong>：雲縫神光＝強 key（暖金 5000K），刺破前段冷灰，強對比。</li>
+<li><strong>顏色</strong>：灰 <code>#566370</code> 被藍 <code>#0070E0</code> + 暖金 <code>#FFC15E</code>/<code>#FFE0A0</code> 擊穿，色彩躍遷 Good→Great。</li>
+<li><strong>音樂卡點</strong>：★f1056 副歌 downbeat "We don't just rise!"；whoosh + 弦樂爆發。</li>
+<li><strong>接法</strong>：光接光，match 接 SEQ03.11；接 4.02 仰頭。</li>
+<li><strong>提醒</strong>：★全片兩大卡點之一，雲開的「力量感」要夠，誤差 ≤2 幀。</li>
+</ul>
+</details>
+<hr />
+<h2>② 46.5～47.5 秒　兩個人抬頭迎光</h2>
+<p>鏡頭貼近兩個主角的臉。他們抬著頭、瞇著眼迎向這道光，睫毛上還掛著雨珠，被光一照亮晶晶的，瞳孔縮了一下。</p>
+<p>接著兩個人的嘴角慢慢揚起來——那是一種又像鬆了一口氣、又像看見希望的笑。臉上原本的冷灰色，被頭頂這道暖金光一點一點烘暖。這是兩個人第一次被「同一道光」照亮（前面幾段他們都是各自孤單的），暗示他們接下來要合流。</p>
+<blockquote>
+<p><strong>接下去</strong>：兩個人臉上的笑還沒收，鏡頭就退開、開始繞著他們轉——直接帶進下一顆「號召人群」的環繞鏡頭。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（② 46.5–47.5 秒 / f1116–1140）</summary>
+<ul>
+<li><strong>鏡頭</strong>：近特寫，85mm、T2.0。</li>
+<li><strong>動作節點</strong>：f1116–1128 兩人仰頭、瞇眼迎光；f1128–1140 嘴角揚起（如釋重負＋希望）；〔微〕睫毛雨珠被光照亮、瞳孔收縮。</li>
+<li><strong>表情</strong>：由壓抑→釋放的笑；眼中映出雲開光。</li>
+<li><strong>光</strong>：暖金頂光灑臉、冷藍 fill 退場。</li>
+<li><strong>顏色</strong>：臉由冷灰轉暖金。</li>
+<li><strong>音樂</strong>："we evolve, we create"。接 4.03。</li>
+<li><strong>資產</strong>：kai_rig · jun_rig。</li>
+<li><strong>提醒</strong>：兩人首次被同一道暖光照亮（前段各自孤立），預示合流。</li>
+</ul>
+</details>
+<hr />
+<h2>③ 47.5～51 秒　背對背站定，人群從四面圍過來</h2>
+<p>這一顆是一鏡到底繞一整圈。鏡頭繞著兩個主角轉，他們背對背站定，藍火和暖光從各自身上往外散。人群從四面八方走進來、慢慢聚攏。</p>
+<p>鏡頭先起步繞，兩個人張開手臂招呼大家，身上的光往外擴；繞到背面再轉出來時，人群已經錯落地圍上來、舉手回應。最後鏡頭收尾，衣擺髮絲被繞圈帶起的風吹動，地上的水反光映著人群。整圈下來，兩個人之間的藍金光越來越旺。</p>
+<p>阿凱是昂揚的，阿俊是熱情笑著的；周圍的人從一開始觀望，到點頭加入。</p>
+<blockquote>
+<p><strong>接下去</strong>：人群聚攏的氣氛延續下去，畫面切到他們真正開講的場合——一場分享會，自然接到下一顆。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（③ 47.5–51 秒 / f1140–1224）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景，35mm、T2.8，環繞長鏡頭。360° orbit oner，繞兩人一圈，移動中焦點保持兩人；前景路人掠過增層次。</li>
+<li><strong>走位</strong>：阿凱阿俊背對背站定，人群從四方走入聚攏。</li>
+<li><strong>動作節點</strong>：f1140–1170 鏡頭起繞，兩人張臂招呼、藍火／暖光向外擴；f1170–1200 鏡頭繞到背面再轉出，人群錯步聚攏、舉手回應（crowd staggered）；f1200–1224 衣擺髮絲隨環繞風動、地面濕反光映人群；全程藍金光在兩人之間交匯漸盛。</li>
+<li><strong>表情</strong>：阿凱昂揚、阿俊熱情笑；周圍人由觀望→點頭加入。</li>
+<li><strong>特效</strong>：雙靈魂光外擴；地面反光；浮塵在光中。</li>
+<li><strong>光／色</strong>：兩人間藍金光為中心光源，環境回暖。</li>
+<li><strong>音樂</strong>："Turning the Good to the legendary Great"。接 4.04。</li>
+<li><strong>資產</strong>：kai_rig · jun_rig · gather_crowd · wet_plaza。</li>
+<li><strong>提醒</strong>：一鏡到底展現「兩人號召、眾人響應」；oner 的攝影機路徑需先在 layout 鎖死。</li>
+</ul>
+</details>
+<hr />
+<h2>④ 51～52.5 秒　分享會，台下只坐了幾個人</h2>
+<p>場景到了分享會現場。台上兩個人正在開講，但台下稀稀落落只有 3 到 5 個人。阿凱和阿俊一點都不氣餒，照樣很認真地講。背景的橫幅輕輕飄。</p>
+<p>這一顆要演的就是歌詞那句「別小看眼前的小」——人少，但他們全力以赴。</p>
+<blockquote>
+<p><strong>接下去</strong>：鏡頭機位不動，直接用「時間快轉」的手法溶接到下一顆——同一個會場，看著它慢慢坐滿。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（④ 51–52.5 秒 / f1224–1260）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景，50mm、T2.8，固定機位。</li>
+<li><strong>動作</strong>：分享會場，台上兩人開講，台下只有 3–5 人稀落；阿凱阿俊不氣餒、認真講；〔次〕橫幅微飄。</li>
+<li><strong>表情</strong>：兩人專注真誠（人少也全力）。</li>
+<li><strong>顏色</strong>：場內暖燈起步。</li>
+<li><strong>音樂</strong>："Don't look at the small"（呼應人少）。用 time-lapse dissolve 接 4.05。</li>
+<li><strong>資產</strong>：seminar_set · kai_rig · jun_rig · sparse_audience。</li>
+<li><strong>提醒</strong>：與 4.05 同機位做「縮時增生」對位，演 "don't look at the small"。</li>
+</ul>
+</details>
+<hr />
+<h2>⑤ 52.5～54 秒　同一個會場，人一個一個坐滿了</h2>
+<p>機位跟上一顆完全一樣，但時間快轉：人陸陸續續走進來入座，座位從稀稀落落變成滿座。台上兩個人越講越有勁，胸口的光也越來越亮。場內的燈光跟著一點一點變亮、變暖。</p>
+<blockquote>
+<p><strong>接下去</strong>：會場的能量推到最高的時候，鏡頭往上抬——一隻光做的鳥就在會場上空出現，接到下一顆。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑤ 52.5–54 秒 / f1260–1296）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景，50mm，同 4.04 機位。</li>
+<li><strong>動作</strong>：f1260–1296 time-lapse：人陸續入座、座位由稀→滿（crowd 增生，分批淡入）；台上兩人越講越亮、胸口光增強。</li>
+<li><strong>特效</strong>：人群增生（instancing 漸顯）；胸口光漸盛。</li>
+<li><strong>顏色</strong>：場內漸亮漸暖。</li>
+<li><strong>音樂</strong>："gotta sharpen the wing"。接 4.06 光鳥。</li>
+<li><strong>資產</strong>：seminar_set · full_audience。</li>
+<li><strong>提醒</strong>：縮時不要 strobe；用分批淡入 + 輕微錯位避免複製感。</li>
+</ul>
+</details>
+<hr />
+<h2>⑥ 54～55.5 秒　光鳥再次磨翅起飛</h2>
+<p>鏡頭微微仰著、跟著光鳥，帶一點點傾斜增加動感。這隻光鳥就是第一段出現過的那隻，在會場上空又做了一次招牌的三拍動作——記得這個節奏，全片會一直重複：</p>
+<ul>
+<li><strong>磨</strong>：翅膀尖端的光「唰」地收緊、變得鋒利；</li>
+<li><strong>振</strong>：用力往下一振，身體往上竄高，後面拖出一條爆開的光尾；</li>
+<li><strong>拔</strong>：翅膀收到最低、身體衝到最高，拉出速度線，接著展開轉成滑翔。</li>
+</ul>
+<p>牠發的光照亮了台下一張張仰望的臉。</p>
+<blockquote>
+<p><strong>接下去</strong>：光鳥的能量灑下來、點燃全場之後，鏡頭切到台下——一位老闆第一個站起來，接到下一顆。「磨→振→拔」這個節奏，第一段和第七段也都會用，是觀眾能預期的爽點。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑥ 54–55.5 秒 / f1296–1332）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景，65mm、T2.8，仰拍跟光鳥，輕 roll。</li>
+<li><strong>關鍵格</strong>（reuse SEQ01.06 動作 DNA）：f1296 翅高位；f1302 翅尖磨亮收銳；f1312 強力下振、身體上拔、拖尾爆發；f1320 速度線；f1332 滑翔。</li>
+<li><strong>動作</strong>：〔主〕光鳥在會場上空做招牌「磨翅→下振→上拔」；〔環境〕光照亮台下仰望的臉。</li>
+<li><strong>特效</strong>：翅尖 sharpen 收束 + 下振拖尾爆發 + 速度線。</li>
+<li><strong>顏色</strong>：藍金光鳥，下振瞬間核心 <code>#FFF4D6</code>。</li>
+<li><strong>音樂</strong>：★"sharpen the wing" 字落點對下振（f1312）。接 4.07。</li>
+<li><strong>資產</strong>：lightbird_rig · trail_FX。</li>
+<li><strong>提醒</strong>：與 SEQ01.06 / SEQ07.01 同一動作 DNA，建立可預期的 hook 爽點。</li>
+</ul>
+</details>
+<hr />
+<h2>⑦ 55.5～57.5 秒　一位老闆第一個起立鼓掌</h2>
+<p>鏡頭先定住不動。台下，老闆 Evon Heng 第一個站起來鼓掌。接著她周圍的人像骨牌一樣，一個接一個跟著站起來，椅子被推動、衣服跟著動。</p>
+<p>Evon 的表情是讚許的笑、眼神在鼓勵、頻頻點頭。</p>
+<blockquote>
+<p><strong>接下去</strong>：起立的這股勢頭不要停，鏡頭從這裡開始往後退，把「全場站起來」一路帶到下一顆。這是老闆帶頭、把能量交給主角的設計——老闆一動，主角更亮。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑦ 55.5–57.5 秒 / f1332–1380）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景，50mm、T2.5，分享會觀眾席。靜止起拍，f1368 起接 4.08 的 dolly-out。</li>
+<li><strong>動作節點</strong>：f1332–1356 Evon Heng 在台下率先起立鼓掌；f1356–1380 周圍開始骨牌式跟著起立（crowd 連鎖）；〔次〕椅子推動、衣物動。</li>
+<li><strong>表情</strong>：Evon——讚許笑、眼神鼓勵、點頭。</li>
+<li><strong>光／色</strong>：天藍 <code>#00AEEF</code> 點綴 Evon；場內藍金漸盛。</li>
+<li><strong>音樂</strong>："When you look at the vision"；掌聲漸起 SFX。接 4.08（動作延續到全場起立）。</li>
+<li><strong>資產</strong>：evon_rig（風格化寫實・需簽核）· audience_crowd。</li>
+<li><strong>提醒</strong>：⚠️ Evon 肖像簽核；穿插#2，老闆帶動能量→主角更亮。</li>
+</ul>
+</details>
+<hr />
+<h2>⑧ 57.5～59 秒　鏡頭猛地拉開，全場都站起來了</h2>
+<p>承接上一顆的起立勢頭，鏡頭這時候<strong>快速往後退</strong>，把畫面從中景一口氣拉成大全景——這個「猛拉開」就是在演歌詞那句「Think Big（放大格局）」：用鏡頭的動作把小格局瞬間撐成大格局。</p>
+<p>鏡頭急退的同時，全場觀眾全數起立鼓掌，整個會場的光大亮了一階。全場一片興奮。</p>
+<blockquote>
+<p><strong>接下去</strong>：全場高能的這一刻定住，鏡頭切回兩個主角的近景——他們胸口的兩束光要開始靠近了。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑧ 57.5–59 秒 / f1380–1416）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景→大遠景，28mm，快速 dolly-out（snap）演 "Think Big"：格局瞬間放大。</li>
+<li><strong>動作節點</strong>：f1380–1398 鏡頭急退，全場觀眾全數起立鼓掌（crowd 連鎖完成）；f1398–1416 場內光大亮一階。</li>
+<li><strong>表情</strong>：全場興奮（群像）。</li>
+<li><strong>顏色</strong>：藍金大亮。</li>
+<li><strong>音樂</strong>：★"Think Big" 落點對 snap dolly-out（f1386）；滿堂掌聲。接 4.09 回兩人 CU。</li>
+<li><strong>資產</strong>：seminar_set · full_audience。</li>
+<li><strong>提醒</strong>：「用運鏡演歌詞」：Think Big = 鏡頭把小格局猛拉成大格局。</li>
+</ul>
+</details>
+<hr />
+<h2>⑨ 59～61 秒　兩束靈魂的光，慢慢靠近</h2>
+<p>鏡頭近近地對著兩個主角，他們並肩站定，背景的人群虛化成一片光海，焦點落在兩人胸口之間。</p>
+<p>阿凱胸口的藍火、阿俊胸口的暖光，各自從胸口探出來，緩緩往中間靠。靠到一半，兩束光開始互相吸引、互相牽扯著變形——像要黏在一起。</p>
+<blockquote>
+<p><strong>接下去</strong>：兩束光越靠越近、就快碰到了，鏡頭再推得更近一點，直接帶進下一顆「交融」的大特寫。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑨ 59–61 秒 / f1416–1464）</summary>
+<ul>
+<li><strong>鏡頭</strong>：近特寫，85mm、T2.2，微推。</li>
+<li><strong>走位</strong>：阿凱阿俊並肩站定，背景人群虛化成光海；焦點在兩人胸口之間。</li>
+<li><strong>動作節點</strong>：f1416–1440 兩人並肩，藍火與暖光各自從胸口探出、緩緩靠近；f1440–1464 兩光距離縮短、開始互相吸引變形。</li>
+<li><strong>特效</strong>：雙靈魂光 emissive + 互相牽引的能量絲。</li>
+<li><strong>顏色</strong>：藍 <code>#0070E0</code> × 暖琥珀 <code>#E9A23B</code> 並置。</li>
+<li><strong>音樂</strong>："we make the path for the future we trust"。接 4.10。</li>
+<li><strong>資產</strong>：kai_rig · jun_rig · soul_light_FX。</li>
+<li><strong>提醒</strong>：「事業×家庭」合一的核心視覺鋪陳。</li>
+</ul>
+</details>
+<hr />
+<h2>⑩ 61～63 秒　藍火和暖光融成一顆藍金光球</h2>
+<p>鏡頭推到最近、定住不動。兩束光終於碰在一起，互相纏繞、旋轉，融合的那一下「噗」地脈動一次、爆出藍金色，最後定形成一顆更大、很穩的藍金光球。</p>
+<p>這顆光球照亮了兩個人的臉和周圍，藍金的光互相染來染去。</p>
+<p>這個「藍金色」是全片最關鍵的顏色，代表「事業成功 × 家庭幸福」合而為一——它在這裡誕生，之後的燈海、北極星都用這個顏色。所以這裡的色值要鎖死、留給後面幾段用。</p>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑩ 61–63 秒 / f1464–1512）</summary>
+<ul>
+<li><strong>鏡頭</strong>：大特寫，100mm、T2.5，靜止。</li>
+<li><strong>關鍵格</strong>：f1464 兩光相觸；f1480 互相纏繞旋轉；f1496 融合脈動一次、爆出藍金；f1512 成形為穩定藍金光球。</li>
+<li><strong>動作</strong>：〔主〕兩光交纏→融合成更大的藍金光球；〔環境〕光球照亮兩人臉與周圍、GI 藍金互染。</li>
+<li><strong>特效</strong>：兩 emissive 融合 + 粒子互纏 + 融合脈衝 bloom。</li>
+<li><strong>顏色</strong>：藍 × 琥珀 → <strong>藍金</strong>（全片關鍵色誕生）。</li>
+<li><strong>音樂</strong>：副歌高句；融合「嗡」音色。接 4.11。</li>
+<li><strong>資產</strong>：soul_light_FX(merge)。</li>
+<li><strong>提醒</strong>：藍金＝事業成功×家庭幸福的視覺合一；此色之後成為燈海／北極星主色，色值鎖定供 SEQ07/08。</li>
+</ul>
+</details>
+<hr />
+<h2>⑪ 63～64.5 秒　兩人對望，臉被光球照亮</h2>
+<p>鏡頭回到兩個人的近景。他們看著那顆藍金光球，再轉頭對望，眼神堅定而動容，眼裡含著光，輕輕點了一下頭。衣料被光暈微微染上金色，呼吸、眨眼都看得見。</p>
+<p>兩個人眼睛裡反射的小光點，剛好是那顆藍金光球的形狀。這是兩個主角情誼的情感頂點。</p>
+<blockquote>
+<p><strong>接下去</strong>：他們對望的這份篤定延續下去，鏡頭拉開——那顆光球的光要往整個會場擴散，接到下一顆。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑪ 63–64.5 秒 / f1512–1548）</summary>
+<ul>
+<li><strong>鏡頭</strong>：近特寫，85mm、T2.0。</li>
+<li><strong>動作</strong>：兩人看著光球再對望、堅定動容、眼含光、輕點頭；〔次〕衣料被光暈微染金；〔微〕呼吸、眨眼。</li>
+<li><strong>表情</strong>：信任、合一；眼中 catchlight 為藍金光球形狀。</li>
+<li><strong>顏色</strong>：藍金提亮兩人臉。</li>
+<li><strong>音樂</strong>：副歌。接 4.12。</li>
+<li><strong>資產</strong>：kai_rig · jun_rig。</li>
+<li><strong>提醒</strong>：雙主角羈絆的情感頂點。</li>
+</ul>
+</details>
+<hr />
+<h2>⑫ 64.5～66 秒　光擴散開來，整個會場都亮了</h2>
+<p>鏡頭拉成大全景、微微往上升。那顆藍金光球的光往外擴散，照亮整個會場——每個人臉上都亮了起來，連他們胸口的微光也被引動、一個接一個亮起來。整個場子變成一片藍金。</p>
+<p>這一顆要演的是「一個人的光，影響了一群人」，也預告後面第六段的傳承、第七段的燈海。</p>
+<blockquote>
+<p><strong>接下去</strong>：滿場的光匯聚起來，那顆光球開始脫離兩人、往上飄，鏡頭跟著升，接到下一顆。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑫ 64.5–66 秒 / f1548–1584）</summary>
+<ul>
+<li><strong>鏡頭</strong>：大遠景，28mm，微升。</li>
+<li><strong>動作</strong>：藍金光球的光擴散照亮整個會場，每個人臉上發亮、胸口微光被引動亮起；〔環境〕全場藍金。</li>
+<li><strong>特效</strong>：光擴散 + 群眾胸口光連鎖。</li>
+<li><strong>顏色</strong>：全場藍金。</li>
+<li><strong>音樂</strong>：副歌。接 4.13。</li>
+<li><strong>資產</strong>：seminar_set · full_audience · soul_light_instancer。</li>
+<li><strong>提醒</strong>：個人的光→影響一群人，預告 SEQ06 傳承與 SEQ07 燈海。</li>
+</ul>
+</details>
+<hr />
+<h2>⑬ 66～68 秒　光球升上夜空</h2>
+<p>那顆藍金光球脫離兩個人，緩緩往上升，穿出會場的屋頂（屋頂虛化、透光）。鏡頭跟著往上拉升，會場在下方越縮越小。畫面從室內的暖，過渡到夜空的深藍，光球在深藍裡發著藍金的光暈。</p>
+<blockquote>
+<p><strong>接下去</strong>：光球升到夜空之後不停，繼續往上飄，並且開始在空中拉出光跡——接到下一顆「寫字」。格局就這樣從室內，被帶到了天空。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑬ 66–68 秒 / f1584–1632）</summary>
+<ul>
+<li><strong>鏡頭</strong>：大遠景，24mm，crane out。</li>
+<li><strong>動作節點</strong>：f1584–1608 光球脫離兩人、緩緩升空穿出會場屋頂（虛化）；f1608–1632 鏡頭 crane out 跟升，會場縮小於下方。</li>
+<li><strong>特效</strong>：光球升空拖尾；屋頂透光。</li>
+<li><strong>顏色</strong>：夜空 navy + 藍金光球 bloom。</li>
+<li><strong>音樂</strong>："Yeah, we make the path"。接 4.14。</li>
+<li><strong>資產</strong>：soul_light_FX · seminar_exterior。</li>
+<li><strong>提醒</strong>：格局由室內拉向天空，為光字升空鋪陳。</li>
+</ul>
+</details>
+<hr />
+<h2>⑭ 68～70.5 秒　光球在夜空寫出一行字</h2>
+<p>藍金光球在夜空裡拖著光，像一支筆一樣，一筆一筆寫出兩行發光的字：「thousands → millions」和「Good to Great」。寫完之後，這些字飄散開來、化成一片星點。下方是城市的燈火。</p>
+<p>這是「數字母題」第一次出現（後面第七段會放大成 67→2000）。字體要用品牌的標準字。</p>
+<blockquote>
+<p><strong>接下去</strong>：字飄散成星點之後，那顆光球繼續往上升，接到下一顆——它要變成夜空中最亮的一點。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑭ 68–70.5 秒 / f1632–1692）</summary>
+<ul>
+<li><strong>鏡頭</strong>：大遠景，35mm，跟升。</li>
+<li><strong>動作節點</strong>：f1632–1662 藍金光球在夜空拉出光跡，書寫出 "thousands → millions" / "Good to Great" 光字（粒子書寫 write-on）；f1662–1692 光字書寫完成後飄散成星點。</li>
+<li><strong>特效</strong>：光字粒子書寫（write-on）+ 飄散；城市燈點在下。</li>
+<li><strong>顏色</strong>：navy 夜空 + 藍金光字 bloom。</li>
+<li><strong>音樂</strong>：★"Turning the thousands to millions for us!" 對光字書寫完成（f1662）。接 4.15。</li>
+<li><strong>資產</strong>：light_text_FX · city_skyline(remote)。</li>
+<li><strong>提醒</strong>：數字母題首現（SEQ07 會放大成 67→2000）；字體用品牌標準字粒子化。</li>
+</ul>
+</details>
+<hr />
+<h2>⑮ 70.5～72.5 秒　光球成為夜空中最亮的一點</h2>
+<p>光球升到高空，變成夜空裡最亮的一點——這是在預示最後的北極星。城市在下方，雲輕輕飄過。那點光亮，讓附近幾扇窗微微透出光來。</p>
+<blockquote>
+<p><strong>接下去</strong>：鏡頭從天上那點光，慢慢往下帶，接到下一顆——能量要從高空的興奮，軟著陸回到地面、回到下一段踏實的建設。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑮ 70.5–72.5 秒 / f1692–1740）</summary>
+<ul>
+<li><strong>鏡頭</strong>：大遠景，50mm，靜止。</li>
+<li><strong>動作</strong>：光球升至高空成為夜空中最亮的一點（預示北極星）；城市在下、雲微飄；〔環境〕那點光使附近幾扇窗微亮。</li>
+<li><strong>顏色</strong>：navy + 一點藍金高光。</li>
+<li><strong>音樂</strong>：副歌收尾延音。接 4.16 轉場。</li>
+<li><strong>資產</strong>：city_skyline · cloud_vdb。</li>
+<li><strong>提醒</strong>：與 SEQ08 北極星呼應（同一顆「市場領航星」的種子）。</li>
+</ul>
+</details>
+<hr />
+<h2>⑯ 72.5～75 秒　從夜空那點光，慢慢落到一塊白板上</h2>
+<p>最後鏡頭從夜空那點光<strong>慢慢往下帶、溶接</strong>到一塊白板（或藍圖）上——阿凱正在白板前畫著框架。高漲的能量在這裡收束、慢慢降下來，準備進入下一段「建立」那種踏踏實實的節奏。</p>
+<blockquote>
+<p><strong>鉤住第五段</strong>：天上那點藍金光，正好對上白板上亮起的藍光點——同一種光，從天空落到桌面，畫面就這樣天衣無縫地接進第五段《建立》。副歌的高能要靠這個「往下帶 + 溶接」軟軟地著陸，不能硬切。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑯ 72.5–75 秒 / f1740–1800）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景，50mm，tilt down。</li>
+<li><strong>動作節點</strong>：f1740–1770 鏡頭從夜空那點光緩緩 tilt down／溶接到一塊白板／藍圖（阿凱在前畫框架）；f1770–1800 能量收束、進入 SEQ05 建立的踏實節奏。</li>
+<li><strong>特效</strong>：溶接（dissolve）；白板發光積木初現。</li>
+<li><strong>顏色</strong>：夜空藍金 → 室內品牌藍（能量回落）。</li>
+<li><strong>音樂</strong>：副歌尾→主歌2前奏。★轉場 SEQ05（match：天空的光點 → 白板上的藍光點）。</li>
+<li><strong>資產</strong>：whiteboard · kai_rig · blue_block_FX。</li>
+<li><strong>提醒</strong>：副歌高能 → 主歌建設的「能量降落」要順，靠 tilt + dissolve 軟著陸。</li>
+</ul>
+</details>
+<hr />
+<h2>給 CG 的重點提醒（白話）</h2>
+<ol>
+<li><strong>這十六顆是連著的一場戲，不是十六個獨立畫面</strong>。盡量用「動作沒做完就帶到下一顆」的方式接（人群還在聚就切分享會、全場還在站就拉開、光球還在升就寫字），整段要像一口氣呼到底。</li>
+<li><strong>44 秒「雲開」是全片兩個最強卡點之一</strong>，要剛好踩在副歌第一個重拍上，誤差不能超過 2 幀。雲被撕開的「力量感」一定要夠，這是觀眾起雞皮疙瘩的點。</li>
+<li><strong>光鳥「磨→振→拔」的三拍動作</strong>和第一段、第七段是同一套，這裡照著重用，把「磨利翅膀」這個字唱出來的瞬間對上用力下振那一下。</li>
+<li><strong>「藍金色」在這一段誕生</strong>（兩束光融合的那顆光球），這是全片最關鍵的顏色。色值要鎖死、存好，後面的燈海和北極星都要用同一個顏色。</li>
+<li><strong>老闆 Evon 帶頭起立</strong>這顆要先拿到她的肖像授權簽核。設計邏輯是「老闆帶動能量 → 主角被點得更亮」。</li>
+<li><strong>這一段結尾要軟著陸</strong>：從高漲的副歌降回下一段踏實的建設，靠鏡頭往下帶 + 溶接，不能硬切。天上那點光要對上白板上的藍光點。</li>
+</ol>
+<hr />
+<h2>這一段的時間表（一眼看完）</h2>
+<table>
+<thead>
+<tr>
+<th>秒數</th>
+<th>畫面</th>
+<th>一句話</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>44–46.5</td>
+<td>雲裂開、神光劈下、灑滿街道</td>
+<td>放晴：第一個爆點 ★</td>
+</tr>
+<tr>
+<td>46.5–47.5</td>
+<td>兩人抬頭迎光、嘴角揚起</td>
+<td>第一次被同一道光照亮</td>
+</tr>
+<tr>
+<td>47.5–51</td>
+<td>背對背號召、人群圍攏（一鏡到底）</td>
+<td>兩人號召、眾人響應</td>
+</tr>
+<tr>
+<td>51–52.5</td>
+<td>分享會台下只有幾個人</td>
+<td>別小看眼前的小</td>
+</tr>
+<tr>
+<td>52.5–54</td>
+<td>同機位快轉、座位坐滿</td>
+<td>人一個一個來了</td>
+</tr>
+<tr>
+<td>54–55.5</td>
+<td>光鳥再次磨翅起飛</td>
+<td>片名母題「磨利翅膀」</td>
+</tr>
+<tr>
+<td>55.5–57.5</td>
+<td>Evon 第一個起立、全場跟著站</td>
+<td>老闆帶頭點燃能量</td>
+</tr>
+<tr>
+<td>57.5–59</td>
+<td>鏡頭猛拉開、全場起立</td>
+<td>用運鏡演「Think Big」</td>
+</tr>
+<tr>
+<td>59–61</td>
+<td>兩束靈魂光靠近</td>
+<td>事業×家庭要合一</td>
+</tr>
+<tr>
+<td>61–63</td>
+<td>藍火×暖光融成藍金光球</td>
+<td>全片關鍵色「藍金」誕生</td>
+</tr>
+<tr>
+<td>63–64.5</td>
+<td>兩人對望、臉被光提亮</td>
+<td>情感頂點</td>
+</tr>
+<tr>
+<td>64.5–66</td>
+<td>光擴散、滿室發亮</td>
+<td>一個人的光影響一群人</td>
+</tr>
+<tr>
+<td>66–68</td>
+<td>光球升上夜空</td>
+<td>格局拉向天空</td>
+</tr>
+<tr>
+<td>68–70.5</td>
+<td>光球在夜空寫出光字</td>
+<td>數字母題「thousands→millions」首現</td>
+</tr>
+<tr>
+<td>70.5–72.5</td>
+<td>光球成夜空最亮一點</td>
+<td>北極星的種子</td>
+</tr>
+<tr>
+<td>72.5–75</td>
+<td>往下帶到白板 → 接第五段</td>
+<td>能量軟著陸、接《建立》</td>
+</tr>
+<tr>
+<td></content></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></invoke></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></article>
+</section>
+
+<section id="seq05" class="seq">
+  <div class="seq-tag">第 5 環節 · Verse 2 · 75–106s</div>
+  <div class="board"><svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第五環節《建立》六格分鏡示意圖</title>
+<desc>主歌 2，75 到 106 秒：炫錶炫車硬切交屋、培訓塔升起、握手成交圍成圈、掌心暖光化大樹、藍塔暖樹合體成燈塔、燈塔光束掃過全城與年輕的臉。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第五環節《建立》· 六格分鏡</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">從拚命的人，變成帶人的人；建系統、立文化</text>
+
+<!-- 格1：炫錶炫車（冷）硬切 交屋給家庭（暖） -->
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="#000"/>
+<!-- 左半：冷藍紫炫耀者+名車 -->
+<rect x="0" y="0" width="210" height="236" fill="#2b2f44"/>
+<rect x="14" y="150" width="172" height="50" rx="14" fill="#171a2b"/>
+<ellipse cx="48" cy="200" rx="18" ry="18" fill="#0c0e18"/><ellipse cx="158" cy="200" rx="18" ry="18" fill="#0c0e18"/>
+<path d="M70 200 q40 -64 70 0 z" fill="#3a3f5c"/>
+<g fill="#566370"><path d="M104 100 q14 -34 28 0 v44 h-28 z"/><circle cx="118" cy="86" r="13"/></g>
+<rect x="128" y="118" width="16" height="9" fill="#9aa6c0"/>
+<!-- 硬切分隔線 -->
+<rect x="208" y="0" width="4" height="236" fill="#FFF4D6"/>
+<!-- 右半：暖陽客廳交屋 -->
+<rect x="212" y="0" width="208" height="236" fill="#e9b96a"/>
+<rect x="300" y="22" width="100" height="120" fill="#f6d79a"/>
+<g fill="#caa258"><rect x="346" y="22" width="4" height="120"/><rect x="300" y="80" width="100" height="4"/></g>
+<rect x="232" y="186" width="34" height="22" fill="#b07d3a"/><rect x="270" y="190" width="26" height="18" fill="#b07d3a"/>
+<g fill="#7a5226"><path d="M250 200 q14 -40 28 0 v8 h-28 z"/><circle cx="264" cy="160" r="13"/></g>
+<g fill="#9a6a30"><path d="M312 206 q12 -34 24 0 v2 h-24 z"/><circle cx="324" cy="172" r="11"/><path d="M348 206 q12 -34 24 0 v2 h-24 z"/><circle cx="360" cy="172" r="11"/></g>
+<g stroke="#fff4d6" stroke-width="3"><path d="M286 168 l18 4"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">硬切（一刀翻過來）· 冷而空 → 暖而實</text>
+</g>
+<text x="40" y="360" fill="#00AEEF" font-size="16" font-weight="700">① 75–77.5s　炫錶炫車（冷）硬切 交屋給家庭（暖）｜對比硬切</text>
+
+<!-- 格2：阿凱手一揮、藍積木搭成培訓塔 -->
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="#08111d"/>
+<!-- 白板 -->
+<rect x="48" y="36" width="150" height="120" rx="4" fill="#0f1d2c" stroke="#1b3a57" stroke-width="2"/>
+<!-- 阿凱身形 + 揮手 -->
+<g fill="#13243a"><path d="M150 196 q16 -56 34 0 z"/><circle cx="167" cy="128" r="14"/></g>
+<path d="M178 124 l36 -40" stroke="#0070E0" stroke-width="5" stroke-linecap="round"/>
+<circle cx="167" cy="146" r="6" fill="url(#spark)"/>
+<!-- 培訓塔：藍積木一塊塊嵌合往上 -->
+<g fill="#0070E0">
+<rect x="250" y="172" width="120" height="26" rx="3"/>
+<rect x="258" y="142" width="104" height="26" rx="3"/>
+<rect x="266" y="112" width="88" height="26" rx="3"/>
+<rect x="274" y="82" width="72" height="26" rx="3"/>
+</g>
+<g fill="#00AEEF" opacity="0.9"><rect x="282" y="54" width="56" height="24" rx="3"/></g>
+<!-- 飛來嵌合的積木 -->
+<rect x="356" y="40" width="40" height="18" rx="3" fill="#00AEEF" opacity="0.6"/>
+<g stroke="#FFF4D6" stroke-width="2" opacity="0.55"><path d="M310 144 h0"/><path d="M310 114 h0"/></g>
+<rect x="304" y="50" width="12" height="148" fill="#FFF4D6" opacity="0.08"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭微推＋微升 · 跟著塔一塊塊往上長</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 79–82s　阿凱手一揮、藍色積木搭成培訓塔｜跟著塔往上</text>
+
+<!-- 格3：握手成交→阿俊讓全隊手搭手圍成圈 -->
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 握手成交（左上小插） -->
+<g transform="translate(70,70)">
+<path d="M-34 0 l30 8 l30 -8" fill="none" stroke="#E9A23B" stroke-width="8" stroke-linecap="round"/>
+<circle cx="-4" cy="4" r="14" fill="url(#amber)"/>
+</g>
+<!-- 圍成圈：手搭手接觸鏈 + 掌心暖光匯中心 -->
+<g transform="translate(250,118)">
+<g fill="none" stroke="#7fa8cc" stroke-width="3" opacity="0.7">
+<circle cx="0" cy="0" r="78"/>
+</g>
+<g fill="#0a1a2b">
+<circle cx="0" cy="-78" r="13"/><circle cx="68" cy="-38" r="13"/><circle cx="68" cy="38" r="13"/>
+<circle cx="0" cy="78" r="13"/><circle cx="-68" cy="38" r="13"/><circle cx="-68" cy="-38" r="13"/>
+</g>
+<g stroke="#E9A23B" stroke-width="3" opacity="0.85">
+<path d="M0 -60 l0 40"/><path d="M52 -30 l-34 22"/><path d="M52 30 l-34 -16"/>
+<path d="M0 60 l0 -40"/><path d="M-52 30 l34 -16"/><path d="M-52 -30 l34 22"/>
+</g>
+<circle cx="0" cy="0" r="20" fill="url(#amber)"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭拉開＋環繞 · 由成交（果）帶到全隊（因）</text>
+</g>
+<text x="40" y="648" fill="#00AEEF" font-size="16" font-weight="700">③ 86–89s　握手成交→阿俊讓全隊手搭手圍成圈｜拉開看全隊</text>
+
+<!-- 格4：眾人掌心暖光匯成一棵發光大樹 -->
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 圍圈的人（俯角小點） -->
+<g fill="#0a1a2b"><circle cx="120" cy="196" r="9"/><circle cx="170" cy="206" r="9"/><circle cx="250" cy="206" r="9"/><circle cx="300" cy="196" r="9"/></g>
+<!-- 發光大樹：暖色 -->
+<rect x="202" y="120" width="16" height="80" rx="4" fill="#8a5a24"/>
+<circle cx="210" cy="96" r="56" fill="url(#amber)"/>
+<g fill="#E9A23B" opacity="0.9">
+<circle cx="176" cy="110" r="20"/><circle cx="244" cy="110" r="20"/><circle cx="210" cy="70" r="24"/>
+</g>
+<circle cx="210" cy="96" r="10" fill="#FFF4D6"/>
+<!-- 掌心暖光往樹幹底匯流 -->
+<g stroke="#E9A23B" stroke-width="3" opacity="0.75"><path d="M120 196 q60 -8 90 -40"/><path d="M300 196 q-60 -8 -90 -40"/></g>
+<!-- 葉光飄落 -->
+<g fill="#FFF4D6"><circle cx="150" cy="140" r="2.4"/><circle cx="266" cy="150" r="2.4"/><circle cx="200" cy="160" r="2"/><circle cx="240" cy="130" r="1.8"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭往上帶 · 從圓心長出一棵發光大樹</text>
+</g>
+<text x="500" y="648" fill="#00AEEF" font-size="16" font-weight="700">④ 89–91s　眾人掌心暖光匯成一棵發光大樹｜往上帶</text>
+
+<!-- 格5：藍塔與暖樹合體成一座燈塔 -->
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 城市底景 -->
+<g fill="#040a12"><rect x="0" y="178" width="40" height="58"/><rect x="44" y="162" width="26" height="74"/><rect x="350" y="170" width="30" height="66"/><rect x="384" y="150" width="36" height="86"/></g>
+<!-- 藍塔骨架 -->
+<g fill="#0070E0">
+<rect x="186" y="170" width="48" height="30"/>
+<rect x="192" y="138" width="36" height="32"/>
+<rect x="196" y="108" width="28" height="30"/>
+</g>
+<!-- 暖樹冠包外 -->
+<g fill="#E9A23B" opacity="0.85"><circle cx="184" cy="120" r="26"/><circle cx="236" cy="120" r="26"/><circle cx="210" cy="98" r="28"/></g>
+<!-- 燈塔頂燈醞釀 -->
+<circle cx="210" cy="74" r="22" fill="url(#amber)"/>
+<rect x="202" y="66" width="16" height="16" fill="#FFF4D6"/>
+<!-- 藍金交織光暈 -->
+<circle cx="210" cy="120" r="30" fill="url(#spark)" opacity="0.5"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">大遠景＋微仰 · 藍塔暖樹交纏合體成燈塔</text>
+</g>
+<text x="40" y="936" fill="#00AEEF" font-size="16" font-weight="700">⑤ 94.5–98.5s　藍塔與暖樹一起長高、合體成一座燈塔｜大遠景</text>
+
+<!-- 格6：燈塔光束掃過城市、掃過一張張年輕的臉（接第六段） -->
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 夜城天際線 -->
+<g fill="#040a12"><rect x="0" y="160" width="40" height="76"/><rect x="44" y="120" width="26" height="116"/><rect x="74" y="150" width="30" height="86"/><rect x="300" y="150" width="34" height="86"/><rect x="338" y="116" width="24" height="120"/><rect x="366" y="150" width="54" height="86"/></g>
+<!-- 燈塔（左側） -->
+<rect x="98" y="96" width="26" height="140" fill="#0a1a2b"/>
+<circle cx="111" cy="86" r="16" fill="url(#amber)"/>
+<!-- 旋掃光束 -->
+<path d="M111 86 L360 40 L380 150 Z" fill="#00AEEF" opacity="0.22"/>
+<path d="M111 86 L360 40 L370 95 Z" fill="#FFF4D6" opacity="0.18"/>
+<!-- 被點亮的窗 -->
+<g fill="#FFF4D6"><rect x="52" y="150" width="8" height="10"/><rect x="346" y="146" width="8" height="10"/><rect x="376" y="170" width="8" height="10"/></g>
+<!-- 年輕的臉被光掃亮（下緣仰望群像） -->
+<g fill="#9a6a30"><circle cx="180" cy="206" r="13"/><circle cx="224" cy="212" r="13"/><circle cx="268" cy="206" r="13"/></g>
+<g fill="#FFF4D6"><circle cx="180" cy="204" r="3"/><circle cx="224" cy="210" r="3"/><circle cx="268" cy="204" r="3"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">光束橫掃＋緩升 · 掃城、掃過年輕的臉 → 接第六段</text>
+</g>
+<text x="500" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑥ 98.5–106s　燈塔光束掃過城市、掃過一張張年輕的臉（接第六段）｜光束橫掃</text>
+
+<!-- footer：情緒走向 -->
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">這一段的情緒走向（一鏡接一鏡，不要斷開）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="14.5">炫耀（冷而空）→ 交屋給家庭（暖而實）→ 阿凱建藍塔 → 帶隊成交 → 阿俊圍圈成大樹 → 日夜教育 → 塔樹合體燈塔 → 光束掃城、掃過年輕的臉 → 柔下來準備傳承</text>
+</svg>
+</div>
+  <article class="script"><h1>第五環節《建立》— 導演講戲稿（白話版）</h1>
+<blockquote>
+<p><strong>主歌 2 ｜ 75 秒～106 秒 ｜ Verse 2（We Built This）</strong>
+這一段是兩個主角從「拚命的人」變成「帶人的人」。上一段副歌他們迎著神光、背對背召集人群；這一段就是把那群人真的接住、教會、建成一套系統。一鏡接一鏡順順流下去，不要一格一格斷開。
+讀法：照秒數往下看就好，像在腦中放一遍這段影片。白話正文給所有人看；每段末尾摺起來的「CG 技術細節」給做動畫的人照著做。</p>
+</blockquote>
+<p><strong>這一段的情緒走向</strong>：別人炫錶炫車（冷而空）→ 我們把鑰匙交到一個家庭手裡（暖而實）→ 阿凱在白板前把培訓搭成一座藍色高塔 → Steve 在銷售現場帶隊衝、握手成交 → 阿俊讓全隊手搭手、暖光匯成一棵發光大樹 → Yuki 日夜不停地教、新人眼裡點起光 → 藍塔和暖樹一起長高、合體成一座燈塔 → 燈塔的光第一次掃過全城、掃過一張張年輕的臉 → 光柔下來，停在新生代之間，準備傳承。</p>
+<p><strong>一句話</strong>：他們不炫耀財富，他們建造一個能把人變強、又讓人想留下的家。</p>
+<hr />
+<h2>① 75～77.5 秒　別人炫耀，我們交屋</h2>
+<p>接著上一段副歌——兩個主角才剛迎著神光、背對背把人群召集起來。這一段一開頭，先給一個「冷」的對照，好讓那份召集來的熱顯得更可貴。畫面是夜店門口、一台名車前面，一個炫耀的人擺著浮誇的姿勢亮手錶、斜倚在車上。燈光是冷冷的藍紫色，車漆反光掃過，整個人看起來很亮、卻很空——表情是那種「自滿但沒有靈魂」的空洞。鏡頭故意拍得有點廣、有點變形，讓這份華麗顯得廉價。配樂這時唱到「他們炫耀手錶和名車」。</p>
+<p>然後<strong>畫面硬切</strong>，溫度整個翻過來。場景變成一間剛交屋的新房客廳，陽光從窗戶灑進來，地上還堆著沒拆的紙箱。阿俊（已經是穩重的蛻變期，襯衫捲著袖子）雙手把一串鑰匙遞給一個家庭。鏡頭很輕很輕地往前推一點點。爸爸媽媽接過鑰匙，互相看了一眼，笑得眼眶都濕了；那種「我們終於有自己的家了」的激動。配樂唱到「但我們翻新的是一個家，我們抬高的是標準」。</p>
+<blockquote>
+<p><strong>接下去</strong>：鑰匙交到手上、那家人相視而笑的這個動作不要停，直接帶進下一顆——同一個客廳、同一片陽光，鏡頭往孩子那邊帶過去，看他們怎麼擁抱。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（① 75–77.5 秒 / f1800–1860）</summary>
+<ul>
+<li><strong>5.01 炫錶炫車 f1800–1824（75.0–76.0s / 24f）</strong>：中景，略廣角微畸變，機位靜止。EXT 夜店／名車前・夜。〔主〕炫耀者擺拍亮錶、倚名車；〔次〕車漆 clearcoat 反光掃過；〔微〕空洞自滿表情。光＝冷藍紫夜店光（低彩度高對比）。色＝冷藍紫 <code>#2b2f44</code>、低彩、廉價華麗感。刻意做得「冷而空」，反襯下一顆的暖。AUDIO：「They brag about the watches and the shiny car」。</li>
+<li><strong>5.02 遞鑰匙給家庭 f1824–1860（76.0–77.5s / 36f）</strong>：中景 50mm 感、微推暖。INT 新成屋客廳・日。f1824–1842〔主〕阿俊雙手把鑰匙遞給家庭；f1842–1860〔主〕家庭接過、相視而喜；〔環境〕陽光從窗灑入、紙箱待拆。表情：主角欣慰、父母眼眶濕。光＝暖陽窗光（暖金 4500K）、高 key。色＝暖琥珀陽光 <code>#e9b96a</code>。</li>
+<li><strong>剪接</strong>：5.01→5.02 用硬切做冷暖對比，這個切點要俐落、像一巴掌翻過來。AUDIO：「But we're flipping the home, raising the bar」。</li>
+<li><strong>資產</strong>：flaunt_rig · luxury_car · watch_prop · nightclub_set · jun_rig(階段2) · family_rig_A · keys_prop · new_home_set。</li>
+<li><strong>提醒</strong>：這是 PropNex 的核心價值對照——不是炫耀，是成就一個家庭。flipping the home 直接畫成「交屋」。</li>
+</ul>
+</details>
+<hr />
+<h2>② 77.5～79 秒　孩子奔向窗，家的溫度</h2>
+<p>承接上一顆的客廳。一家人緊緊抱在一起，孩子興奮地掙開大人的手，跑向客廳的落地窗，整個人貼在玻璃上往外看——看的是這個新家未來的視野。鏡頭這時候靠得很近（特寫），陽光裡有窗紗在飄、有塵埃在光束裡浮著，畫面整個是暖金色，滿滿是「家的溫度」。爸媽在後面含著淚笑，孩子在前面興奮得不得了。</p>
+<blockquote>
+<p><strong>接下去</strong>：孩子貼著窗看出去的這份「對未來的嚮往」，順勢把鏡頭帶離家庭，切到我們的兩個主角是怎麼把這樣的幸福「建造出來」的——下一顆轉到阿凱的培訓室。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（② 77.5–79 秒 / f1860–1896）</summary>
+<ul>
+<li><strong>5.03 家庭相擁・孩子奔窗 f1860–1896（77.5–79.0s / 36f）</strong>：特寫 85mm 感。〔主〕家庭相擁、孩子掙開奔向落地窗、貼窗看新家視野；〔次〕窗紗飄、塵埃在陽光中浮。表情：父母含淚笑、孩子興奮。色＝暖金、家的溫度。</li>
+<li><strong>剪接</strong>：接 5.04 轉場到阿凱建系統。AUDIO：主歌 2 持續。</li>
+<li><strong>資產</strong>：family_rig_A · new_home_set。</li>
+<li><strong>提醒</strong>：「家庭幸福」要具象、要有靈魂溫度（皮膚透光、淚光 catchlight）；這扇窗與 SEQ06／SEQ08 的「家窗母題」呼應，造型要留檔對得起來。</li>
+</ul>
+</details>
+<hr />
+<h2>③ 79～82 秒　阿凱建系統：藍色培訓塔升起</h2>
+<p>轉到一間培訓室，白天。阿凱站在白板前面（蛻變期，襯衫捲袖、站姿穩、已經是個帶人的人了），胸口的藍色火苗燒得比前面幾段更亮、更穩。學員坐在旁邊。</p>
+<p>阿凱手往上一揮，白板上的培訓流程「活」了起來——一塊塊發光的藍色積木從空中飛起來，一塊接一塊嵌合上去，搭成一座「培訓塔」的骨架。鏡頭很輕地往前推。接著他拿筆在白板上繼續寫，塔就跟著一節一節往上長；旁邊的學員抬起頭，追著那座越來越高的塔看。他臉上是那種「專注、自信、帶著一點笑」的成熟神情。</p>
+<p>中間插一顆很近的特寫：兩塊藍積木慢慢對準位置，「喀」一聲鎖死，接縫的地方亮一下——積木表面還刻著字，是 PropNex 的課程模組名稱。這顆是要告訴觀眾：「這套系統，是一塊一塊搭起來的，不是憑空變出來的。」</p>
+<p>然後鏡頭微微往上升，藍積木繼續嵌合、塔越搭越高，學員的人數也慢慢變多，整座塔的藍光越來越盛。配樂這時唱到「在辦公室謙遜，但在戰場上兇猛」。</p>
+<blockquote>
+<p><strong>接下去</strong>：唱到「在戰場上兇猛」的那一刻，順著塔的藍光，直接切到 Steve 在真正的銷售戰場上帶隊衝——從「教室裡建系統」帶到「現場去實戰」。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（③ 79–82 秒 / f1896–1968）</summary>
+<ul>
+<li><strong>5.04 阿凱培訓塔 f1896–1944（79.0–81.0s / 48f）</strong>：中景 40mm 感、微推。INT 培訓室・日。阿凱（階段2，襯衫捲袖）在白板前，培訓流程化為發光藍積木，學員在側。f1896–1920〔主〕阿凱手一揮，藍色發光積木（培訓模組）飛起、一塊塊嵌合成「培訓塔」骨架；f1920–1944〔次〕筆在白板續寫、塔漸高、學員抬頭追看；全程〔微〕阿凱呼吸、藍火穩定燃燒（較前段亮）。表情：專注自信帶笑（已成熟）。FX：藍積木 form-up + 嵌合 + emissive。光＝室內暖燈 + 藍積木自發光。色＝品牌藍 <code>#0070E0</code> 積木 + 室內暖。AUDIO：「Humble in the office」。</li>
+<li><strong>5.05 積木嵌合 insert f1944–1968（81.0–82.0s / 24f）</strong>：插入特寫 85mm 感。〔主〕兩塊藍積木對位、嵌合「喀」一聲鎖定、接縫亮一下；〔微〕積木表面刻字（課程模組名）。FX：嵌合脈衝光。色＝品牌藍高光。AUDIO：嵌合 SFX。</li>
+<li><strong>資產</strong>：kai_rig(階段2) · whiteboard · blue_block_FX · training_room · trainee_crowd。</li>
+<li><strong>提醒</strong>：阿凱＝「建系統」線；積木＝培訓模組，可標上 PropNex 真實課程名。藍積木的材質與發光參數這裡定死，後面塔還會繼續長、最後要合體成燈塔。</li>
+</ul>
+</details>
+<hr />
+<h2>④ 82～86 秒　Steve 帶隊衝現場</h2>
+<p>承接上一顆的藍塔光。鏡頭先給一下「培訓塔長高」的中景——藍積木持續嵌合、塔越搭越高、學員人數又多了一些、塔的藍光更盛了——然後配樂唱到「在戰場上兇猛」，<strong>切到 Steve 的銷售現場</strong>。</p>
+<p>場景是一個建案的銷售中心、樣品屋，白天。這顆鏡頭改用手持跟著人跑、貼著拍，節奏快、有衝勁，畫面前方不時有人群快速閃過。Steve Tong 帶著一隊人快步穿過銷售現場，一路擊掌、然後伸手指向中央那座發光的樓盤模型。整隊人氣勢很足，像一支正在衝刺的部隊；旁邊文件在動、旗幟在飄、樓盤模型發著光。Steve 的表情銳利、有衝勁、帶著勝利的笑。</p>
+<blockquote>
+<p><strong>接下去</strong>：Steve 指向樓盤、全隊衝刺的這股氣勢不要洩掉，直接帶進一顆「握手成交」的特寫——衝刺的下一拍就是成果。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（④ 82–86 秒 / f1968–2064）</summary>
+<ul>
+<li><strong>5.06 培訓塔長高 f1968–2016（82.0–84.0s / 48f）</strong>：中景 35mm 感、微升。〔主〕鏡頭微升，藍積木持續嵌合、培訓塔越搭越高，學員人數漸增；〔環境〕塔的藍光漸盛。FX：積木持續生成、塔發光。色＝品牌藍漸盛 + 暖。AUDIO：「but we're fierce in the field」（轉 Steve）。</li>
+<li><strong>5.07 Steve project 現場衝刺（穿插#3）f2016–2064（84.0–86.0s / 48f）</strong>：中景 35mm 感，手持跟拍動感、快節奏、前景人群掠過。INT project 銷售中心/show unit・日。f2016–2040〔主〕Steve 帶隊快步穿過銷售現場、擊掌、指向樓盤模型；f2040–2064〔主〕團隊衝刺氣勢；〔次〕文件／旗幟動、樓盤模型發光。表情：Steve 銳利有衝勁、勝利笑。光＝品牌藍環境 + 暖成交光。色＝鋼藍灰 Steve + 品牌藍。AUDIO：「fierce in the field」+ 現場人聲。</li>
+<li><strong>剪接</strong>：5.06 在「fierce in the field」字眼上切到 5.07。手持要有真實衝勁但不要晃到暈。</li>
+<li><strong>資產</strong>：blue_block_FX · training_room · steve_rig(風格化寫實・需簽核) · sales_gallery_set · property_model · team_crowd。</li>
+<li><strong>提醒</strong>：⚠️ Steve 肖像需簽核。這是四位老闆的穿插#3（實戰示範）；用剪影／側面為主，正式露臉留到 SEQ07。</li>
+</ul>
+</details>
+<hr />
+<h2>⑤ 86～89 秒　握手成交，再讓全隊圍成一個圈</h2>
+<p>先給一顆很近的特寫：Steve 和團隊跟客戶握手成交，那一握很有力、很實在，成交的瞬間有一道暖光閃過，雙方都在笑。配樂唱到「展現出一個團隊的力量」。這顆是要說：成交，是團隊力量結出來的果。</p>
+<p>然後鏡頭換場，回到一間開闊的辦公室，白天，<strong>換阿俊主場</strong>。這顆鏡頭是環繞著拍的。阿俊（蛻變期，穩重可靠）讓整個團隊圍成一個圈，每個人把手搭在一起，連成一條「接觸鏈」。接著，暖暖的光從每個人的掌心冒出來，一起往圓圈的正中央匯流過去。圍著的每一個人臉上都是溫暖的笑、有歸屬感；阿俊站在中央，看著大家，一臉欣慰。配樂唱到「這裡沒有孤狼，我們是最強的一群」。</p>
+<blockquote>
+<p><strong>接下去</strong>：掌心的暖光全部匯到圓心的這一刻不要停，光要繼續往中心聚——下一顆，中心就要「長出東西」來了。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑤ 86–89 秒 / f2064–2136）</summary>
+<ul>
+<li><strong>5.08 握手成交 CU f2064–2088（86.0–87.0s / 24f）</strong>：特寫 85mm 感。〔主〕Steve／team 與客戶握手成交（接觸有力）；〔次〕成交瞬間暖光一閃；〔微〕雙方笑。色＝暖成交光。AUDIO：「the power of a team is revealed」。資產：steve_rig · client_rig。</li>
+<li><strong>5.09 阿俊讓團隊圍圈 f2088–2136（87.0–89.0s / 48f）</strong>：中景 35mm 感、環繞運鏡。INT 辦公室開闊處・日。f2088–2112〔主〕阿俊（階段2）讓團隊圍成圈、手搭手（接觸鏈）；f2112–2136〔主〕暖光從每人掌心匯向圓心。表情：眾人溫暖笑、有歸屬，阿俊中央欣慰。FX：掌心暖光匯流。色＝暖琥珀 + 品牌藍環境。AUDIO：「No lone wolves here, we're a pack of the best」。</li>
+<li><strong>剪接</strong>：5.08→5.09 從「成交特寫」拉開到「團隊圍圈」，由果（成交）帶到因（團隊）。</li>
+<li><strong>資產</strong>：steve_rig · client_rig · jun_rig(階段2) · team_crowd。</li>
+<li><strong>提醒</strong>：阿俊＝「立文化」線；no lone wolves 直接畫成手搭手的圈。掌心暖光是 SSS 暖膚色 + 發光粒子的關鍵戲。</li>
+</ul>
+</details>
+<hr />
+<h2>⑥ 89～91 秒　暖光長成一棵發光大樹</h2>
+<p>緊接著上一顆。圓圈中央那團匯聚起來的掌心暖光，開始冒出一個小光芽；光芽很快往上抽長，長出樹幹、撐開樹冠——一棵發光的大樹就這樣從眾人手心的光裡長出來。這棵樹就是「團隊文化」的具象。鏡頭一邊往上升、一邊慢慢低頭往下看，最後從高高的地方俯瞰這棵發光大樹的全貌，葉子化成一點一點的光，輕輕飄落下來；圍著的人衣服頭髮被鏡頭升起帶起的風吹動。</p>
+<p>這棵暖色的「文化大樹」，是跟阿凱那座藍色「培訓塔」對位的：塔＝系統（藍）、樹＝文化（暖）。兩個主角，兩條線，一藍一暖。</p>
+<blockquote>
+<p><strong>接下去</strong>：大樹立起來、葉光飄落的這份溫暖不要收，順著飄落的光點，帶到下一顆 Yuki 在培訓室裡日夜不停地教課——文化要靠「每天教」才長得起來。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑥ 89–91 秒 / f2136–2184）</summary>
+<ul>
+<li><strong>5.10 團隊化為發光大樹 f2136–2184（89.0–91.0s / 48f）</strong>：中景轉俯角，28mm 感，升 + 俯。關鍵格：f2136 圓圈掌心光匯中心／f2152 中心冒出光芽／f2168 光芽長成樹幹樹冠／f2184 俯角全見發光大樹、葉光點落。〔主〕掌心暖光匯聚 → 中心長出一棵發光大樹（文化具象）；〔次〕葉光點點飄落、衣髮隨升鏡風動。FX：樹生長 form-up + 葉光粒子。色＝暖琥珀樹光 + 品牌藍環境 = 藍金交織。AUDIO：主歌 2 持續。</li>
+<li><strong>資產</strong>：glow_tree_FX · team_crowd。</li>
+<li><strong>提醒</strong>：與阿凱「培訓塔」嚴格對位——塔＝系統（藍）、樹＝文化（暖）。這裡正式進入「藍金交織」色彩，承接 SEQ04 副歌的藍金躍遷。</li>
+</ul>
+</details>
+<hr />
+<h2>⑦ 91～94.5 秒　Yuki 教課，日夜不停，新人眼裡有光</h2>
+<p>切到培訓室。這一顆<strong>從頭到尾不剪、一鏡拍到底</strong>，鏡頭緩緩地、平穩地穿過整間教室，一邊穿、窗外的光一邊快轉一樣從白天掃到夜晚再掃回白天——時間在飛快流動，但人一直在教、一直在學。</p>
+<p>前半段，Yuki Wan 在為一群新人上課，一邊比劃一邊講解；新人低頭抄筆記、抬頭點頭。Yuki 的神情親和、耐心、眼神溫暖，是那種會鼓勵人的老師。後半段鏡頭繼續往裡穿，窗外的光影白天→夜晚→白天地飛快流轉，後面遠處那座藍色培訓塔和暖色大樹都還在繼續長。</p>
+<p>然後切一顆新人的近特寫：一個新人專注地抄筆記，抬起眼，眼睛裡有光——是被培育、被點燃的那種光。筆在動、眨了一下眼，胸口悄悄亮起一點微光（藍色的學習之火，剛剛點起來）。配樂唱到「每天教育，我們全部吸收進去」。</p>
+<blockquote>
+<p><strong>接下去</strong>：新人胸口剛點起的那點微光，正是「下一代的種子」——這顆抬眼的光，要鉤住後面整段的時間流轉，也鉤住 SEQ06 的傳承。先順著它，帶到塔和樹一起快轉長大的下一顆。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑦ 91–94.5 秒 / f2184–2268）</summary>
+<ul>
+<li><strong>5.11 Yuki 授課・日夜流轉（穿插#4 · oner）f2184–2232（91.0–93.0s / 48f）</strong>：中景 40mm 感，<strong>一鏡到底</strong>緩慢推軌穿過教室，光影隨縮時掃過（time-lapse lighting）。INT 培訓室・日→夜→日（縮時）。f2184–2208〔主〕Yuki 為新人上課、比劃講解，新人抄筆記點頭；f2208–2232〔環境〕窗外光影日→夜→日流轉、後景培訓塔與大樹持續生長。表情：Yuki 親和耐心、鼓勵、眼神溫暖。光＝暖白金 Yuki 調 + 窗外流轉冷暖光交替。色＝暖白金 + 冷暖流轉。AUDIO：「Education daily, yeah we soak it in」。</li>
+<li><strong>5.12 新人抄筆記・眼裡有光 CU f2232–2268（93.0–94.5s / 36f）</strong>：特寫 85mm 感。〔主〕新人專注抄筆記、抬眼、眼裡有光（被培育）；〔微〕筆動、眨眼、胸口微光亮起。表情：專注、被點燃的求知，catchlight 暖。色＝暖 + 一抹藍火（學習）。AUDIO：「soak it in」。</li>
+<li><strong>資產</strong>：yuki_rig(風格化寫實・需簽核) · training_room · newbie_crowd · day_night_lighting · newbie_rig_B。</li>
+<li><strong>提醒</strong>：⚠️ Yuki 肖像需簽核，穿插#4（文化與培育），剪影／側面為主。oner 穿越縮時是本鏡技術重點。新人胸口微光＝下一代的種子，直接鉤 SEQ06 傳承。</li>
+</ul>
+</details>
+<hr />
+<h2>⑧ 94.5～98.5 秒　塔和樹一起長高，合體成一座燈塔</h2>
+<p>鏡頭拉成一個大遠景，同一個空間用快轉的方式繼續演：阿凱那座藍色培訓塔越搭越高、阿俊那棵暖色大樹越長越大，人數成倍地增加，窗外白天黑夜不停地飛快流轉。系統和文化，兩條線並肩壯大——這就是公司成長的引擎。配樂唱到「當整個團隊一起前進」。</p>
+<p>然後是這一段的關鍵變身：鏡頭微微仰著看，藍塔和暖樹開始互相靠攏、交纏，最後<strong>合體成一座燈塔</strong>——藍色的塔當骨架、暖色的樹冠包在外面，藍金合一。合體完成的瞬間，燈塔頂端的那盞燈開始醞釀、準備點亮。配樂唱到「那就是保證的勝利」。</p>
+<p>這座燈塔，就是阿凱（系統）和阿俊（文化）兩條線合而為一的象徵物。</p>
+<blockquote>
+<p><strong>接下去</strong>：塔頂那盞燈醞釀好的能量不要停，下一顆它就要「大亮」、第一次把光射向全城。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑧ 94.5–98.5 秒 / f2268–2364）</summary>
+<ul>
+<li><strong>5.13 塔與樹長高（縮時）f2268–2316（94.5–96.5s / 48f）</strong>：大全景 35mm 感、time-lapse。〔主〕同空間縮時：培訓塔（藍）越搭越高、團隊大樹（暖）越長越大，人數倍增；〔環境〕日夜流轉。FX：塔／樹持續生長、縮時光影。色＝藍金交織漸盛。AUDIO：「When the whole team moves」。</li>
+<li><strong>5.14 塔+樹合體成燈塔 f2316–2364（96.5–98.5s / 48f）</strong>：大全景 28mm 感、微仰。關鍵格：f2316 塔與樹相鄰／f2332 兩者交纏靠攏／f2348 合體成「燈塔」結構（藍骨架+暖樹冠）／f2364 塔頂燈點亮。〔主〕培訓塔與團隊大樹交纏合體成一座燈塔（系統×文化合一）；〔環境〕塔頂燈醞釀。FX：合體 form-up、塔頂燈。色＝藍金燈塔。AUDIO：「that's a guaranteed win」。</li>
+<li><strong>資產</strong>：blue_block_FX · glow_tree_FX · lighthouse_FX(塔+樹合體)。</li>
+<li><strong>提醒</strong>：燈塔＝阿凱阿俊兩條線（系統+文化）合一的象徵物。藍金燈海的調性從這裡定錨，為 SEQ07 全馬燈海打底。</li>
+</ul>
+</details>
+<hr />
+<h2>⑨ 98.5～106 秒　燈塔光束掃城、掃過年輕的臉，柔下來</h2>
+<p>承接塔頂亮起的燈。燈塔頂端的燈這時候大放光明，第一次把一道光束射向整座城，開始旋轉掃描。鏡頭緩緩往上升。光束掃到哪裡，城裡就有零星的窗戶一扇扇被點亮——這是在預示後面 SEQ07 的萬家燈海。整個畫面是藍金的燈塔光，配上深藍的夜城。配樂這時是主歌 2 的收尾。</p>
+<p>接著鏡頭跟著燈塔的光束往下掃，掃過一張又一張年輕夥伴仰望的臉——每一張臉被光掃過就亮起來，眼裡都有光（這是新生代的群像）。光束最後停在阿凱、阿俊和一群新生代之間，把他們框在一起（這是在為 SEQ06 的傳承定位置）。然後節奏慢慢收住，燈光柔下來，畫面進入橋段前那個屏住呼吸的安靜。能量從「建設的踏實」緩緩降到「傳承的柔軟」。</p>
+<blockquote>
+<p><strong>接下一段</strong>：燈塔的光束柔化、停在主角和新生代之間的這一刻，直接帶進第六環節《家・傳承》——阿俊會蹲下來，把一束暖光別在新人的胸口，把這束光傳下去。光束柔化轉成慢動作的家庭，接得天衣無縫。這束被別上的光，正是這一段新人胸口剛點起的那點微光長大來的。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑨ 98.5–106 秒 / f2364–2544）</summary>
+<ul>
+<li><strong>5.15 燈塔光束掃城 f2364–2436（98.5–101.5s / 72f）</strong>：大全景 24mm 感、緩升。f2364–2400〔主〕燈塔頂燈大亮、光束第一次射向全城、旋掃；f2400–2436〔環境〕光束掃過處城市零星窗被點亮（預示燈海）。FX：旋轉光束（體積）+ 窗點亮連鎖 + 雲微動。色＝藍金燈塔光 + navy 夜城。AUDIO：主歌 2 收尾。</li>
+<li><strong>5.16 光束掃過年輕的臉（轉場）f2436–2544（101.5–106.0s / 108f）</strong>：大全景 35mm 感，crane 跟光。f2436–2484〔主〕鏡頭跟燈塔光束掃下、掃過無數張年輕 agent 仰望的臉；f2484–2520〔主〕光束停在阿凱阿俊與一群新生代之間（為 SEQ06 傳承定位）；f2520–2544〔環境〕節奏收住、進入 bridge 的屏息、燈光柔下來。表情：年輕臉龐被光點亮、眼裡有光（群像）。色＝藍金光束 + 漸柔暖。</li>
+<li><strong>★轉場到 SEQ06</strong>：AUDIO 主歌 2 尾 → bridge 前的留白；剪接做「光束柔化 → 慢動作家庭」。</li>
+<li><strong>資產</strong>：lighthouse_FX · city_skyline · youth_crowd · kai_rig · jun_rig · new_gen_rigs。</li>
+<li><strong>提醒</strong>：光束＝公司影響力外擴，為 SEQ07 全馬燈海打底；「複製給下一代」的鋪陳；能量由建設的踏實降到 bridge 的柔軟。</li>
+</ul>
+</details>
+<hr />
+<h2>給 CG 的重點提醒（白話）</h2>
+<ol>
+<li><strong>這九小節是連著的一場戲，不是九個獨立畫面</strong>。盡量用「動作沒做完就帶到下一鏡」的方式接（鑰匙剛交出去就帶到孩子奔窗、掌心光剛匯到中心就長出大樹、塔頂燈剛醞釀好就大亮掃城），整段要像一口氣呼到底。</li>
+<li><strong>開頭的冷暖對照是整段的定調</strong>：炫錶炫車「冷而空」，交屋給家庭「暖而實」，這個硬切要俐落，PropNex 的價值觀就立在這一刀上。</li>
+<li><strong>兩條線嚴格對位</strong>：阿凱＝藍色培訓塔（系統），阿俊＝暖色大樹（文化）；最後兩者合體成燈塔（藍骨架+暖樹冠），是這一段的視覺結論。</li>
+<li><strong>顏色走「藍金交織」</strong>：承接上一段副歌的藍金躍遷，這段持續把藍與暖金交織在一起，為 SEQ07 全馬燈海的藍金燈海定錨。</li>
+<li><strong>四位老闆只拍剪影／側面</strong>（Steve、Yuki 這段穿插），身形站位要對得上本人；正式露臉留到 SEQ07。要拿到肖像授權與簽核。</li>
+<li><strong>新人胸口剛點起的那點藍色微光</strong>，是下一代的種子，要接到 SEQ06 阿俊把暖光別在新人胸口的傳承。</li>
+<li><strong>燈塔與光束</strong>的造型、藍金光色要留檔，SEQ07 的燈海與穿雲爆亮會直接延用。</li>
+</ol>
+<hr />
+<h2>這一段的時間表（一眼看完）</h2>
+<table>
+<thead>
+<tr>
+<th>秒數</th>
+<th>畫面</th>
+<th>一句話</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>75–77.5</td>
+<td>炫錶炫車（冷）硬切 交屋給家庭（暖）</td>
+<td>不炫耀，而是成就一個家</td>
+</tr>
+<tr>
+<td>77.5–79</td>
+<td>孩子奔向窗、家庭含淚相擁</td>
+<td>家的溫度</td>
+</tr>
+<tr>
+<td>79–82</td>
+<td>阿凱手一揮，藍積木搭成培訓塔</td>
+<td>阿凱建系統（藍塔）</td>
+</tr>
+<tr>
+<td>82–86</td>
+<td>塔長高 → Steve 帶隊衝銷售現場</td>
+<td>在戰場上兇猛</td>
+</tr>
+<tr>
+<td>86–89</td>
+<td>握手成交 → 阿俊讓全隊手搭手圍圈</td>
+<td>沒有孤狼，是一群</td>
+</tr>
+<tr>
+<td>89–91</td>
+<td>掌心暖光匯成一棵發光大樹</td>
+<td>阿俊立文化（暖樹）</td>
+</tr>
+<tr>
+<td>91–94.5</td>
+<td>Yuki 日夜不停教課、新人眼裡有光</td>
+<td>每天教育，全部吸收</td>
+</tr>
+<tr>
+<td>94.5–98.5</td>
+<td>塔與樹一起長高、合體成燈塔</td>
+<td>系統×文化合一</td>
+</tr>
+<tr>
+<td>98.5–106</td>
+<td>燈塔光束掃城、掃過年輕的臉 → 接第六段</td>
+<td>把光掃向下一代</td>
+</tr>
+</tbody>
+</table></article>
+</section>
+
+<section id="seq06" class="seq">
+  <div class="seq-tag">第 6 環節 · Bridge · 106–117s</div>
+  <div class="board"><svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第六環節《家·傳承》六格分鏡示意圖</title>
+<desc>106 到 117 秒：新居開燈團聚、孩子撲懷、阿俊別暖光、阿凱遞藍火、年輕人被點亮、燈火接力擴散往上拉。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第六環節《家·傳承》· 六格分鏡</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">事業的成果落回家裡，把光一個傳一個</text>
+
+<!-- 格1：新居開燈、暖光漫開、一家人團聚 -->
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 客廳暖光從窗灑入 -->
+<circle cx="300" cy="100" r="120" fill="url(#amber)" opacity="0.9"/>
+<!-- 窗框 -->
+<g fill="none" stroke="#E9A23B" stroke-width="3" opacity="0.6"><rect x="250" y="36" width="110" height="120"/><path d="M305 36 v120 M250 96 h110"/></g>
+<!-- 牆上開關＋父親的手 -->
+<rect x="40" y="92" width="12" height="20" rx="2" fill="#FFF4D6"/>
+<path d="M70 110 q-26 4 -28 18" stroke="#566370" stroke-width="6" fill="none" stroke-linecap="round"/>
+<!-- 一家人靠攏剪影 -->
+<g fill="#040a12">
+<path d="M120 200 q0 -52 22 -52 q22 0 22 52 z"/><circle cx="142" cy="138" r="13"/>
+<path d="M168 200 q0 -44 18 -44 q18 0 18 44 z"/><circle cx="186" cy="146" r="11"/>
+<path d="M206 200 q0 -28 12 -28 q12 0 12 28 z"/><circle cx="218" cy="166" r="8"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭推近暖窗 · 燈一亮、一家人靠攏</text>
+</g>
+<text x="40" y="360" fill="#00AEEF" font-size="16" font-weight="700">① 106–108s　新居開燈、暖光漫開、一家人團聚</text>
+
+<!-- 格2：孩子撲進父母懷裡 -->
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<circle cx="210" cy="118" r="118" fill="url(#amber)" opacity="0.75"/>
+<!-- 父母張臂 -->
+<g fill="#06121f">
+<path d="M120 210 q0 -64 26 -64 q26 0 26 64 z"/><circle cx="146" cy="132" r="16"/>
+<path d="M260 210 q0 -64 26 -64 q26 0 26 64 z"/><circle cx="286" cy="132" r="16"/>
+</g>
+<!-- 張開的手臂 -->
+<g stroke="#06121f" stroke-width="9" stroke-linecap="round" fill="none"><path d="M170 162 q24 -2 38 14"/><path d="M262 162 q-24 -2 -38 14"/></g>
+<!-- 孩子撲進中間、頭髮飄 -->
+<g transform="translate(216,176)">
+<path d="M-14 34 q0 -34 14 -34 q14 0 14 34 z" fill="#0a1a2b"/><circle cx="0" cy="-12" r="11" fill="#0a1a2b"/>
+<g stroke="#FFF4D6" stroke-width="2" opacity="0.5"><path d="M-8 -18 l-14 -6"/><path d="M8 -18 l14 -6"/></g>
+</g>
+<circle cx="216" cy="160" r="22" fill="url(#amber)" opacity="0.9"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">慢動作定格放大 · 把幸福推到最滿</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 108–109.5s　孩子撲進父母懷裡</text>
+
+<!-- 格3：★阿俊蹲下，把暖光別在新人胸口 -->
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="#0e1622"/>
+<circle cx="210" cy="120" r="80" fill="url(#amber)" opacity="0.55"/>
+<!-- 阿俊蹲身（左） -->
+<g fill="#1b2f44">
+<path d="M70 210 q-4 -46 26 -50 q24 -3 28 24 q4 26 -8 26 z"/><circle cx="96" cy="120" r="16"/>
+</g>
+<!-- 新人（右、站立年輕身形） -->
+<g fill="#243a52"><path d="M300 210 q0 -60 24 -60 q24 0 24 60 z"/><circle cx="324" cy="132" r="15"/></g>
+<!-- 一束暖光別到新人胸口 -->
+<g stroke="#E9A23B" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.85"><path d="M124 138 q90 -8 178 26"/></g>
+<circle cx="320" cy="160" r="20" fill="url(#amber)"/><circle cx="320" cy="160" r="7" fill="#FFF4D6"/>
+<!-- 新人胸口一滴淚 -->
+<path d="M312 150 q-2 8 0 12 q4 -2 2 -12" fill="#9fd4ff" opacity="0.7"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">近特寫、極輕推近 · 別光那刻卡點 ★</text>
+</g>
+<text x="40" y="648" fill="#E9A23B" font-size="16" font-weight="700">③ ★109.5–112s　阿俊把暖光別在新人胸口</text>
+
+<!-- 格4：★阿凱把藍火遞給年輕接班人 -->
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<circle cx="210" cy="120" r="80" fill="url(#spark)" opacity="0.55"/>
+<!-- 阿凱（左、托藍火） -->
+<g fill="#0a1a2b"><path d="M80 210 q0 -58 24 -58 q24 0 24 58 z"/><circle cx="104" cy="134" r="15"/></g>
+<g stroke="#0a1a2b" stroke-width="9" stroke-linecap="round" fill="none"><path d="M124 150 q34 -6 62 6"/></g>
+<!-- 年輕接班人（右、雙手承接） -->
+<g fill="#12283f"><path d="M300 210 q0 -60 24 -60 q24 0 24 60 z"/><circle cx="324" cy="130" r="15"/></g>
+<g stroke="#12283f" stroke-width="9" stroke-linecap="round" fill="none"><path d="M300 152 q-30 -6 -56 4"/></g>
+<!-- 一簇藍火被遞出 -->
+<g transform="translate(212,150)">
+<path d="M0 14 q-14 -10 -8 -26 q4 10 10 8 q-6 -14 4 -22 q-2 14 8 18 q10 6 6 22 q-2 8 -10 12 z" fill="#00AEEF"/>
+<path d="M0 10 q-7 -6 -4 -15 q3 6 6 4 q-3 -8 3 -12 q0 8 6 10 q5 4 2 12 z" fill="#FFF4D6"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">近特寫、極輕推近 · 交火那刻卡點 ★</text>
+</g>
+<text x="500" y="648" fill="#E9A23B" font-size="16" font-weight="700">④ ★113.5–115.5s　阿凱把藍火遞給接班人</text>
+
+<!-- 格5：年輕人被點亮、挺直腰桿 -->
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<circle cx="210" cy="116" r="70" fill="url(#spark)" opacity="0.6"/>
+<!-- 挺直站立的年輕人 -->
+<g fill="#0a1a2b">
+<path d="M186 210 l0 -70 q0 -10 24 -10 q24 0 24 10 l0 70 z"/><circle cx="210" cy="118" r="17"/>
+</g>
+<!-- 胸口穩定燃燒的藍火 -->
+<g transform="translate(210,150)">
+<path d="M0 16 q-15 -11 -9 -28 q5 11 11 9 q-7 -15 4 -24 q-2 15 9 19 q11 7 6 24 q-3 9 -11 13 z" fill="#00AEEF"/>
+<path d="M0 11 q-8 -6 -5 -16 q3 7 6 4 q-4 -8 3 -13 q-1 8 6 11 q6 4 3 13 z" fill="#FFF4D6"/>
+</g>
+<!-- 微推箭頭示意 -->
+<g stroke="#00AEEF" stroke-width="2" opacity="0.5" fill="none"><path d="M40 120 l16 0 M40 120 l-6 -5 M40 120 l-6 5" transform="translate(-6,0)"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">微推 · 被點亮、挺直腰桿、目光向前</text>
+</g>
+<text x="40" y="936" fill="#00AEEF" font-size="16" font-weight="700">⑤ 115.5–116.5s　年輕人被點亮、挺直腰桿</text>
+
+<!-- 格6：一傳二二傳四，燈火接力擴散、鏡頭往上拉 -->
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<!-- 城市底 -->
+<g fill="#040a12"><rect x="0" y="180" width="40" height="56"/><rect x="44" y="160" width="26" height="76"/><rect x="74" y="190" width="30" height="46"/><rect x="300" y="170" width="34" height="66"/><rect x="338" y="150" width="24" height="86"/><rect x="366" y="186" width="54" height="50"/></g>
+<!-- 燈火接力：1→2→4 幾何擴散 -->
+<g stroke="#00AEEF" stroke-width="2" opacity="0.55" fill="none">
+<path d="M210 200 L150 150 M210 200 L270 150 M150 150 L110 110 M150 150 L188 110 M270 150 L232 110 M270 150 L312 110"/>
+</g>
+<circle cx="210" cy="200" r="11" fill="url(#amber)"/>
+<g><circle cx="150" cy="150" r="8" fill="url(#amber)"/><circle cx="270" cy="150" r="8" fill="url(#amber)"/></g>
+<g><circle cx="110" cy="110" r="6" fill="url(#spark)"/><circle cx="188" cy="110" r="6" fill="url(#spark)"/><circle cx="232" cy="110" r="6" fill="url(#spark)"/><circle cx="312" cy="110" r="6" fill="url(#spark)"/></g>
+<!-- 往上拉箭頭 -->
+<g stroke="#FFF4D6" stroke-width="3" opacity="0.7" fill="none"><path d="M210 70 l0 -34 M210 36 l-9 12 M210 36 l9 12"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">往上拉、吸氣衝向燈海 · 接第七段</text>
+</g>
+<text x="500" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑥ 116.5–117s　燈火一傳二、二傳四、往上拉</text>
+
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">情緒走向（一口氣輕輕呼到底，不要切斷）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="15">成果落回家 → 一家團聚、孩子撲懷 → 阿俊別暖光、新人破涕為笑 → 阿凱遞藍火、年輕人被點亮 → 燈火接力擴散、上拉蓄力衝向燈海</text>
+</svg>
+</div>
+  <article class="script"><h1>第六環節《家·傳承》— 導演講戲稿（白話版）</h1>
+<blockquote>
+<p><strong>橋段 ｜ 106 秒～117 秒 ｜ 配樂 Bridge（橋段）</strong>
+這一段是整支片最柔軟的地方。前面一路衝、一路亮，到這裡音樂收住、節奏慢下來，像大家一起喘一口氣。畫面要慢、要暖、要近，每個人臉上的情緒看得清清楚楚。這是阿俊的主場，也是「把光傳下去」的一段。
+讀法：照秒數往下看就好，像在腦中放一遍這段影片。白話正文給所有人看；每段末尾摺起來的「CG 技術細節」給做動畫的人照著做。</p>
+</blockquote>
+<p><strong>這一段的情緒走向</strong>：事業的成果，落回家裡 → 一家人在新居團聚、孩子撲進懷裡 → 阿俊蹲下來，把一束暖光別在新人胸口 → 新人哭著笑了 → 阿凱把一簇藍火遞給年輕的接班人 → 年輕人挺直腰桿、被點亮 → 一傳二、二傳四，燈火接力擴散開來 → 鏡頭一口氣往上拉，蓄滿力，準備衝向最後的大段落。</p>
+<p><strong>一句話</strong>：把這束光，傳給下一代——而它真正的歸宿，是家。</p>
+<hr />
+<h2>① 106～108 秒　新居開燈，一家人團聚</h2>
+<p>這一段一開頭，要從上一段的結尾接過來——第五段最後是一束被柔化的光，光散開、化成這個畫面：一間溫馨的新居客廳，傍晚時分。</p>
+<p>畫面裡，一位父親伸手按下牆上的電燈開關。「啪」一聲，暖橘色的家燈亮起來，光像水一樣慢慢漫滿整個客廳。窗邊的紗簾被晚風輕輕吹著飄起來，空氣裡的小灰塵在這片暖光裡慢慢浮游，連衣角都是慢動作在晃。母親站在一旁，眼眶含著淚、笑著看這一切。</p>
+<p>整段都用慢動作放，慢到你看得見每一個幸福的細節。鏡頭很輕地浮動著，像有人捧著攝影機屏住呼吸在看這一家人。燈一亮，一家人轉過身、互相對望，慢慢靠攏在一起。</p>
+<blockquote>
+<p><strong>接下去</strong>：一家人靠攏的這個動作別停，孩子的身影已經從畫面邊上衝出來了——直接帶進下一顆「孩子撲進懷裡」。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（① 106–108 秒 / f2544–2592）</summary>
+<ul>
+<li><strong>鏡頭</strong>：室內溫馨新居客廳・傍晚。特寫慢慢拉成中景（約 50mm，淺景深 T1.8）。輕浮動手持感，暖光從側後方逆射，把家人描成發光輪廓。全段慢動作（以 60fps 算圖再 retime 放慢）。</li>
+<li><strong>時間節點</strong>：f2544 父親手按開關；f2560 燈亮、暖光漫開；f2576 家人轉身相望；f2592 一家人靠攏。</li>
+<li><strong>動作分層</strong>：f2544–2560〔主〕父親開燈、暖光漫滿客廳；f2560–2592〔次〕窗紗飄動、塵埃在暖光中浮游、衣擺慢動，〔微〕母親含淚而笑。</li>
+<li><strong>燈光</strong>：家燈暖橘 2700K ＋窗外傍晚餘暉；整體高 key 柔光，不要硬陰影。</li>
+<li><strong>顏色</strong>：暖琥珀 <code>#E9A23B</code> ＋家窗橘；這是全片最暖的一段。</li>
+<li><strong>特效</strong>：塵埃浮游、窗紗布料模擬。</li>
+<li><strong>音樂</strong>：對到歌詞「it's a life we reclaim」；音樂收住、刻意留白。</li>
+<li><strong>接法</strong>：承上一段（SEQ05）的光束柔化接入；本顆接 ②。</li>
+<li><strong>資產</strong>：family_rig_B · home_set · curtain_sim · dust_FX。</li>
+<li><strong>提醒</strong>：呼應歌詞「a family foundation that's out of the frame」——事業成果真正的落點是「家」。塵埃與紗簾的慢動作是這段溫度感的關鍵，別省。</li>
+</ul>
+</details>
+<hr />
+<h2>② 108～109.5 秒　孩子撲進父母懷裡</h2>
+<p>承著上一顆，孩子從畫面邊上跑出來，朝著父母張開的手臂直直奔過去，整個撲進懷裡。一樣是慢動作——你看得見孩子的頭髮、衣服在空中飄、看得見那種藏不住的、純粹的笑。暖光把這一家人整個包起來。</p>
+<p>這顆很短，就是把上一顆的「團聚」再推一把，用慢動作把「幸福」這件事放到最大、放成一個有儀式感的瞬間。</p>
+<blockquote>
+<p><strong>接下去</strong>：孩子撲進懷裡、笑容綻開的那一下，直接切到阿俊——從「家庭的幸福」切到「把這份幸福傳下去」，情緒是連著的。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（② 108–109.5 秒 / f2592–2628）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景（約 65mm，T2.0）。全段慢動作。</li>
+<li><strong>動作</strong>：孩子奔向父母張開的手臂、撲入懷中；〔次〕頭髮與衣服飄動、慢動作的笑；〔環境〕暖光包覆全家。</li>
+<li><strong>臉部</strong>：純粹的喜悅。</li>
+<li><strong>顏色</strong>：暖琥珀。</li>
+<li><strong>音樂</strong>：Bridge 鋪底。</li>
+<li><strong>接法</strong>：本顆接 ③（切到阿俊傳承）。</li>
+<li><strong>資產</strong>：family_rig_B · hair_cloth_sim。</li>
+<li><strong>提醒</strong>：慢動作的用意是放大「幸福」的儀式感，動作別做太快。</li>
+</ul>
+</details>
+<hr />
+<h2>③ 109.5～112 秒　阿俊把一束暖光，別在新人胸口 ★</h2>
+<p>這是阿俊的核心鏡頭，也是整段的心臟。</p>
+<p>場景換到一個暖光下的角落，像頒證書、又像私下談心的地方。阿俊——這時候是成熟的大哥模樣、合身的 PropNex 品牌服、氣場沉穩——蹲下身來，雙手捧著一束琥珀色的暖光，面對著一位新人。</p>
+<p>接著他很輕、很慎重地把這束暖光別按在新人的胸口。光一碰到新人，像是被「認領」了一樣，「感應」到了，慢慢漲亮起來。新人低下頭，看著自己胸口這束剛剛被點亮的光，一滴眼淚滑了下來。</p>
+<p>阿俊的表情，是那種兄長、甚至像父親一樣的溫定；新人的表情，是破涕為笑、眼眶裡含著光。整顆都是慢動作，鏡頭非常非常輕地往前靠近一點點，把這份鄭重推到觀眾面前。</p>
+<blockquote>
+<p><strong>接下去</strong>：別光的動作做完、新人低頭含淚的這一下，直接帶進下一顆新人抬頭的反應——同一個人、同一份情緒，繼續往下走，不切斷。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（③ 109.5–112 秒 / f2628–2688）</summary>
+<ul>
+<li><strong>鏡頭</strong>：室內頒證／談心角落・暖光。特寫（約 85mm，T1.8），慢動作＋極輕微推近。</li>
+<li><strong>時間節點</strong>：f2628 阿俊雙手捧一束琥珀暖光；f2648 輕輕別按在新人胸口；f2668 光感應入體、漲亮；f2688 新人低頭看光。</li>
+<li><strong>動作分層</strong>：f2628–2648〔主〕阿俊（階段3，成熟大哥）雙手捧暖光、蹲身對新人；f2648–2668〔主〕把暖光輕別在新人胸口、光感應而漲亮；f2668–2688〔次〕新人低頭看胸口的光、淚滑落（淚水模擬）。</li>
+<li><strong>臉部</strong>：阿俊溫定如父兄；新人破涕為笑、眼眶含光。</li>
+<li><strong>燈光</strong>：暖琥珀為主光，新人的臉被胸口那束光由下往上提亮。</li>
+<li><strong>顏色</strong>：暖琥珀主導；阿俊的暖光此刻接近全片最強。</li>
+<li><strong>特效</strong>：暖光交接的發光材質 ＋淚膜／淚滑落。</li>
+<li><strong>音樂</strong>：★歌詞「the kinder the soul」要對到別光那一瞬間（f2648）。</li>
+<li><strong>接法</strong>：本顆接 ④ 新人反應。</li>
+<li><strong>資產</strong>：jun_rig（階段3）· new_gen_rig_A · amber_light_FX · tear_FX。</li>
+<li><strong>提醒</strong>：這是阿俊傳承的核心——「越強越柔軟」。和第②段、第③段「被接住」的母題在這裡收束。別光瞬間的卡點是這顆的命脈，務必對準。</li>
+</ul>
+</details>
+<hr />
+<h2>④ 112～113.5 秒　新人破涕為笑</h2>
+<p>緊接著，新人抬起頭來，淚中帶笑，用力地點了點頭——這個點頭，是「我接下這份責任了」的意思。睫毛上還掛著淚、鼻頭紅紅的，胸口那束暖光已經穩穩地燃著。</p>
+<p>這是整段情緒最柔的一個點。表情要極度克制，不要演過頭——就是一個含著淚、卻笑得很真的年輕人，用一個點頭把承諾說完。</p>
+<blockquote>
+<p><strong>接下去</strong>：新人點頭、接下責任的這一下，切到阿凱那一邊——同樣是「傳承」，換一種光、換一個傳法。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（④ 112–113.5 秒 / f2688–2724）</summary>
+<ul>
+<li><strong>鏡頭</strong>：特寫（約 100mm，T1.8），慢動作。</li>
+<li><strong>動作</strong>：新人抬頭、淚中帶笑、用力點頭（接下責任）；〔微〕睫毛掛淚、鼻頭紅、胸口暖光穩定燃燒。</li>
+<li><strong>臉部</strong>：杜鄉式真笑（連眼睛都在笑）＋淚；眼裡的反光點是暖色。</li>
+<li><strong>顏色</strong>：暖琥珀。</li>
+<li><strong>音樂</strong>：Bridge 鋪底。</li>
+<li><strong>接法</strong>：本顆接 ⑤（切阿凱傳承）。</li>
+<li><strong>資產</strong>：new_gen_rig_A · tear_FX。</li>
+<li><strong>提醒</strong>：情感最柔的一點，微表情要極克制，寧可少、不要過。</li>
+</ul>
+</details>
+<hr />
+<h2>⑤ 113.5～115.5 秒　阿凱把一簇藍火，遞給年輕的接班人 ★</h2>
+<p>換到阿凱這一邊，和阿俊的暖光剛好相互呼應、一冷一暖。</p>
+<p>阿凱——這時候也是沉穩的帶隊大哥模樣——手心托著一簇藍色的火，遞了出去。對面一位年輕的接班人用雙手把這簇藍火接住。藍火一進到他的胸口，就漲亮起來，那年輕人也跟著挺直了腰、站了起來。</p>
+<p>阿凱的表情，是欣慰、是把事情交給對的人的那種信任；年輕人的眼神，被這簇火點燃了，變得很堅定。一樣是慢動作，鏡頭極輕地往前靠近一點點。</p>
+<p>阿俊傳的是「溫暖／把人接住」，阿凱傳的是「精進／把做事的方法一代代複製下去」——兩種光，在這一段都開始「分給別人」了。</p>
+<blockquote>
+<p><strong>接下去</strong>：年輕人挺直站起、被藍火點亮的這個動作別停，直接帶進下一顆「年輕人被點亮」的近景，繼續往上推。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑤ 113.5–115.5 秒 / f2724–2772）</summary>
+<ul>
+<li><strong>鏡頭</strong>：特寫（約 85mm，T1.8），慢動作＋極輕微推近。</li>
+<li><strong>時間節點</strong>：f2724 阿凱手托一簇藍火；f2740 年輕 leader 雙手承接；f2756 藍火入胸口、漲亮；f2772 年輕人挺直。</li>
+<li><strong>動作分層</strong>：f2724–2740〔主〕阿凱（階段3，沉穩）手托藍火遞出；f2740–2772〔主〕年輕 leader 雙手承接、藍火入胸口漲亮、對方挺直站起。</li>
+<li><strong>臉部</strong>：阿凱欣慰信任；年輕人眼神被點燃、堅定。</li>
+<li><strong>燈光</strong>：藍火為主光、臉被藍光提亮、眼裡反光點是藍色。</li>
+<li><strong>顏色</strong>：藍火為主；阿凱的藍火此刻接近全片最強。</li>
+<li><strong>特效</strong>：藍火交接的發光材質。</li>
+<li><strong>音樂</strong>：★歌詞「keeping the team as our only goal」要對到交火那一瞬間（f2740）。</li>
+<li><strong>接法</strong>：本顆接 ⑥。</li>
+<li><strong>資產</strong>：kai_rig（階段3）· new_gen_rig_B · blue_fire_FX。</li>
+<li><strong>提醒</strong>：阿凱傳承的核心是「系統／精進的複製」，與 ③ 阿俊的暖光對位。兩種光都開始分給別人了。</li>
+</ul>
+</details>
+<hr />
+<h2>⑥ 115.5～116.5 秒　年輕人被點亮</h2>
+<p>年輕的接班人站得筆直，胸口的藍火穩穩地燒著，抬起頭，目光堅定地望向前方。這顆很短，但它是一個轉折——慢動作從這裡開始慢慢回到正常速度，像是替接下來的最後高潮段落重新點火、把能量收回來、準備再次起跑。</p>
+<blockquote>
+<p><strong>接下去</strong>：速度一回正常、年輕人目光望向前方的這一下，能量已經在往上堆了——直接帶進最後一顆「燈火擴散」，把整段的氣一口氣推到頂。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑥ 115.5–116.5 秒 / f2772–2796）</summary>
+<ul>
+<li><strong>鏡頭</strong>：特寫（約 85mm，T2.0）。慢動作逐漸回到正常速度（retime ramp，為 build 加速）。</li>
+<li><strong>動作</strong>：年輕 leader 挺直、胸口藍火穩定燃燒、抬頭目光堅定向前；〔環境〕此處速度由慢動作漸漸 ramp 回正常。</li>
+<li><strong>臉部</strong>：接棒者的決心。</li>
+<li><strong>顏色</strong>：藍火。</li>
+<li><strong>音樂</strong>：Bridge 末段，鼓點開始堆疊。</li>
+<li><strong>接法</strong>：本顆接 ⑦。</li>
+<li><strong>資產</strong>：new_gen_rig_B · blue_fire_FX。</li>
+<li><strong>提醒</strong>：速度的 ramp（慢動作→正常）就是 bridge 通往 chorus 的「能量重新點火」，這個提速感要做出來。</li>
+</ul>
+</details>
+<hr />
+<h2>⑦ 116.5～117 秒　一傳二、二傳四，燈火擴散（蓄力）</h2>
+<p>最後這短短半秒，是整段的吸氣加速。</p>
+<p>藍金色的燈火開始接力——一個傳給兩個、兩個傳給四個，像火花一樣幾何級數地擴散開來。人群開始歡騰，燈火爆量。鏡頭也跟著加速，一口氣往上拉高、拉成大遠景，把這片越來越亮的燈火盡收眼底。鼓點堆疊到頂——整段就在這裡屏住呼吸，等著下一幀爆開。</p>
+<blockquote>
+<p><strong>接下一段</strong>：這短短半秒就是高潮段落前的深吸一口氣。鏡頭往上拉、燈火爆量到最滿的下一刻（剛好落在 1 分 57 秒），就是全片第二個、也是最強的卡點——畫面「穿雲」、全馬萬家燈火爆亮，正式進入第七環節《遍佈全馬·燈海》。這裡的燈火，要和穿雲後的燈海「光接光」對得起來，一束接一束、接得天衣無縫。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑦ 116.5–117 秒 / f2796–2808）</summary>
+<ul>
+<li><strong>鏡頭</strong>：大遠景（約 28mm），鏡頭加速往上升（crane up 加速）。</li>
+<li><strong>動作</strong>：f2796–2808〔主〕一傳二、二傳四——藍金燈火接力幾何級擴散；鏡頭加速上升；〔環境〕人群歡騰、燈火爆量。</li>
+<li><strong>特效</strong>：燈火連鎖擴散（人群＋特效）＋鏡頭加速上升。</li>
+<li><strong>顏色</strong>：藍金燈火在 navy 深藍場中爆發式增多。</li>
+<li><strong>音樂</strong>：★pre-chorus build 鼓點堆疊到頂；<strong>f2808 ＝ 1:57 大副歌落點</strong>。</li>
+<li><strong>★轉場到 SEQ07</strong>：燈火爆量 → f2808 穿雲（光接光 match cut）。誤差要控制在 2–3 幀內。</li>
+<li><strong>資產</strong>：soul_light_instancer · crowd。</li>
+<li><strong>提醒</strong>：★全片第二最強卡點就在下一幀（f2808），這 12 幀是它的吸氣加速，提速與燈火密度的曲線一定要做足。</li>
+</ul>
+</details>
+<hr />
+<h2>給 CG 的重點提醒（白話）</h2>
+<ol>
+<li><strong>這一段是整支片最柔、最慢的一段</strong>，從頭到尾用慢動作放，把每個幸福、每滴眼淚、每束光的細節都看清楚。直到最後半秒，才把速度慢慢拉回正常、開始提速。</li>
+<li><strong>這七顆是連著的一場戲</strong>，盡量用「動作沒做完就帶到下一鏡」的方式接（一家人靠攏帶到孩子撲懷、別光帶到抬頭、交火帶到挺直），整段要像一口氣輕輕呼到底。</li>
+<li><strong>兩個傳承鏡頭是一對的、互相呼應</strong>：③ 阿俊傳暖琥珀光（把人接住），⑤ 阿凱傳藍火（把做事的方法傳下去）。兩束光在這一段都到了「最亮、最強」，也都開始「分給別人」。</li>
+<li><strong>兩個歌詞卡點要對準</strong>：「the kinder the soul」這句要對到阿俊別光的那一瞬間、「keeping the team as our only goal」這句要對到阿凱交火的那一瞬間。</li>
+<li><strong>溫度感的命脈</strong>：塵埃浮游、紗簾飄動、皮膚被光照亮、眼裡的暖色反光點、含淚的睫毛——這些細節別省，這是讓整段有靈魂的關鍵。</li>
+<li><strong>承上啟下</strong>：開頭從第五段被柔化的光接出來（光散成新居客廳）；結尾最後一刻要和第七段「穿雲後的燈海」一束光接一束光地對上，這是全片第二強的卡點，前後誤差不要超過兩三格，務必對準。</li>
+</ol>
+<hr />
+<h2>這一段的時間表（一眼看完）</h2>
+<table>
+<thead>
+<tr>
+<th>秒數</th>
+<th>畫面</th>
+<th>一句話</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>106–108</td>
+<td>新居開燈、暖光漫開、一家人團聚</td>
+<td>事業的成果，落回家</td>
+</tr>
+<tr>
+<td>108–109.5</td>
+<td>孩子撲進父母懷裡</td>
+<td>把幸福放到最大</td>
+</tr>
+<tr>
+<td>109.5–112</td>
+<td>阿俊蹲下，把暖光別在新人胸口 ★</td>
+<td>越強，越柔軟</td>
+</tr>
+<tr>
+<td>112–113.5</td>
+<td>新人破涕為笑、用力點頭</td>
+<td>我接下這份責任</td>
+</tr>
+<tr>
+<td>113.5–115.5</td>
+<td>阿凱把藍火遞給年輕的接班人 ★</td>
+<td>把光複製下去</td>
+</tr>
+<tr>
+<td>115.5–116.5</td>
+<td>年輕人被點亮、速度回正常</td>
+<td>重新點火，蓄勢</td>
+</tr>
+<tr>
+<td>116.5–117</td>
+<td>一傳二、二傳四，燈火擴散上拉 → 接第七段</td>
+<td>吸一口氣，衝向燈海</td>
+</tr>
+</tbody>
+</table></article>
+</section>
+
+<section id="seq07" class="seq">
+  <div class="seq-tag">第 7 環節 · Chorus 2 ★ · 117–145s</div>
+  <div class="board"><svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第七環節《遍佈全馬・燈海》六格分鏡示意圖</title>
+<desc>全片最高潮 117 到 145 秒：光鳥穿雲第一座城亮燈、降進人群光河、天空寫光字67到2000、升上太空全馬發亮、六人並肩群像、燈海往上收成星。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第七環節《遍佈全馬・燈海》· 六格分鏡 ★</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">全片最高潮：從一座城，亮成一整個馬來西亞</text>
+
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#1a3147" opacity="0.85"><path d="M0 60 q60 -28 130 -8 q70 18 150 4 q80 -16 140 6 v-62 H0 Z"/><path d="M0 78 q70 18 160 6 q90 -14 170 8 q50 10 90 2 v-30 q-80 -18 -150 -2 q-90 18 -160 0 q-60 -14 -110 2 Z"/></g>
+<circle cx="232" cy="92" r="22" fill="url(#spark)"/>
+<g transform="translate(232,92) rotate(28)"><ellipse rx="7" ry="15" fill="url(#spark)"/><path d="M-3 -2 q-40 22 -64 50 q38 -12 58 -26Z" fill="#0070E0"/><path d="M3 -2 q40 22 64 50 q-38 -12 -58 -26Z" fill="#0070E0"/><path d="M-4 8 q-30 30 -52 60" fill="none" stroke="#00AEEF" stroke-width="3" opacity="0.7"/></g>
+<g fill="#050d18"><rect x="40" y="186" width="26" height="50"/><rect x="70" y="166" width="20" height="70"/><rect x="94" y="200" width="22" height="36"/><rect x="150" y="180" width="24" height="56"/><rect x="300" y="190" width="22" height="46"/><rect x="328" y="170" width="18" height="66"/><rect x="352" y="200" width="34" height="36"/></g>
+<g fill="#FFF4D6"><circle cx="158" cy="208" r="3"/></g>
+<g fill="#0070E0"><circle cx="106" cy="216" r="2.4"/><circle cx="338" cy="200" r="2.4"/><circle cx="56" cy="220" r="2"/><circle cx="372" cy="220" r="2"/><circle cx="210" cy="222" r="1.8"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">航拍俯衝穿雲 · 腳下第一座城啵地亮起（★卡點）</text>
+</g>
+<text x="40" y="360" fill="#E9A23B" font-size="16" font-weight="700">① ★117–119.5s　光鳥穿出雲層，第一座城亮燈</text>
+
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<path d="M-20 150 q120 -40 230 -16 q120 26 250 -6 v108 H-20 Z" fill="#0a1d33"/>
+<path d="M-20 156 q120 -34 230 -12 q120 24 250 -4" fill="none" stroke="#0070E0" stroke-width="4" opacity="0.55"/>
+<g fill="#0a1626"><path d="M40 236 q8 -54 22 -54 q14 0 22 54 z"/><path d="M96 236 q9 -64 24 -64 q15 0 24 64 z"/><path d="M158 236 q8 -58 22 -58 q14 0 22 58 z"/><path d="M232 236 q9 -64 24 -64 q15 0 24 64 z"/><path d="M300 236 q8 -56 22 -56 q14 0 22 56 z"/><path d="M360 236 q8 -50 22 -50 q14 0 22 50 z"/></g>
+<g fill="#FFF4D6"><circle cx="62" cy="196" r="3.2"/><circle cx="120" cy="184" r="3.4"/><circle cx="180" cy="190" r="3.2"/><circle cx="256" cy="182" r="3.4"/><circle cx="322" cy="192" r="3.2"/><circle cx="382" cy="198" r="3"/></g>
+<g fill="#00AEEF"><circle cx="90" cy="206" r="2.2"/><circle cx="150" cy="208" r="2.2"/><circle cx="218" cy="204" r="2.2"/><circle cx="290" cy="206" r="2.2"/><circle cx="352" cy="208" r="2"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭往下降貼近人群 · 萬人舉燈匯成光河</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 121–123.5s　降進人群，萬人舉燈成光河</text>
+
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g font-family="-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif" font-weight="700">
+<text x="210" y="96" fill="#FFF4D6" font-size="44" text-anchor="middle" opacity="0.96">67→2000</text>
+<text x="210" y="130" fill="#00AEEF" font-size="18" text-anchor="middle" opacity="0.85">Thousands to Millions</text>
+</g>
+<g fill="#FFF4D6"><circle cx="150" cy="150" r="2.4"/><circle cx="210" cy="160" r="2.4"/><circle cx="270" cy="152" r="2.4"/><circle cx="186" cy="170" r="2"/><circle cx="240" cy="172" r="2"/></g>
+<g fill="#0a1626"><rect x="20" y="210" width="380" height="26"/></g>
+<g fill="#0070E0"><circle cx="60" cy="206" r="2.4"/><circle cx="130" cy="208" r="2.4"/><circle cx="210" cy="204" r="2.6"/><circle cx="290" cy="208" r="2.4"/><circle cx="360" cy="206" r="2.4"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭仰望天空 · 光粒子寫字、散落融進燈海</text>
+</g>
+<text x="40" y="648" fill="#00AEEF" font-size="16" font-weight="700">③ 126.5–128.5s　天空寫上光字「67→2000」</text>
+
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="#03060c"/>
+<g fill="#FFF4D6" opacity="0.7"><circle cx="40" cy="40" r="1.4"/><circle cx="120" cy="28" r="1"/><circle cx="360" cy="46" r="1.4"/><circle cx="300" cy="24" r="1"/><circle cx="80" cy="70" r="1"/><circle cx="390" cy="90" r="1.2"/></g>
+<g transform="translate(210,130)">
+<path d="M-150 40 q30 -120 150 -120 q120 0 150 120 q-30 30 -90 38 q-60 8 -110 -2 q-70 -14 -100 -34 Z" fill="#0a1d33"/>
+<path d="M-150 40 q30 -120 150 -120 q120 0 150 120 q-30 30 -90 38 q-60 8 -110 -2 q-70 -14 -100 -34 Z" fill="none" stroke="#00AEEF" stroke-width="2" opacity="0.6"/>
+<g fill="#FFF4D6"><circle cx="-90" cy="-30" r="2.6"/><circle cx="-40" cy="-50" r="2.6"/><circle cx="10" cy="-58" r="2.6"/><circle cx="60" cy="-44" r="2.6"/><circle cx="-110" cy="6" r="2.4"/><circle cx="-50" cy="0" r="2.6"/><circle cx="10" cy="-8" r="2.8"/><circle cx="70" cy="2" r="2.6"/><circle cx="120" cy="-18" r="2.4"/></g>
+<g fill="#0070E0"><circle cx="95" cy="22" r="3.4"/><circle cx="130" cy="34" r="3.2"/><circle cx="110" cy="44" r="2.8"/></g>
+<text x="118" y="60" fill="#00AEEF" font-size="11" text-anchor="middle" opacity="0.9">東馬</text>
+</g>
+<path d="M0 236 a210 210 0 0 1 420 0 Z" fill="none"/>
+<path d="M20 230 q190 -54 380 0" fill="none" stroke="#00AEEF" stroke-width="6" opacity="0.4"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">鏡頭拉到太空 · 整個馬來西亞發亮（含東馬）</text>
+</g>
+<text x="500" y="648" fill="#E9A23B" font-size="16" font-weight="700">④ ★130.5–133s　升上太空，整個馬來西亞發亮</text>
+
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<circle cx="210" cy="140" r="70" fill="url(#amber)" opacity="0.45"/>
+<g fill="#06121f">
+<path d="M58 236 q0 -56 22 -56 q22 0 22 56 z"/><circle cx="80" cy="158" r="13"/>
+<path d="M118 236 q0 -60 24 -60 q24 0 24 60 z"/><circle cx="142" cy="150" r="14"/>
+<path d="M182 236 q0 -62 26 -62 q26 0 26 62 z"/><circle cx="208" cy="146" r="15"/>
+<path d="M250 236 q0 -62 26 -62 q26 0 26 62 z"/><circle cx="276" cy="146" r="15"/>
+<path d="M318 236 q0 -60 24 -60 q24 0 24 60 z"/><circle cx="342" cy="150" r="14"/>
+<path d="M378 236 q0 -56 22 -56 q22 0 22 56 z"/><circle cx="400" cy="158" r="13"/>
+</g>
+<g><circle cx="80" cy="120" r="6" fill="url(#amber)"/><circle cx="142" cy="110" r="6" fill="url(#spark)"/><circle cx="208" cy="104" r="7" fill="url(#spark)"/><circle cx="276" cy="104" r="7" fill="url(#amber)"/><circle cx="342" cy="110" r="6" fill="url(#spark)"/><circle cx="400" cy="120" r="6" fill="url(#amber)"/></g>
+<g fill="#0070E0" opacity="0.7"><circle cx="24" cy="210" r="2"/><circle cx="120" cy="216" r="2"/><circle cx="300" cy="216" r="2"/><circle cx="396" cy="210" r="2"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">鏡頭正面群像 · 四老闆＋阿凱阿俊並肩（露臉）</text>
+</g>
+<text x="40" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑤ ★136.5–138.5s　六人並肩站正中央（老闆露臉）</text>
+
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<circle cx="210" cy="60" r="10" fill="url(#spark)"/><circle cx="210" cy="60" r="4" fill="#FFF4D6"/>
+<g stroke="#00AEEF" stroke-width="2" fill="none" opacity="0.5">
+<path d="M70 200 q70 -80 138 -138"/><path d="M130 210 q50 -90 78 -148"/><path d="M210 214 l0 -150"/><path d="M290 210 q-50 -90 -78 -148"/><path d="M350 200 q-70 -80 -138 -138"/>
+</g>
+<g fill="#FFF4D6">
+<circle cx="70" cy="200" r="3"/><circle cx="110" cy="206" r="3"/><circle cx="130" cy="210" r="3.2"/><circle cx="170" cy="212" r="3"/><circle cx="210" cy="214" r="3.4"/><circle cx="250" cy="212" r="3"/><circle cx="290" cy="210" r="3.2"/><circle cx="330" cy="206" r="3"/><circle cx="350" cy="200" r="3"/>
+<circle cx="150" cy="160" r="2.6"/><circle cx="210" cy="150" r="2.6"/><circle cx="270" cy="160" r="2.6"/><circle cx="180" cy="120" r="2.4"/><circle cx="240" cy="120" r="2.4"/><circle cx="210" cy="100" r="2.4"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">鏡頭往上收束 · 兩千盞燈往天上一點匯聚成星</text>
+</g>
+<text x="500" y="936" fill="#00AEEF" font-size="16" font-weight="700">⑥ 144–145s　全場舉燈，燈海收成星 → 接第八段</text>
+
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">情緒走向（一鏡接一鏡往上衝，不要斷）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="15">屏住的一口氣 → 穿出雲層第一座城亮 → 連鎖點亮燈海擴張 → 萬人舉燈跟唱 → 光字67→2000 → 升太空全馬發光 → 俯衝回人群 → 六人露臉群像 → 全場舉燈 → 燈海往天上匯聚成星</text>
+</svg>
+</div>
+  <article class="script"><h1>第七環節《遍佈全馬・燈海》— 導演講戲稿（白話版）</h1>
+<blockquote>
+<p><strong>大副歌・全片最高峰 ｜ 117 秒～145 秒 ｜ 第二次副歌（Chorus 2）</strong>
+這是整支片的最高潮。上一段（第六段・家・傳承）情緒收得很靜——阿俊把一束暖光別在新人胸口、一家人團聚，全片的能量被壓到最低、像深吸一口氣。這一段就是把那口氣「轟」地全吐出來。一鏡接一鏡往上衝，不要斷。
+讀法：照秒數往下看就好，像在腦中放一遍。白話正文給所有人看；每段末尾摺起來的「CG 技術細節」給做動畫的人照著做。</p>
+</blockquote>
+<p><strong>這一段的情緒走向</strong>：屏住的一口氣 → 穿出雲層 → 腳下第一座城亮燈 → 一盞接一盞連鎖點亮、整片燈海擴張 → 萬人舉燈跟唱、主角同唱副歌 → 「67→2000」光字寫上天空 → 鏡頭升到太空、整個馬來西亞發光 → 一個猛子俯衝回人群 → 六個人並肩站在正中央（四位老闆這一段正式露臉）→ 全場把燈高高舉起 → 燈海往天上一點匯聚（鉤住下一段的北極星）。
+<strong>一句話</strong>：一盞燈變成一片燈海，67 個人變成遍佈全馬的 2000 人——這是「相信」燎原的那一刻。</p>
+<hr />
+<h2>7.01　117～119.5 秒　穿出雲層，腳下第一座城亮起來 ★最強卡點</h2>
+<p>接著上一段別在新人胸口那束暖光，畫面「轟」地一下衝起來。我們跟著那隻光鳥，從厚厚的雲層裡一頭鑽出去——就在第 117 秒整、副歌第一個重拍落下的那一瞬間，鏡頭穿出雲頂，腳下豁然開朗：一整片夜晚的城市攤在下面。</p>
+<p>這一下「破雲而出」一定要爽，要像悶了很久終於探出水面大吸一口氣。穿出去之後，鏡頭高高在上，從很開闊的角度往下俯瞰整座城。光鳥在前頭領路、拖著一條藍金色的光尾，順著雲縫鑽過去，兩側的雲被氣流「唰」地撕開。</p>
+<p>穿出來才一秒多，腳下就「啵」地亮起第一盞藍金色的燈——接著一盞、兩盞、一片，城市裡的燈像被點著的引線一樣，往四面八方連鎖亮開。到這顆鏡頭結束，腳下這座城的燈海已經初步成形。</p>
+<blockquote>
+<p><strong>接下去</strong>：燈一盞接一盞亮的這個動作不要停，直接帶進下一顆——同樣是空拍，繼續看著燈點像漣漪一樣往外擴。穿雲的「光」也接得上：上一段胸口那束暖光是「光」、這裡穿出來也是「光」，光接光，天衣無縫。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.01　117.0–119.5 秒 / f2808–2868）</summary>
+<ul>
+<li><strong>TC</strong>：f2808–2868，共 60 幀，大遠景航拍，超廣角 18mm 感，★全片第二大卡點。</li>
+<li><strong>鏡頭運動</strong>：升降臂「穿雲接俯衝」的感覺——先鑽出雲層、再順勢往下俯。f2808 由 SEQ06 結尾的燈火爆量直接接入。</li>
+<li><strong>關鍵幀</strong>：f2808 穿出雲層、露出腳下夜城；f2820 下方第一座城亮燈；f2844 燈點連鎖往四方擴散；f2868 城市群燈海初成。</li>
+<li><strong>動作分層</strong>：f2808–2820〔主〕鏡頭穿出體積雲、露出夜城；f2820–2868〔主〕城市燈一盞盞藍金亮起、連鎖擴散，〔次〕光鳥領頭穿越雲縫，雲被氣流撕開。</li>
+<li><strong>特效</strong>：體積雲穿越、燈點連鎖、光鳥拖尾、雲撕裂。</li>
+<li><strong>光</strong>：萬家燈火＝大量點光源；雲體接收下方燈光的輝映。</li>
+<li><strong>顏色</strong>：夜的深藍 <code>#0A2540</code> 底 + 藍金燈點 <code>#0070E0</code>／<code>#FFF4D6</code> 爆亮 + 雲的體積光。</li>
+<li><strong>音樂卡點</strong>：★f2808 對大副歌第一個重拍（downbeat，1:57），弦樂與鼓全開，配一記破空聲。</li>
+<li><strong>接法</strong>：光接光，match 接 SEQ06.07 燈火；本顆接 7.02。</li>
+<li><strong>資產</strong>：cloud_vdb · city_lights_instancer · lightbird_rig。</li>
+<li><strong>提醒</strong>：穿雲的「破繭而出」要做到位、要爽；卡點誤差 ≤2 幀。</li>
+</ul>
+</details>
+<hr />
+<h2>7.02　119.5～121 秒　一座座城接力亮，公路像發光的血管</h2>
+<p>鏡頭繼續在高空飄著，視野再拉大。剛才那座城只是開頭——現在更多的城市、更多的小鎮，像水面的漣漪一樣，一圈一圈往外把燈點亮開。</p>
+<p>城與城之間，公路也亮了起來，一條條串在發光的城市之間，像一根根會發光的血管，把整片土地連成一個活的網。這就是公司「遍佈全馬」最直觀的畫面：從一個點，變成一條線，再變成一整片面。</p>
+<blockquote>
+<p><strong>接下去</strong>：燈海擴張的動作不收，直接帶到下一顆——但這次鏡頭要「降下去」，從高空一頭扎進地面的人群裡，從看「城市的燈」變成看「人手裡的燈」。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.02　119.5–121.0 秒 / f2868–2904）</summary>
+<ul>
+<li><strong>TC</strong>：f2868–2904，共 36 幀，大遠景空拍，廣角 24mm 感。</li>
+<li><strong>動作</strong>：空拍持續，更多城市／城鎮的燈點如漣漪向外連鎖點亮；〔環境〕道路像發光血管把城市串起來。</li>
+<li><strong>特效</strong>：燈點連鎖 + 道路光帶。</li>
+<li><strong>顏色</strong>：藍金燈海持續擴張。</li>
+<li><strong>音樂</strong>：對應歌詞 "We don't just rise, we evolve"。</li>
+<li><strong>接法</strong>：接 7.03。</li>
+<li><strong>資產</strong>：city_lights_instancer · road_glow。</li>
+<li><strong>提醒</strong>：嚴守「點→線→面」的擴散邏輯，這正是「遍佈全馬」的視覺說法。</li>
+</ul>
+</details>
+<hr />
+<h2>7.03　121～123.5 秒　降進人群，萬人舉燈匯成一條光河</h2>
+<p>鏡頭從高空一路降下來，扎進地面的一個大廣場。這裡是一片人海——成千上萬的人，每人手裡舉著一盞藍金色的燈。鏡頭貼著地面，從人群中間「穿」過去，像在人潮裡游泳。</p>
+<p>一開始鏡頭只看得清眼前幾個人，越穿越深，焦點不斷在前後人臉之間流轉；穿著穿著，當中會帶到幾位「主角級」的近臉——其中就有阿凱和阿俊，激動得眼眶泛淚、笑著。人群在揮手、在跟著唱、手上的旗幟和橫幅在動。</p>
+<p>穿到後半段，鏡頭開始往上升、拉開，這時候觀眾才看清楚——原來剛才穿過的，是一條由幾千盞燈匯成的、會流動的光河。這條光河的規模，就是公司今天 2000 人的真實體量。</p>
+<blockquote>
+<p><strong>接下去</strong>：鏡頭升到一半、看清光河的這一刻，順勢推近其中幾張開口唱歌的臉，直接帶進下一顆主角同唱的特寫——人還在唱、鏡頭就湊近了。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.03　121.0–123.5 秒 / f2904–2964）</summary>
+<ul>
+<li><strong>TC</strong>：f2904–2964，共 60 幀，中景，35mm 感，群眾一鏡到底（oner）。</li>
+<li><strong>鏡頭運動</strong>：一鏡到底「從人群中穿行再升起」，景深由淺到深變化；主角近景穿插。</li>
+<li><strong>動作分層</strong>：f2904–2934〔主〕地面廣場萬人舉燈、鏡頭穿行人潮、每人一盞藍金燈匯成流動光河；f2934–2964〔次〕人群揮手、跟唱、旗幟橫幅錯落地動，鏡頭升起露出光河規模。</li>
+<li><strong>臉部</strong>：近景主角激動含淚而笑。</li>
+<li><strong>特效</strong>：群眾模擬（2000 個體）+ 燈海粒子 + 光河流動。</li>
+<li><strong>光／色</strong>：藍金燈海 + 舞台光；以暖金為主。</li>
+<li><strong>音樂</strong>：對應歌詞 "Turning the Good to the legendary Great"，墊著萬人合唱底。</li>
+<li><strong>接法</strong>：接 7.04。</li>
+<li><strong>資產</strong>：crowd_2000（LOD instancing）· lantern_FX · stage_set。</li>
+<li><strong>提醒</strong>：2000 人＝公司今日規模；遠景用替身板／粒子、近景主角精修，千萬不要有複製貼上的感覺。</li>
+</ul>
+</details>
+<hr />
+<h2>7.04　123.5～125 秒　阿凱阿俊和大家一起，開口唱副歌</h2>
+<p>鏡頭湊到幾位主角的臉前，輕輕往前推。阿凱和阿俊就在其中，仰著頭、舉著燈，張著嘴和滿場的人一起唱副歌那句「sharpen the wing」。這一句要做到嘴型對得上，因為這支片以後會在年會、頒獎、培訓現場放——現場的人要能跟著一起唱。</p>
+<p>阿凱眼神發亮、熱血上頭；阿俊眼眶含著淚還在笑。兩個人髮絲被氣流輕輕吹動，胸口的光——阿凱的藍火、阿俊的暖暈——都亮得發燙。</p>
+<blockquote>
+<p><strong>接下去</strong>：唱到一半、嘴還張著，鏡頭切開、往上一抬——直接帶到天空的地標一盞盞亮起來，像是這群人的歌聲把整座城都點著了。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.04　123.5–125.0 秒 / f2964–3000）</summary>
+<ul>
+<li><strong>TC</strong>：f2964–3000，共 36 幀，特寫，85mm 感，微微往前推。</li>
+<li><strong>動作</strong>：幾位主角（含阿凱、阿俊）張口同唱副歌 hook；〔微〕舉燈、含淚、髮絲動。</li>
+<li><strong>臉部</strong>：對嘴（嘴型對到 "sharpen the wing"），激動真摯。</li>
+<li><strong>音樂卡點</strong>：★"gotta sharpen the wing"（要可對嘴）。</li>
+<li><strong>接法</strong>：接 7.05。</li>
+<li><strong>資產</strong>：hero_agent_rigs · kai_rig · jun_rig。</li>
+<li><strong>提醒</strong>：對外片要好跟唱；hook 這句務必做精準對嘴，方便現場帶動全場合唱。</li>
+</ul>
+</details>
+<hr />
+<h2>7.05　125～126.5 秒　吉隆坡地標，由下往上逐層點亮</h2>
+<p>鏡頭微微仰著，望向城市的天際線。吉隆坡的雙子塔等地標，從塔底開始、一層一層往上把燈打亮，像是被歌聲一路點上去的。塔身亮到頂的同時，天上有煙花的光點開始升騰。</p>
+<p>這些地標是馬來西亞一眼就認得的招牌，放在這裡就是告訴觀眾：這片燈海，是在「這塊土地」上發生的。</p>
+<blockquote>
+<p><strong>接下去</strong>：地標亮到頂、煙花剛升起，鏡頭順著往上飄的光點，帶進下一顆——天空上開始有光字被「寫」出來。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.05　125.0–126.5 秒 / f3000–3036）</summary>
+<ul>
+<li><strong>TC</strong>：f3000–3036，共 36 幀，大遠景，24mm 感，微微仰角。</li>
+<li><strong>動作</strong>：吉隆坡雙子塔等地標由下而上逐層亮燈；〔環境〕煙花光點升騰。</li>
+<li><strong>特效</strong>：地標逐層亮 + 煙花。</li>
+<li><strong>顏色</strong>：深藍夜 <code>#0A2540</code> + 地標的藍金光。</li>
+<li><strong>音樂</strong>：對應歌詞 "When you look at the vision"。</li>
+<li><strong>接法</strong>：接 7.06。</li>
+<li><strong>資產</strong>：KL_landmarks（雙子塔等）· firework_FX。</li>
+<li><strong>提醒</strong>：地標＝馬來西亞的識別符號；要先確認地標可以入鏡（取得授權，或做風格化處理）。</li>
+</ul>
+</details>
+<hr />
+<h2>7.06　126.5～128.5 秒　天空寫上光字「67 → 2000」</h2>
+<p>鏡頭跟著往上，看著夜空。藍金色的光粒子在天上「寫字」——先寫出「67 → 2000」，再寫出「Thousands to Millions」。這是公司最核心的成長數據：八年前 67 個人，今天 2000 個人；從千，走向百萬。</p>
+<p>字寫完、亮了一下，接著這些光字就鬆開、散成一顆顆燈點，飄下去融進底下那片燈海裡——數字不是冷冰冰的數字，它本身就是由一盞盞「人」的燈組成的。</p>
+<blockquote>
+<p><strong>接下去</strong>：光字散成燈點往下飄的動作不停，直接帶到下一顆——城市上空的煙花跟著一起綻放，把慶典感推到滿。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.06　126.5–128.5 秒 / f3036–3084）</summary>
+<ul>
+<li><strong>TC</strong>：f3036–3084，共 48 幀，大遠景，35mm 感，跟。</li>
+<li><strong>動作</strong>：f3036–3060〔主〕"67 → 2000" 與 "Thousands to Millions" 藍金光字在天空由粒子書寫出來；f3060–3084〔次〕光字飄散成燈點、融入燈海。</li>
+<li><strong>特效</strong>：光字 write-on + 飄散。</li>
+<li><strong>顏色</strong>：深藍夜 + 藍金光字光暈。</li>
+<li><strong>音樂卡點</strong>：★"Think Big"／"thousands to millions" 對到光字。</li>
+<li><strong>接法</strong>：接 7.07。</li>
+<li><strong>資產</strong>：light_text_FX。</li>
+<li><strong>提醒</strong>：這是 SEQ04.14 數字母題的放大版；67→2000 是公司核心成長數據，數字務必正確。</li>
+</ul>
+</details>
+<hr />
+<h2>7.07　128.5～130.5 秒　滿城煙花，水面玻璃都映著光</h2>
+<p>鏡頭定住，看著城市上空。煙花和光粒子一波波升起、綻放，和底下的燈海一上一下地呼應。城市裡的水面、大樓的玻璃帷幕，都把這些光斑接住、反射出來，整座城像鋪滿了碎鑽。</p>
+<p>這一顆就是純粹的「慶典感」——讓觀眾的情緒在最高點再多停一拍，痛快。</p>
+<blockquote>
+<p><strong>接下去</strong>：煙花還在天上炸著，鏡頭順著往上升、一路升到天外——直接帶進下一顆，從太空回看整個馬來西亞。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.07　128.5–130.5 秒 / f3084–3132）</summary>
+<ul>
+<li><strong>TC</strong>：f3084–3132，共 48 幀，大遠景，28mm 感，靜止機位。</li>
+<li><strong>動作</strong>：城市上空煙花／光粒升騰綻放、與燈海呼應；〔環境〕水面／玻璃帷幕反射光斑（焦散）。</li>
+<li><strong>特效</strong>：煙花粒子 + 反射焦散。</li>
+<li><strong>顏色</strong>：藍金為主、暖金煙花。</li>
+<li><strong>音樂</strong>：大副歌高潮。</li>
+<li><strong>接法</strong>：接 7.08。</li>
+<li><strong>資產</strong>：firework_FX · city_reflective。</li>
+<li><strong>提醒</strong>：慶典感要足；特效要和地標、水面真的互動，不要各做各的。</li>
+</ul>
+</details>
+<hr />
+<h2>7.08　130.5～133 秒　升上太空，整個馬來西亞都在發光 ★格局最大</h2>
+<p>鏡頭一路升、一路轉，衝出大氣層，來到太空。從這個高度往下看，整個馬來西亞的輪廓慢慢浮現出來——而且它整片都在發光，被藍金色的燈海蓋滿了。</p>
+<p>注意：這裡一定要<strong>連東馬一起</strong>。半島（西馬）發亮之後，鏡頭要帶到沙巴、砂拉越也一樣亮成一片，最後是「整個國家」一起發光。這是「遍佈全馬」最終極的一張畫面，東馬不能漏掉，這關係到公司「遍佈全馬」的完整性。</p>
+<p>地球的邊緣有一圈大氣輝光在脈動，雲在底下緩緩流動。這是全片格局拉到最大的一顆。</p>
+<blockquote>
+<p><strong>接下去</strong>：整個國家發亮的這一刻定住，鏡頭順勢往東馬那邊再推一下，確認那一頭的燈也都亮著，再帶進下一顆。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.08　130.5–133.0 秒 / f3132–3192）</summary>
+<ul>
+<li><strong>TC</strong>：f3132–3192，共 60 幀，大遠景，太空視角，升起並旋轉。</li>
+<li><strong>關鍵幀</strong>：f3132 升出大氣；f3152 馬來西亞輪廓浮現；f3172 半島 + 東馬燈海連成一片；f3192 整國發光。</li>
+<li><strong>動作</strong>：〔主〕鏡頭升至太空，馬來西亞地圖（含東馬沙巴、砂拉越）整片被藍金燈海覆蓋；〔環境〕大氣輝光脈動、雲流動。</li>
+<li><strong>特效</strong>：地圖燈海 + 大氣輝光 + 雲層。</li>
+<li><strong>光／色</strong>：深空的暗 + 國土燈海自發光；深空藍 + 馬來西亞藍金燈海 + 大氣藍邊光。</li>
+<li><strong>音樂卡點</strong>：★"Think Big" 落點對到「全國發光」（f3172），格局最大。</li>
+<li><strong>接法</strong>：接 7.09。</li>
+<li><strong>資產</strong>：earth_malaysia（含東馬）· atmosphere_glow · cloud。</li>
+<li><strong>提醒</strong>：「遍佈全馬」的終極畫面；東馬不可漏。</li>
+</ul>
+</details>
+<hr />
+<h2>7.09　133～134.5 秒　鏡頭推向東馬的燈點</h2>
+<p>承上一顆，鏡頭在太空裡推近東馬那一頭——沙巴、砂拉越的燈點，一一確認都亮著，而且還在繼續變亮。這一顆是專門用來強調「全馬」不是只有西馬，東西馬都在這片燈海裡。這是品牌的完整性，不能含糊。</p>
+<blockquote>
+<p><strong>接下去</strong>：確認過東馬的燈，鏡頭調轉方向、往下一栽——直接帶進下一顆，從太空一個猛子俯衝回地面。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.09　133.0–134.5 秒 / f3192–3228）</summary>
+<ul>
+<li><strong>TC</strong>：f3192–3228，共 36 幀，大遠景，太空視角，推。</li>
+<li><strong>動作</strong>：鏡頭推近東馬（沙巴／砂拉越）燈點、確認全國覆蓋；〔環境〕燈點仍在增亮。</li>
+<li><strong>顏色</strong>：藍金燈海。</li>
+<li><strong>音樂</strong>：大副歌。</li>
+<li><strong>接法</strong>：接 7.10（俯衝回地面）。</li>
+<li><strong>資產</strong>：earth_malaysia。</li>
+<li><strong>提醒</strong>：強調「全馬」非僅西馬；品牌完整性。</li>
+</ul>
+</details>
+<hr />
+<h2>7.10　134.5～136.5 秒　一個猛子，從太空俯衝回人群</h2>
+<p>鏡頭調頭往下，從太空高速俯衝——穿過雲層、雲被速度撕開，兩側拉出速度線，整個畫面「咻」地往下栽。這一栽是把剛才那個無比宏大的「全國視角」，一口氣收回到「人」身上。</p>
+<p>衝到接近地面、廣場上空時，鏡頭開始減速、穩下來，停在人群的正上方。剛才還在看整個國家，現在又回到了那一群真實的、舉著燈的人。</p>
+<blockquote>
+<p><strong>接下去</strong>：鏡頭穩下來、正對著廣場中央的這一刻，直接帶進下一顆——下方正中央，站著六個人。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.10　134.5–136.5 秒 / f3228–3276）</summary>
+<ul>
+<li><strong>TC</strong>：f3228–3276，共 48 幀，大遠景轉中景，24mm 感，俯衝入鏡（dive-in）。</li>
+<li><strong>動作</strong>：f3228–3258〔主〕鏡頭從太空高速俯衝穿雲回到地面廣場（速度感、雲撕裂）；f3258–3276〔主〕減速、穩定於人群上方。</li>
+<li><strong>特效</strong>：高速俯衝 + 穿雲 + 速度線。</li>
+<li><strong>顏色</strong>：太空 → 燈海。</li>
+<li><strong>音樂</strong>：對應歌詞 "we make the path for the future we trust"。</li>
+<li><strong>接法</strong>：接 7.11。</li>
+<li><strong>資產</strong>：cloud · crowd。</li>
+<li><strong>提醒</strong>：把宏大收回到「人」；這顆 dive-in 是技術亮點鏡，速度感要做足。</li>
+</ul>
+</details>
+<hr />
+<h2>7.11　136.5～138.5 秒　六個人，並肩站在人群正中央 ★四老闆正式露臉</h2>
+<p>鏡頭穩穩地環繞著廣場正中央——這裡站著六個人並肩：四位老闆 Marcus、Evon、Steve、Yuki，加上阿凱和阿俊。整片人海環著他們、歡呼、揮著燈。</p>
+<p><strong>這一顆是四位老闆全片第一次正式露臉</strong>（前面幾段他們都只用剪影或側面）。這呼應了第一段《火種》的起點——當年是這四個人在黑暗裡圍著一束小光、用剪影護著它；八年後的今天，同樣是這四個人，站在燈海正中央、清清楚楚地露出臉。從剪影到露臉，就是從「起源」到「今天」。</p>
+<p>六個人各有各的神態：四位老闆是欣慰、自豪的；阿凱昂揚、向上；阿俊溫暖、感動。他們一起舉著燈、握著拳，藍金色的光從這個中心點往四周擴散開來，衣服、旗幟都在動。</p>
+<blockquote>
+<p><strong>接下去</strong>：六人群像站定的這一刻，鏡頭順勢往前推，接連帶進三顆特寫——先阿凱、再阿俊、再四位老闆，一張臉一張臉地看清楚。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.11　136.5–138.5 秒 / f3276–3324）</summary>
+<ul>
+<li><strong>TC</strong>：f3276–3324，共 48 幀，中景，40mm 感，環繞運鏡。</li>
+<li><strong>站位</strong>：四位老闆（Marcus／Evon／Steve／Yuki）+ 阿凱 + 阿俊並肩站廣場正中央，人群環繞；此處老闆<strong>正式露臉群像</strong>（呼應 SEQ01 起點）。</li>
+<li><strong>動作</strong>：〔主〕六人並肩舉燈／握拳，人群環繞歡呼揮燈；〔次〕衣物旗幟動；〔環境〕藍金光自中心擴散。</li>
+<li><strong>臉部</strong>：六人各自神態（老闆自豪、阿凱昂揚、阿俊溫暖）。</li>
+<li><strong>特效</strong>：群眾環繞 + 中心光擴散。</li>
+<li><strong>光／色</strong>：藍金燈海環繞，六人被中心光提亮；藍金。</li>
+<li><strong>音樂</strong>：大副歌。</li>
+<li><strong>接法</strong>：接 7.12–7.14 三顆特寫。</li>
+<li><strong>資產</strong>：marcus／evon／steve／yuki_rig（露臉・需簽核）· kai_rig · jun_rig · crowd_2000。</li>
+<li><strong>提醒</strong>：⚠️ 四位老闆此鏡露臉，肖像精度要全片最高、必須本人簽核；六人同框＝起點與今天的合一。</li>
+</ul>
+</details>
+<hr />
+<h2>7.12　138.5～140 秒　阿凱・昂揚（特寫）</h2>
+<p>鏡頭推到阿凱臉前。他（已經是帶著一支大團隊的成熟領隊了）舉著燈、昂著頭、張口跟著唱，胸口的藍火這一刻燒到全片最旺。他眼睛裡映著整片燈海，自信、熱血，眼裡有光。</p>
+<blockquote>
+<p><strong>接下去</strong>：阿凱昂揚的這口氣不落，直接切到阿俊——一個向上、一個向內，兩個主角的情緒在這裡收成一對。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.12　138.5–140.0 秒 / f3324–3360）</summary>
+<ul>
+<li><strong>TC</strong>：f3324–3360，共 36 幀，特寫，85mm 感。</li>
+<li><strong>動作</strong>：阿凱（階段3）舉燈、昂首、藍火最盛、張口同唱；〔微〕眼中映燈海。</li>
+<li><strong>臉部</strong>：自信、熱血、眼有光。</li>
+<li><strong>顏色</strong>：藍金 + 藍火。</li>
+<li><strong>音樂</strong>：副歌。</li>
+<li><strong>接法</strong>：接 7.13。</li>
+<li><strong>資產</strong>：kai_rig（階段3）。</li>
+<li><strong>提醒</strong>：藍火要達到全片最強。</li>
+</ul>
+</details>
+<hr />
+<h2>7.13　140～141.5 秒　阿俊・熱淚（特寫）</h2>
+<p>切到阿俊臉前。他（同樣是成熟的帶隊大哥）望著滿場的團隊，眼眶含著熱淚、卻笑著，胸口的暖光這一刻也亮到全片最盛。嘴角微微顫，是那種「與有榮焉」的感動——當年那群留下來的人，今天站滿了整個廣場。</p>
+<blockquote>
+<p><strong>接下去</strong>：阿俊這份感動還噙在眼裡，鏡頭切到四位老闆——把「主角的今天」交還給「當年引路的人」。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.13　140.0–141.5 秒 / f3360–3396）</summary>
+<ul>
+<li><strong>TC</strong>：f3360–3396，共 36 幀，特寫，85mm 感。</li>
+<li><strong>動作</strong>：阿俊（階段3）望著滿場團隊、熱淚盈眶又笑、暖光最盛；〔微〕淚光、嘴角顫。</li>
+<li><strong>臉部</strong>：溫暖、感動、與有榮焉。</li>
+<li><strong>顏色</strong>：藍金 + 暖光。</li>
+<li><strong>音樂</strong>：副歌。</li>
+<li><strong>接法</strong>：接 7.14。</li>
+<li><strong>資產</strong>：jun_rig（階段3）· tear_FX。</li>
+<li><strong>提醒</strong>：暖光要達到全片最強；與阿凱對位收束（一藍一暖、一向上一向內）。</li>
+</ul>
+</details>
+<hr />
+<h2>7.14　141.5～143 秒　四位老闆・自豪（群像）</h2>
+<p>鏡頭看著四位老闆並肩而立，欣慰、自豪地望著滿場的團隊和遠方。四個人各有神態：Marcus 眼裡有遠光（看的是更大的願景）、Evon 溫定、Steve 有力、Yuki 親和。他們之間還交換了一個眼神——像是在說「我們做到了」。整片燈海環繞著他們。</p>
+<p>這一顆要和第一段《火種》裡那四個人的剪影遙遙呼應：從黑暗裡的剪影，到燈海中央清清楚楚的露臉——從起源，走到了今天。</p>
+<blockquote>
+<p><strong>接下去</strong>：四位老闆望向遠方的這個視線，順勢帶起全場——下一顆，所有人把燈一起高高舉起。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.14　141.5–143.0 秒 / f3396–3432）</summary>
+<ul>
+<li><strong>TC</strong>：f3396–3432，共 36 幀，中景，50mm 感。</li>
+<li><strong>動作</strong>：四位老闆並肩、欣慰自豪望向團隊與遠方；〔次〕衣物微動、彼此交換一個眼神；〔環境〕被燈海環繞。</li>
+<li><strong>臉部</strong>：四人各自神態——Marcus 遠光、Evon 溫定、Steve 有力、Yuki 親和。</li>
+<li><strong>顏色</strong>：品牌藍 + 藍金燈海。</li>
+<li><strong>音樂</strong>：副歌。</li>
+<li><strong>接法</strong>：接 7.15。</li>
+<li><strong>資產</strong>：four_founder_rigs（露臉・簽核）。</li>
+<li><strong>提醒</strong>：⚠️ 肖像簽核；與 SEQ01 火種的四人剪影呼應（從剪影到露臉＝從起源到今天）。</li>
+</ul>
+</details>
+<hr />
+<h2>7.15　143～144 秒　全場兩千人，同時把燈舉起來</h2>
+<p>鏡頭微微往上升，看著整個廣場——全場 2000 人在同一拍，把手裡的燈一起高高舉起。整片燈海「唰」地往上抬了一截，光更盛、更亮。這是個集體動作，設計成全場一起做，方便將來活動現場的觀眾也跟著一起舉。</p>
+<blockquote>
+<p><strong>接下去</strong>：所有燈被舉到最高的這一刻，先別落下——下一顆，這些燈要一起往天上一個點匯聚。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.15　143.0–144.0 秒 / f3432–3456）</summary>
+<ul>
+<li><strong>TC</strong>：f3432–3456，共 24 幀，大遠景，28mm 感，微微升起。</li>
+<li><strong>動作</strong>：全場 2000 人同時把燈高舉、燈海整片上揚；〔環境〕光更盛。</li>
+<li><strong>特效</strong>：群眾同步舉燈 + 燈海上揚。</li>
+<li><strong>顏色</strong>：藍金燈海最盛。</li>
+<li><strong>音樂卡點</strong>：★"Turning the thousands to millions for us!"。</li>
+<li><strong>接法</strong>：接 7.16。</li>
+<li><strong>資產</strong>：crowd_2000 · lantern_FX。</li>
+<li><strong>提醒</strong>：集體動作，方便現場觀眾一起跟做。</li>
+</ul>
+</details>
+<hr />
+<h2>7.16　144～145 秒　燈海往天上一點匯聚（接下一段）</h2>
+<p>最後這一秒，所有舉起來的燈光開始往中心上方匯聚、往上凝結——像整片燈海被一股力量吸向天空的某一個點。鏡頭跟著往上升，看著光一束束螺旋著往上收。</p>
+<p>整片「燈海」就這樣被收束成「一顆即將成形的星」。</p>
+<blockquote>
+<p><strong>接下一段</strong>：燈光往上凝結成一點的這個動作不要做完——就在它快要收成一顆光點的那一刻，畫面接到第八段《願景・北極星》：這顆被燈海凝成的光點，會在下一段升上夜空、成為一顆北極星。全場接著高喊「PropNex! Good to Great! / Think Big! / Thousands to millions!」，把光遞向鏡頭、北極星升空作結。所以這一段的「燈海」和下一段的「北極星」，是同一道光的兩個樣子——燈海收成星，無縫接過去。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（7.16　144.0–145.0 秒 / f3456–3480）</summary>
+<ul>
+<li><strong>TC</strong>：f3456–3480，共 24 幀，大遠景，24mm 感，升。</li>
+<li><strong>動作</strong>：f3456–3480〔主〕所有燈光開始向中心上方匯聚、向上凝結，鏡頭隨之上升；〔環境〕燈海如被吸向天空一點。</li>
+<li><strong>特效</strong>：燈海螺旋匯聚上升。</li>
+<li><strong>顏色</strong>：藍金向上收束。</li>
+<li><strong>音樂</strong>：大副歌收尾。</li>
+<li><strong>★轉場到 SEQ08</strong>：燈海匯聚 → 北極星成形；動作不收完就帶過去。</li>
+<li><strong>資產</strong>：lantern_FX · crowd。</li>
+<li><strong>提醒</strong>：把「燈海」收束成「一顆星」，直接接 outro 的北極星。</li>
+</ul>
+</details>
+<hr />
+<h2>給 CG 的重點提醒（白話）</h2>
+<ol>
+<li><strong>這 16 顆是一場連著的戲，不是 16 張獨立畫面</strong>。盡量用「動作沒做完就帶到下一鏡」的方式接：燈還在連鎖亮就接下一顆、人還在唱就湊近、煙花還在炸就往上升、燈海還在往上凝就轉場。整段要像一口氣衝到底。</li>
+<li><strong>開頭要接得上第六段</strong>：上一段是阿俊把暖光別在新人胸口、情緒壓到最低；這一段第一顆就要「轟」地衝出雲層，靠「光接光」接上去（胸口的光 → 穿雲的光）。</li>
+<li><strong>★最強卡點在開頭</strong>：f2808（1:57）穿出雲層那一下，一定要卡在大副歌第一個重拍上，誤差 ≤2 幀。這是全片第二個幀級卡點。</li>
+<li><strong>擴散邏輯要清楚</strong>：點（第一座城）→ 線（公路光帶）→ 面（整片燈海）→ 全國（太空看全馬），一層一層放大，這就是「遍佈全馬」。</li>
+<li><strong>東馬不能漏</strong>：太空那顆（7.08、7.09）一定要把沙巴、砂拉越也點亮，這關係到公司「遍佈全馬」的完整性。</li>
+<li><strong>四位老闆在這一段正式露臉</strong>（7.11、7.14）：肖像精度要全片最高、必須本人簽核拿授權。要和第一段《火種》的四人剪影呼應——從黑暗剪影到燈海中央露臉，就是從起源到今天。</li>
+<li><strong>主角的光此段最旺</strong>：阿凱的藍火、阿俊的暖光，要在 7.12、7.13 達到全片最強，這是連戲的情緒頂點，一藍一暖收成一對。</li>
+<li><strong>2000 人不要有複製感</strong>：遠景用替身板／粒子、近景主角精修。</li>
+<li><strong>結尾鉤住第八段</strong>：燈海往天上一點匯聚、別收完，直接接下一段北極星成形——同一道光的兩個樣子。</li>
+</ol>
+<hr />
+<h2>這一段的時間表（一眼看完）</h2>
+<table>
+<thead>
+<tr>
+<th>秒數</th>
+<th>鏡頭</th>
+<th>一句話</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>117–119.5</td>
+<td>穿出雲層、腳下第一座城亮燈 ★卡點</td>
+<td>破繭而出</td>
+</tr>
+<tr>
+<td>119.5–121</td>
+<td>一座座城接力亮、公路像發光血管</td>
+<td>點→線→面</td>
+</tr>
+<tr>
+<td>121–123.5</td>
+<td>降進人群、萬人舉燈匯成光河</td>
+<td>回到「人」</td>
+</tr>
+<tr>
+<td>123.5–125</td>
+<td>阿凱阿俊和大家一起唱副歌</td>
+<td>跟唱記憶點</td>
+</tr>
+<tr>
+<td>125–126.5</td>
+<td>吉隆坡地標由下往上逐層亮</td>
+<td>這片土地</td>
+</tr>
+<tr>
+<td>126.5–128.5</td>
+<td>天空寫上光字「67→2000」</td>
+<td>核心數據</td>
+</tr>
+<tr>
+<td>128.5–130.5</td>
+<td>滿城煙花、水面玻璃映光</td>
+<td>慶典感</td>
+</tr>
+<tr>
+<td>130.5–133</td>
+<td>升上太空、整個馬來西亞發光 ★格局最大</td>
+<td>遍佈全馬</td>
+</tr>
+<tr>
+<td>133–134.5</td>
+<td>鏡頭推向東馬燈點</td>
+<td>全馬完整</td>
+</tr>
+<tr>
+<td>134.5–136.5</td>
+<td>從太空俯衝回人群</td>
+<td>宏大收回到人</td>
+</tr>
+<tr>
+<td>136.5–138.5</td>
+<td>六人並肩站正中央 ★四老闆露臉</td>
+<td>起點與今天合一</td>
+</tr>
+<tr>
+<td>138.5–140</td>
+<td>阿凱昂揚（特寫）</td>
+<td>藍火最旺</td>
+</tr>
+<tr>
+<td>140–141.5</td>
+<td>阿俊熱淚（特寫）</td>
+<td>暖光最盛</td>
+</tr>
+<tr>
+<td>141.5–143</td>
+<td>四位老闆自豪（群像）</td>
+<td>呼應火種剪影</td>
+</tr>
+<tr>
+<td>143–144</td>
+<td>全場兩千人同時舉燈</td>
+<td>集體高潮</td>
+</tr>
+<tr>
+<td>144–145</td>
+<td>燈海往天上一點匯聚 → 接第八段</td>
+<td>燈海收成星</td>
+</tr>
+</tbody>
+</table></article>
+</section>
+
+<section id="seq08" class="seq">
+  <div class="seq-tag">第 8 環節 · Outro · 145–153s</div>
+  <div class="board"><svg viewBox="0 0 960 1080" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Roboto,'PingFang TC','Microsoft JhengHei',sans-serif" role="img">
+<title>第八環節《願景・北極星》六格分鏡示意圖</title>
+<desc>收尾 145 到 153 秒：燈河捲成北極星爆亮、星芒四射、星光灑下萬家窗亮、收回一個家、六人轉身遞光向你、定格浮出 Logo 淡黑。</desc>
+<defs>
+<radialGradient id="spark" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="35%" stop-color="#00AEEF"/><stop offset="100%" stop-color="#0070E0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="amber" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#FFF4D6"/><stop offset="60%" stop-color="#E9A23B"/><stop offset="100%" stop-color="#E9A23B" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#0A2540"/><stop offset="100%" stop-color="#06101C"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="1080" fill="#0d1b2a"/>
+<text x="40" y="46" fill="#FFF4D6" font-size="30" font-weight="700">第八環節《願景·北極星》· 六格分鏡</text>
+<text x="40" y="74" fill="#7f93a6" font-size="17">全馬的光收成一顆領航星，把信念交到你手裡（全片收尾）</text>
+
+<g transform="translate(40,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="none" stroke="#0070E0" stroke-width="4" opacity="0.75">
+<path d="M40 220 q90 -40 158 -88 q40 -28 12 -52"/><path d="M380 224 q-94 -36 -164 -86 q-42 -30 -8 -56"/>
+<path d="M120 230 q60 -48 96 -96"/><path d="M300 232 q-58 -50 -92 -98"/>
+</g>
+<g fill="#FFF4D6"><circle cx="118" cy="40" r="1.6"/><circle cx="300" cy="46" r="1.6"/><circle cx="80" cy="120" r="1.4"/><circle cx="340" cy="130" r="1.4"/></g>
+<circle cx="210" cy="118" r="26" fill="url(#spark)"/><circle cx="210" cy="118" r="9" fill="#FFF4D6"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">搖臂往上升 · 燈河向中心捲、砰一聲爆亮</text>
+</g>
+<text x="40" y="360" fill="#00AEEF" font-size="16" font-weight="700">① 145–147s　燈河向中心捲、捲成北極星</text>
+
+<g transform="translate(500,100)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g stroke="#FFF4D6" stroke-linecap="round" opacity="0.85">
+<path d="M210 118 L210 12" stroke-width="4"/><path d="M210 118 L210 224" stroke-width="4"/>
+<path d="M210 118 L60 118" stroke-width="4"/><path d="M210 118 L360 118" stroke-width="4"/>
+<path d="M210 118 L96 30" stroke-width="2.5" opacity="0.6"/><path d="M210 118 L324 30" stroke-width="2.5" opacity="0.6"/>
+<path d="M210 118 L96 206" stroke-width="2.5" opacity="0.6"/><path d="M210 118 L324 206" stroke-width="2.5" opacity="0.6"/>
+</g>
+<circle cx="210" cy="118" r="46" fill="url(#amber)" opacity="0.5"/>
+<circle cx="210" cy="118" r="22" fill="url(#spark)"/><circle cx="210" cy="118" r="11" fill="#FFF4D6"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.45"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">機位靜止 · 星芒四射、灑向大地（定在天頂）</text>
+</g>
+<text x="500" y="360" fill="#00AEEF" font-size="16" font-weight="700">② 147–148.5s　星芒四射、像清晨第一道希望</text>
+
+<g transform="translate(40,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<circle cx="210" cy="28" r="14" fill="url(#spark)"/><circle cx="210" cy="28" r="5" fill="#FFF4D6"/>
+<g stroke="#FFF4D6" stroke-width="1.5" opacity="0.4"><path d="M210 28 L70 120"/><path d="M210 28 L350 120"/><path d="M210 28 L160 150"/><path d="M210 28 L260 150"/></g>
+<g fill="#04101e">
+<rect x="20" y="120" width="60" height="116"/><rect x="92" y="96" width="48" height="140"/><rect x="152" y="130" width="54" height="106"/>
+<rect x="218" y="104" width="50" height="132"/><rect x="280" y="124" width="58" height="112"/><rect x="350" y="100" width="54" height="136"/>
+</g>
+<g fill="#E9A23B"><rect x="34" y="150" width="14" height="14"/><rect x="106" y="124" width="14" height="14"/><rect x="106" y="150" width="14" height="14"/><rect x="168" y="156" width="14" height="14"/><rect x="232" y="132" width="14" height="14"/><rect x="296" y="150" width="14" height="14"/><rect x="364" y="128" width="14" height="14"/><rect x="364" y="156" width="14" height="14"/></g>
+<g fill="#FFF4D6" opacity="0.5"><rect x="110" y="124" width="14" height="14"/><rect x="368" y="132" width="14" height="14"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.5"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">蒙太奇快剪 · 一扇扇家窗連鎖亮起（大遠景）</text>
+</g>
+<text x="40" y="648" fill="#00AEEF" font-size="16" font-weight="700">③ 148.5–150.5s　星光灑下、萬家窗連鎖亮</text>
+
+<g transform="translate(500,388)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g stroke="#0070E0" stroke-width="1.5" opacity="0.4"><path d="M348 18 L150 90"/><path d="M348 18 L260 96"/></g>
+<circle cx="348" cy="20" r="10" fill="url(#spark)"/><circle cx="348" cy="20" r="4" fill="#FFF4D6"/>
+<rect x="120" y="60" width="180" height="176" fill="#0a1c30"/>
+<rect x="138" y="78" width="144" height="140" fill="url(#amber)" opacity="0.85"/>
+<g fill="#3a2410">
+<path d="M178 218 q0 -58 32 -58 q32 0 32 58 Z"/>
+<circle cx="210" cy="150" r="16"/>
+<path d="M150 218 q4 -40 26 -40 q14 0 18 16" opacity="0.9"/>
+<path d="M270 218 q-4 -40 -26 -40 q-14 0 -18 16" opacity="0.9"/>
+</g>
+<rect x="120" y="60" width="180" height="176" fill="none" stroke="#FFF4D6" stroke-width="2" opacity="0.6"/>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#9fb3c6" font-size="14">機位靜止 · 收回一戶、窗前一家人相擁（推回到家）</text>
+</g>
+<text x="500" y="648" fill="#00AEEF" font-size="16" font-weight="700">④ 150.5–151.5s　收回到一個家的溫度</text>
+
+<g transform="translate(40,676)">
+<rect width="420" height="236" rx="6" fill="url(#sky)"/>
+<g fill="#04101e" opacity="0.85"><rect x="0" y="150" width="40" height="86"/><rect x="44" y="120" width="26" height="116"/><rect x="356" y="120" width="26" height="116"/><rect x="386" y="150" width="34" height="86"/></g>
+<circle cx="210" cy="36" r="13" fill="url(#spark)"/><circle cx="210" cy="36" r="5" fill="#FFF4D6"/>
+<g fill="#0b2138">
+<path d="M120 236 v-66 a18 18 0 0 1 36 0 v66 Z"/><circle cx="138" cy="148" r="13"/>
+<path d="M264 236 v-66 a18 18 0 0 1 36 0 v66 Z"/><circle cx="282" cy="148" r="13"/>
+<path d="M170 236 v-56 a22 22 0 0 1 44 0 v56 Z"/><circle cx="192" cy="156" r="15"/>
+<path d="M216 236 v-56 a22 22 0 0 1 44 0 v56 Z"/><circle cx="238" cy="156" r="15"/>
+</g>
+<g transform="translate(210,140)">
+<ellipse rx="14" ry="26" fill="url(#spark)"/>
+<path d="M-7 -8 q-46 -20 -78 -2 q40 6 70 18 Z" fill="#0070E0" opacity="0.85"/>
+<path d="M7 -8 q46 -20 78 -2 q-40 6 -70 18 Z" fill="#E9A23B" opacity="0.85"/>
+</g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.4"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">緩緩推近 · 六人轉身、把光一起遞向你（正面遞光）</text>
+</g>
+<text x="40" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑤ ★151.5–152.5s　六個人轉身，把光遞給你</text>
+
+<g transform="translate(500,676)">
+<rect width="420" height="236" rx="6" fill="#000"/>
+<rect x="0" y="0" width="420" height="236" rx="6" fill="url(#spark)" opacity="0.22"/>
+<g fill="#04101e">
+<path d="M120 236 v-58 a16 16 0 0 1 32 0 v58 Z"/><circle cx="136" cy="162" r="11"/>
+<path d="M170 236 v-50 a20 20 0 0 1 40 0 v50 Z"/><circle cx="190" cy="172" r="13"/>
+<path d="M216 236 v-50 a20 20 0 0 1 40 0 v50 Z"/><circle cx="236" cy="172" r="13"/>
+<path d="M268 236 v-58 a16 16 0 0 1 32 0 v58 Z"/><circle cx="284" cy="162" r="11"/>
+</g>
+<g fill="#FFF4D6" font-weight="700" text-anchor="middle">
+<text x="210" y="64" font-size="24">PropNex</text>
+<text x="210" y="92" font-size="12" fill="#cfe0ee" font-weight="400">Good to Great · Think Big</text>
+</g>
+<g fill="#0b1722"><rect x="0" y="160" width="420" height="76"/></g>
+<rect x="0" y="200" width="420" height="36" fill="#000" opacity="0.55"/>
+<text x="14" y="224" fill="#ffe6b0" font-size="14">定格 freeze · 浮出 Logo、慢慢淡黑（全片完）</text>
+</g>
+<text x="500" y="936" fill="#E9A23B" font-size="16" font-weight="700">⑥ 152.5–153s　定格、浮出 Logo、淡黑</text>
+
+<rect x="40" y="966" width="880" height="74" rx="8" fill="#0a1622" stroke="#1b2f44"/>
+<text x="58" y="996" fill="#7f93a6" font-size="14">情緒走向（熱完之後的暖，一口氣穩穩收到底）：</text>
+<text x="58" y="1022" fill="#cfe0ee" font-size="15">燈海捲成星 → 北極星爆亮 → 星光灑下萬家窗亮 → 收回一個家相擁 → 六人遞光向你 → 定格浮 Logo 淡黑（全片完）</text>
+</svg>
+</div>
+  <article class="script"><h1>第八環節《願景・北極星》— 導演講戲稿（白話版）</h1>
+<blockquote>
+<p><strong>收尾 ｜ 145 秒～153 秒 ｜ 尾奏 Outro（全場高喊）</strong>
+這是整支片的最後一段，要把前面攢了兩分半的能量，收成一顆掛在天頂、安安靜靜照著萬家的星。前面熱、這裡要「熱完之後的暖」——情緒不是再往上衝，而是穩穩落地、收束、餘韻。一鏡接一鏡順順流下去，不要一格一格斷開。
+讀法：照秒數往下看就好，像在腦中放一遍這段影片。白話正文給所有人看；每段末尾摺起來的「CG 技術細節」給做動畫的人照著做。</p>
+</blockquote>
+<p><strong>這一段的情緒走向</strong>：全馬燈海還在天上燒（接第七段）→ 燈河往中心捲、捲成一顆星 → 北極星「砰」一聲爆亮、定在天頂 → 星光灑下來、一扇扇人家的窗跟著亮 → 鏡頭落回一個家、一家人在暖窗前相擁 → 六個人（四老闆＋阿凱阿俊）轉身、把手裡的光一起遞向你 → 定格、浮出 Logo → 慢慢淡黑。</p>
+<p><strong>一句話</strong>：把全馬的光，收成一顆領航的星，再把這束光，親手交到你手裡。</p>
+<hr />
+<h2>① 145～147 秒　燈海往上捲，捲成一顆星</h2>
+<p>接第七段：此刻全馬的萬家燈火還在夜空裡燒成一片藍金燈海。鏡頭從這片燈海的正下方，<strong>慢慢往上仰、跟著光一路升上去</strong>，像我們也被這片光托著飛起來。</p>
+<p>升上去的時候，原本攤開一整片的燈河，開始<strong>往畫面正中央捲過去</strong>——像水被拔了塞子往中心旋進去，一條條光帶螺旋著、越捲越緊、越捲越亮。捲到中心的時候，那裡先凝出一顆會脈動的光核，亮一下、暗一下、再亮得更大，接著「砰」地一聲爆開——一顆又大又亮的北極星，就這樣定在了天頂正中央。剩下沒被捲進去的餘光，像金粉一樣灑落，飄回下方還亮著的城市。</p>
+<p>這顆星就是 PropNex「要做市場領航者」的化身。它「呼吸」的節奏，要跟全片最開頭那顆火苗一模一樣——一頭一尾，同一個心跳，整支片就這樣繞回原點、閉成一個圈。</p>
+<blockquote>
+<p><strong>接下去</strong>：星爆亮的這一下不要停，光芒正要往四面射出去——就讓它射著，直接帶進下一顆「星芒四射」的近景，同一道光換個角度繼續，不是跳的，是連的。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（① 145–147 秒 / f3480–3528）</summary>
+<ul>
+<li><strong>鏡頭</strong>：大遠景仰望，搖臂往上升（crane up，廣角約 24mm），隨光上升、北極星為頂點主體；f3480 由 SEQ07.16 燈海匯聚畫面「光接光」match 接入（同一片燈海，連戲不切感）。</li>
+<li><strong>時間節點</strong>：f3480–3496 燈河螺旋上升、向中心匯聚；f3496 中心開始凝出光核；f3512 星體成形、脈動；f3528 北極星爆亮、定位天頂。</li>
+<li><strong>光</strong>：北極星＝全片最強、最高光源（暖白金）。爆亮那一下可全畫面短暫提亮半格。</li>
+<li><strong>顏色</strong>：北極星暖白金 <code>#FFF4D6</code>；夜空 navy <code>#0A2540</code>；餘光藍金（blue <code>#0070E0</code> × gold <code>#FFF4D6</code>）。</li>
+<li><strong>特效</strong>：燈河螺旋匯聚 + 星體成形 + 爆亮 bloom + 餘光金粉灑落下方城市。</li>
+<li><strong>音樂卡點</strong>：★尾奏高喊 "PropNex! Good to Great!" 對星體爆亮（f3512 附近，誤差 ≤2–3 幀）。</li>
+<li><strong>接法</strong>：與 SEQ07.16 光接光；爆亮動作不收、直接帶進 8.02 星芒。</li>
+<li><strong>算圖</strong>：beauty / emission / volume / Z-depth。</li>
+<li><strong>提醒</strong>：★北極星的呼吸節奏，直接調用 SEQ01.01 火種存下來的那條呼吸曲線——首尾母題閉環，這是全片最重要的一個呼應，務必對上。star = To Be Market Leader。</li>
+</ul>
+</details>
+<hr />
+<h2>② 147～148.5 秒　星芒四射，像清晨第一道希望</h2>
+<p>鏡頭穩住、不太動了，正對著這顆星。北極星衝到全片最亮，<strong>光芒往四面八方放射出去</strong>，一道道銳利的長光束劃過夜空，像清晨破曉那第一道刺破天際的晨光。星光呈放射狀，一路灑向下方的城市與大地。</p>
+<p>這顆星要做出「希望之星」的感覺——亮得邊緣有點過曝、暈開一圈柔光，看著有點刺眼、但是是讓人安心的那種刺眼。</p>
+<blockquote>
+<p><strong>接下去</strong>：星光正灑向下方城市——就順著這道往下灑的光，帶進下一顆「萬家窗亮」，光灑到哪，窗就亮到哪，一路接下去。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（② 147–148.5 秒 / f3528–3564）</summary>
+<ul>
+<li><strong>鏡頭</strong>：大遠景，機位基本靜止（35mm），正對北極星。</li>
+<li><strong>動作</strong>：北極星達最亮、光芒四射；星光呈放射狀灑向下方城市與大地。</li>
+<li><strong>特效</strong>：放射星芒（鏡頭光斑 + 橫向光條 streak）+ 光灑落。</li>
+<li><strong>顏色</strong>：暖白金最高明度。</li>
+<li><strong>光</strong>：高 key、過曝邊緣 bloom，如晨光／希望之星。</li>
+<li><strong>音樂卡點</strong>：高喊 "PropNex! Think Big!"。</li>
+<li><strong>接法</strong>：接 8.03 萬家窗亮（順星光下灑方向）。</li>
+<li><strong>算圖</strong>：beauty / emission / volume。</li>
+</ul>
+</details>
+<hr />
+<h2>③ 148.5～150.5 秒　星光灑下，一扇扇家窗跟著亮</h2>
+<p>鏡頭帶到城市的住宅區。星光灑下來，<strong>一扇接一扇的家窗，連鎖地亮起暖橘色的燈</strong>——這裡亮一盞、那裡亮一盞，像漣漪一路擴出去，整座原本冷藍的夜城被點得暖起來。</p>
+<p>這段用快剪，連著切好幾顆暖窗，每一扇窗裡都看得見一個家庭團聚的剪影：這扇是一家人相擁、那扇是圍桌吃飯、再一扇是小孩在屋裡跑來跑去。畫面不必看清臉，看那個「家的形狀」就夠了。這呼應全片一直在講的那句話——事業成功，是為了家庭幸福。</p>
+<blockquote>
+<p><strong>接下去</strong>：這串快剪的窗，最後停在其中一扇窗上、慢下來——就讓鏡頭穩穩落在這一戶人家，帶進下一顆「一個家的團聚」，從萬家收回到一家。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（③ 148.5–150.5 秒 / f3564–3612）</summary>
+<ul>
+<li><strong>鏡頭</strong>：蒙太奇快剪（50mm），數顆暖窗連切。</li>
+<li><strong>動作</strong>：星光灑落，城市無數住家窗接連亮起暖橘光；快剪數顆暖窗，窗內家庭團聚剪影（擁抱／用餐／孩子跑）；呼應「事業成功 × 家庭幸福」。</li>
+<li><strong>特效</strong>：窗燈連鎖亮（instancer 驅動）+ 室內剪影動作。</li>
+<li><strong>光</strong>：暖橘家窗 + 暖白金星光。</li>
+<li><strong>顏色</strong>：暖橘家窗 <code>#E9A23B</code> + 暖白金 <code>#FFF4D6</code> + navy <code>#0A2540</code> 夜城。</li>
+<li><strong>音樂卡點</strong>：高喊 "Thousands to millions!"。</li>
+<li><strong>接法</strong>：快剪末顆放慢、定在一戶 → 接 8.04。</li>
+<li><strong>提醒</strong>：願景落到「千萬家庭」；與 SEQ05.03、SEQ06.01 的家庭母題收束呼應（同一批 family silhouette 資產）。</li>
+</ul>
+</details>
+<hr />
+<h2>④ 150.5～151.5 秒　收回到一個家的溫度</h2>
+<p>鏡頭穩穩落在剛才那一戶人家。畫面是一家人在暖橘色的窗前團聚、相擁的剪影——慢慢的、暖暖的、不急。窗外的天空上，那顆北極星高高掛著，星光從窗子斜斜照進屋裡，把這一家人的輪廓鑲上一道藍金色的邊。</p>
+<p>前面我們把格局拉到全馬、拉到千萬，這一顆就是要把這麼宏大的願景，<strong>輕輕收回到「一個家」的溫度</strong>——再大的數字，最後都是為了這扇窗裡的這個擁抱。</p>
+<blockquote>
+<p><strong>接下去</strong>：這個家的暖意收住情緒、墊到最飽——就在這份暖裡，畫面帶到最後一顆群像：六個帶我們走到這裡的人，要轉身面對你了。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（④ 150.5–151.5 秒 / f3612–3636）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景（50mm），機位靜止。</li>
+<li><strong>動作</strong>：一戶人家在暖窗前團聚剪影、相擁；北極星在窗外天空高掛、星光入窗。</li>
+<li><strong>臉</strong>：剪影中的溫暖姿態（不必清楚五官）。</li>
+<li><strong>顏色</strong>：暖橘 <code>#E9A23B</code> + 窗外藍金星（blue <code>#0070E0</code> × gold <code>#FFF4D6</code>）。</li>
+<li><strong>音樂卡點</strong>：高喊 "Thousands to millions!"（重複句）。</li>
+<li><strong>接法</strong>：接 8.05 六人遞光。</li>
+<li><strong>提醒</strong>：把宏大願景收回到「一個家」的溫度；情緒在這裡墊飽，為最後遞光蓄力。</li>
+</ul>
+</details>
+<hr />
+<h2>⑤ 151.5～152.5 秒　六個人轉身，把光遞給你</h2>
+<p>最後的群像。畫面裡六個人正面並肩站著，身後是一整片藍金燈海、和高掛天頂的北極星。誰站哪、做什麼，逐一講清楚：</p>
+<ul>
+<li><strong>正中間</strong>：阿凱 Kai（招牌電光藍、胸口藍色學習之火）和阿俊 Jun（招牌暖琥珀、胸口琥珀暖暈）並肩站 C 位——一個藍、一個暖，這兩束光是全片的主角。</li>
+<li><strong>兩側</strong>：四位老闆並肩護在主角左右——Marcus、Evon、Steve、Yuki。<strong>這一段他們正式露臉</strong>（前面幾段都用剪影／側面，臉留到這裡），堂堂正正、看著鏡頭。</li>
+</ul>
+<p>三拍動作：先是六個人一起<strong>轉身、面向鏡頭</strong>；接著他們<strong>一同伸出手，把手裡那束藍金色的光，往鏡頭推過來、遞向你</strong>——這一下，他們是直直看著螢幕外的你，等於把這份信念，親手交給螢幕前的每一個 PropNex 夥伴；光在鏡頭前漲亮，衣服和頭髮在定格前最後動一下。六個人臉上都是堅定又溫暖的笑，直直看著你，眼裡有光。</p>
+<blockquote>
+<p><strong>接下去</strong>：他們把光推到鏡頭前、光正要漲到最亮——就在這束光快要填滿整個畫面的那一瞬間，畫面定住，帶進最後一顆收尾。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑤ 151.5–152.5 秒 / f3636–3660）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景（35mm），緩緩推近（push-in）。</li>
+<li><strong>站位</strong>：四位老闆 + 阿凱 + 阿俊 正面並肩；阿凱、阿俊居中 C 位，四老闆分列兩側；身後藍金燈海與北極星。</li>
+<li><strong>時間節點</strong>：f3636 六人轉身面向鏡頭；f3648 一同伸手把藍金光推向鏡頭；f3660 光在鏡頭前漲亮（將定格）。</li>
+<li><strong>臉</strong>：六人堅定溫暖的笑、直視鏡頭、眼裡有光。阿凱胸口藍火、阿俊胸口暖暈各亮一下。</li>
+<li><strong>特效</strong>：光向鏡頭漲亮。</li>
+<li><strong>光／顏色</strong>：藍金光充滿前景、盈滿畫面（blue <code>#0070E0</code> × gold <code>#FFF4D6</code>）。</li>
+<li><strong>音樂卡點</strong>：★高喊 "Let's go!" 對遞光動作（f3648）。</li>
+<li><strong>接法</strong>：接 8.06 定格。</li>
+<li><strong>資產</strong>：four_founder_rigs（露臉・需簽核）· kai_rig · jun_rig · north_star_FX。</li>
+<li><strong>提醒</strong>：⚠️ 四位老闆此段正式露臉，須完成肖像簽核與授權方可進動畫。「遞光給觀眾」＝把信念交給在場每位 PropNex 夥伴，是活動現場的情感收束點，演員眼神要對準鏡頭、像真的在跟現場每個人說話。</li>
+</ul>
+</details>
+<hr />
+<h2>⑥ 152.5～153 秒　定格、浮出 Logo，慢慢淡黑</h2>
+<p>畫面在六個人遞光的那一瞬間<strong>定格</strong>——像把這一刻按下了快門，凝住不動。接著，在前景那一片藍金光裡，<strong>慢慢浮現出 PropNex 的 Logo 和標語光字</strong>，像光自己聚成了字一樣，一筆一筆地成形。</p>
+<p>「Let's go!」的尾音落下、收束和弦響完，畫面停留幾拍，然後緩緩淡到全黑。全片結束。</p>
+<p>片尾字卡內容：</p>
+<blockquote>
+<p><em>2018，四個人帶著一束光，把 PropNex 帶進這片土地。</em>
+<em>今天，我們是千萬個家庭的光。</em>
+<strong>PropNex — Good to Great · Think Big · 事業成功，家庭幸福。</strong>
+[PropNex Logo]</p>
+<p><strong>收束</strong>：這是整支片的句點。從第一段黑暗裡那顆會呼吸的火苗，到這顆掛在天頂、用同一個呼吸節奏發亮的北極星——一束光走完了它的旅程，從一個人，變成了千萬個家庭的光。淡黑，全片完。</p>
+</blockquote>
+<details>
+<summary>▸ 點開看 CG 技術細節（⑥ 152.5–153 秒 / f3660–3672）</summary>
+<ul>
+<li><strong>鏡頭</strong>：中景（35mm），freeze frame（定格）。</li>
+<li><strong>時間節點</strong>：f3660–3666 畫面定格在六人遞光的瞬間（freeze）；f3666–3672 前景藍金光中浮現 PropNex Logo 與 Slogan 光字（粒子成形）。</li>
+<li><strong>特效</strong>：freeze + Logo／Slogan 光字粒子成形。</li>
+<li><strong>顏色</strong>：藍金光底 + 暖白金 Logo <code>#FFF4D6</code>。</li>
+<li><strong>音樂卡點</strong>："Let's go!" 尾音 + 收束和弦；其後淡黑 12 幀。</li>
+<li><strong>接法</strong>：片尾；淡黑 12 幀收。</li>
+<li><strong>資產</strong>：propnex_logo（向量・待用戶提供）· end_card_FX。</li>
+<li><strong>提醒</strong>：End Card 文案見上方字卡定稿；Logo 向量檔待用戶提供。全片總長 = f3672 ÷ 24fps = 153.0s，須對齊。</li>
+</ul>
+</details>
+<hr />
+<h2>給 CG 的重點提醒（白話）</h2>
+<ol>
+<li><strong>這六顆是連著的一場戲，不是六個獨立畫面</strong>。燈海捲成星 → 星爆亮 → 星光灑下亮窗 → 落回一個家 → 六人遞光 → 定格淡黑，全程用「動作沒做完就帶到下一鏡」的方式接，像最後一口氣穩穩呼到底。</li>
+<li><strong>★北極星的呼吸節奏，務必調用第一段火種那條呼吸曲線</strong>——這是全片首尾呼應的命脈，一頭一尾同一個心跳，整支片才繞得回原點。</li>
+<li><strong>情緒不是再往上衝，是熱完之後的暖</strong>。第七段已經是全片最高峰，這一段是「落地、收束、餘韻」——燈海收成一顆星、宏大收回到一個家。</li>
+<li><strong>四位老闆這一段正式露臉</strong>（前面都是剪影／側面），務必先完成本人肖像簽核與授權，才能進動畫工序。</li>
+<li><strong>「遞光向鏡頭」是直接交到觀眾手裡的動作</strong>，"Let's go!" 這一聲要對準遞光的那一下，眼神要真的看著現場每一個人——這是年會／培訓現場全場一起握拳、一起喊的情感收束點。</li>
+<li><strong>家窗、家庭剪影沿用第五、六段的資產</strong>，色彩收在暖金家園，呼應全片色彩弧線的終點。</li>
+</ol>
+<hr />
+<h2>這一段的時間表（一眼看完）</h2>
+<table>
+<thead>
+<tr>
+<th>秒數</th>
+<th>幀區間</th>
+<th>畫面</th>
+<th>一句話</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>145–147</td>
+<td>f3480–3528</td>
+<td>燈海往中心捲、捲成北極星爆亮</td>
+<td>全馬的光，收成一顆領航星</td>
+</tr>
+<tr>
+<td>147–148.5</td>
+<td>f3528–3564</td>
+<td>星芒四射、灑向大地</td>
+<td>像清晨第一道希望之光</td>
+</tr>
+<tr>
+<td>148.5–150.5</td>
+<td>f3564–3612</td>
+<td>星光灑下、萬家窗連鎖亮起</td>
+<td>願景落到千萬個家庭</td>
+</tr>
+<tr>
+<td>150.5–151.5</td>
+<td>f3612–3636</td>
+<td>收回到一戶人家窗前相擁</td>
+<td>再大的數字都為了這個擁抱</td>
+</tr>
+<tr>
+<td>151.5–152.5</td>
+<td>f3636–3660</td>
+<td>六人轉身、把光遞向鏡頭</td>
+<td>把信念親手交到你手裡</td>
+</tr>
+<tr>
+<td>152.5–153</td>
+<td>f3660–3672</td>
+<td>定格、浮出 Logo、淡黑</td>
+<td>一束光走完旅程，全片完</td>
+</tr>
+</tbody>
+</table></article>
+</section>
+  </main>
+</div>
+</body>
+</html>
